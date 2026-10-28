@@ -1,0 +1,23 @@
+# 虚拟环境
+.venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 数据集（体积大，按 README 说明自行下载）
+dataset/fma/
+dataset/gtzan/
+
+# 模型权重（从 HuggingFace 下载，不入库）
+models/
+
+# 实验中间产物（特征缓存、日志、清单）
+runs/*
+!runs/reports/
+runs/reports/*.png
+
+# 压缩包与临时文件
+*.rar
+*.zip
+*.tmp

@@ -1,0 +1,109 @@
+{
+  "n_tracks": 2551,
+  "n_classes": 16,
+  "accuracy": 0.6632693061544492,
+  "macro_f1": 0.48358438885697647,
+  "per_class": {
+    "Blues": {
+      "precision": 1.0,
+      "recall": 0.125,
+      "f1": 0.2222222222222222,
+      "support": 8
+    },
+    "Classical": {
+      "precision": 0.7397260273972602,
+      "recall": 0.8709677419354839,
+      "f1": 0.8,
+      "support": 62
+    },
+    "Country": {
+      "precision": 0.36363636363636365,
+      "recall": 0.2222222222222222,
+      "f1": 0.27586206896551724,
+      "support": 18
+    },
+    "Easy Listening": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 6
+    },
+    "Electronic": {
+      "precision": 0.8494809688581315,
+      "recall": 0.7768987341772152,
+      "f1": 0.8115702479338843,
+      "support": 632
+    },
+    "Experimental": {
+      "precision": 0.40551181102362205,
+      "recall": 0.4881516587677725,
+      "f1": 0.443010752688172,
+      "support": 211
+    },
+    "Folk": {
+      "precision": 0.32978723404255317,
+      "recall": 0.40789473684210525,
+      "f1": 0.36470588235294116,
+      "support": 152
+    },
+    "Hip-Hop": {
+      "precision": 0.8108108108108109,
+      "recall": 0.8181818181818182,
+      "f1": 0.8144796380090498,
+      "support": 220
+    },
+    "Instrumental": {
+      "precision": 0.29559748427672955,
+      "recall": 0.27011494252873564,
+      "f1": 0.2822822822822823,
+      "support": 174
+    },
+    "International": {
+      "precision": 0.5918367346938775,
+      "recall": 0.5686274509803921,
+      "f1": 0.58,
+      "support": 102
+    },
+    "Jazz": {
+      "precision": 0.5098039215686274,
+      "recall": 0.6666666666666666,
+      "f1": 0.5777777777777777,
+      "support": 39
+    },
+    "Old-Time / Historic": {
+      "precision": 0.9444444444444444,
+      "recall": 1.0,
+      "f1": 0.9714285714285714,
+      "support": 51
+    },
+    "Pop": {
+      "precision": 0.22818791946308725,
+      "recall": 0.2857142857142857,
+      "f1": 0.2537313432835821,
+      "support": 119
+    },
+    "Rock": {
+      "precision": 0.8270893371757925,
+      "recall": 0.8165007112375533,
+      "f1": 0.8217609162491052,
+      "support": 703
+    },
+    "Soul-RnB": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 42
+    },
+    "Spoken": {
+      "precision": 0.4666666666666667,
+      "recall": 0.5833333333333334,
+      "f1": 0.5185185185185185,
+      "support": 12
+    }
+  },
+  "top3_accuracy": 0.8510388083104665,
+  "validation_accuracy": 0.6948051948051948,
+  "train_segments": 209363,
+  "test_segments": 24087,
+  "_note": "FMA medium（官方 small+medium 子集，25000 首）官方划分；切片级训练、曲目级评估"
+}

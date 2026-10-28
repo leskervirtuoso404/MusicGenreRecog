@@ -1,0 +1,25 @@
+# 音乐流派识别工程 —— 全局配置
+# 所有 paths 下的相对路径都以项目根目录（本文件上一级）为基准解析。
+
+seed: 42
+
+paths:
+  dataset: dataset
+  fma_audio: dataset/fma/fma_medium         # 25000 首 mp3（= 官方 small 8000 + medium 17000）
+  fma_tracks: dataset/fma/fma_metadata/tracks.csv
+  gtzan_audio: dataset/GTZAN/genres         # 10 个流派子目录，各 100 首 wav
+  runs: runs                                # 所有产物（清单/特征/权重/报告）
+
+audio:
+  sample_rate: 22050                        # 与两个数据集原始采样率一致
+  mono: true
+  clip_seconds: 30                          # 单曲最长分析时长
+  segment_seconds: 3                        # 训练/推理时的切片长度
+
+features:
+  n_mels: 128
+  n_fft: 2048
+  hop_length: 512
+  fmin: 20.0
+  fmax: 11025.0                             # sample_rate / 2
+  top_db: 80.0

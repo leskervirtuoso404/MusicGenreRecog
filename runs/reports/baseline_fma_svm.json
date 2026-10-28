@@ -1,0 +1,61 @@
+{
+  "n_tracks": 786,
+  "n_classes": 8,
+  "accuracy": 0.4669211195928753,
+  "macro_f1": 0.46549539564973413,
+  "per_class": {
+    "Electronic": {
+      "precision": 0.515625,
+      "recall": 0.66,
+      "f1": 0.5789473684210527,
+      "support": 100
+    },
+    "Experimental": {
+      "precision": 0.29545454545454547,
+      "recall": 0.3023255813953488,
+      "f1": 0.2988505747126437,
+      "support": 86
+    },
+    "Folk": {
+      "precision": 0.2818181818181818,
+      "recall": 0.31,
+      "f1": 0.29523809523809524,
+      "support": 100
+    },
+    "Hip-Hop": {
+      "precision": 0.68,
+      "recall": 0.68,
+      "f1": 0.68,
+      "support": 100
+    },
+    "Instrumental": {
+      "precision": 0.4065934065934066,
+      "recall": 0.37,
+      "f1": 0.387434554973822,
+      "support": 100
+    },
+    "International": {
+      "precision": 0.6419753086419753,
+      "recall": 0.52,
+      "f1": 0.574585635359116,
+      "support": 100
+    },
+    "Pop": {
+      "precision": 0.32038834951456313,
+      "recall": 0.33,
+      "f1": 0.3251231527093596,
+      "support": 100
+    },
+    "Rock": {
+      "precision": 0.6352941176470588,
+      "recall": 0.54,
+      "f1": 0.5837837837837838,
+      "support": 100
+    }
+  },
+  "top3_accuracy": 0.7760814249363868,
+  "validation_accuracy": 0.5235069885641678,
+  "train_segments": 71290,
+  "test_segments": 7860,
+  "_note": "FMA small 官方划分；切片级训练、曲目级评估"
+}

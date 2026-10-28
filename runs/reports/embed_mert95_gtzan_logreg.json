@@ -1,0 +1,422 @@
+{
+  "folds": [
+    {
+      "n_tracks": 200,
+      "n_classes": 10,
+      "accuracy": 0.89,
+      "macro_f1": 0.8907597088405819,
+      "per_class": {
+        "blues": {
+          "precision": 0.9473684210526315,
+          "recall": 0.9,
+          "f1": 0.9230769230769231,
+          "support": 20
+        },
+        "classical": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1": 0.975609756097561,
+          "support": 20
+        },
+        "country": {
+          "precision": 0.8181818181818182,
+          "recall": 0.9,
+          "f1": 0.8571428571428571,
+          "support": 20
+        },
+        "disco": {
+          "precision": 0.9444444444444444,
+          "recall": 0.85,
+          "f1": 0.8947368421052632,
+          "support": 20
+        },
+        "hiphop": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1": 0.975609756097561,
+          "support": 20
+        },
+        "jazz": {
+          "precision": 0.9473684210526315,
+          "recall": 0.9,
+          "f1": 0.9230769230769231,
+          "support": 20
+        },
+        "metal": {
+          "precision": 0.85,
+          "recall": 0.85,
+          "f1": 0.85,
+          "support": 20
+        },
+        "pop": {
+          "precision": 0.8095238095238095,
+          "recall": 0.85,
+          "f1": 0.8292682926829268,
+          "support": 20
+        },
+        "reggae": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315,
+          "support": 20
+        },
+        "rock": {
+          "precision": 0.7142857142857143,
+          "recall": 0.75,
+          "f1": 0.7317073170731707,
+          "support": 20
+        }
+      },
+      "top3_accuracy": 0.98
+    },
+    {
+      "n_tracks": 200,
+      "n_classes": 10,
+      "accuracy": 0.84,
+      "macro_f1": 0.8400135658094581,
+      "per_class": {
+        "blues": {
+          "precision": 0.9444444444444444,
+          "recall": 0.85,
+          "f1": 0.8947368421052632,
+          "support": 20
+        },
+        "classical": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "country": {
+          "precision": 0.7142857142857143,
+          "recall": 0.75,
+          "f1": 0.7317073170731707,
+          "support": 20
+        },
+        "disco": {
+          "precision": 0.72,
+          "recall": 0.9,
+          "f1": 0.8,
+          "support": 20
+        },
+        "hiphop": {
+          "precision": 0.9375,
+          "recall": 0.75,
+          "f1": 0.8333333333333334,
+          "support": 20
+        },
+        "jazz": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1": 0.975609756097561,
+          "support": 20
+        },
+        "metal": {
+          "precision": 0.8636363636363636,
+          "recall": 0.95,
+          "f1": 0.9047619047619048,
+          "support": 20
+        },
+        "pop": {
+          "precision": 0.8333333333333334,
+          "recall": 0.75,
+          "f1": 0.7894736842105263,
+          "support": 20
+        },
+        "reggae": {
+          "precision": 0.8421052631578947,
+          "recall": 0.8,
+          "f1": 0.8205128205128205,
+          "support": 20
+        },
+        "rock": {
+          "precision": 0.65,
+          "recall": 0.65,
+          "f1": 0.65,
+          "support": 20
+        }
+      },
+      "top3_accuracy": 0.94
+    },
+    {
+      "n_tracks": 200,
+      "n_classes": 10,
+      "accuracy": 0.865,
+      "macro_f1": 0.8622377554777472,
+      "per_class": {
+        "blues": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523,
+          "support": 20
+        },
+        "classical": {
+          "precision": 0.8695652173913043,
+          "recall": 1.0,
+          "f1": 0.9302325581395349,
+          "support": 20
+        },
+        "country": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8,
+          "f1": 0.8421052631578947,
+          "support": 20
+        },
+        "disco": {
+          "precision": 0.8,
+          "recall": 0.6,
+          "f1": 0.6857142857142857,
+          "support": 20
+        },
+        "hiphop": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523,
+          "support": 20
+        },
+        "jazz": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9473684210526315,
+          "support": 20
+        },
+        "metal": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "support": 20
+        },
+        "pop": {
+          "precision": 0.8095238095238095,
+          "recall": 0.85,
+          "f1": 0.8292682926829268,
+          "support": 20
+        },
+        "reggae": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "support": 20
+        },
+        "rock": {
+          "precision": 0.6666666666666666,
+          "recall": 0.7,
+          "f1": 0.6829268292682927,
+          "support": 20
+        }
+      },
+      "top3_accuracy": 0.97
+    },
+    {
+      "n_tracks": 200,
+      "n_classes": 10,
+      "accuracy": 0.875,
+      "macro_f1": 0.8732450825454675,
+      "per_class": {
+        "blues": {
+          "precision": 0.95,
+          "recall": 0.95,
+          "f1": 0.95,
+          "support": 20
+        },
+        "classical": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "country": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091,
+          "support": 20
+        },
+        "disco": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8,
+          "f1": 0.8421052631578947,
+          "support": 20
+        },
+        "hiphop": {
+          "precision": 0.7894736842105263,
+          "recall": 0.75,
+          "f1": 0.7692307692307693,
+          "support": 20
+        },
+        "jazz": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1": 0.975609756097561,
+          "support": 20
+        },
+        "metal": {
+          "precision": 0.9473684210526315,
+          "recall": 0.9,
+          "f1": 0.9230769230769231,
+          "support": 20
+        },
+        "pop": {
+          "precision": 0.9047619047619048,
+          "recall": 0.95,
+          "f1": 0.926829268292683,
+          "support": 20
+        },
+        "reggae": {
+          "precision": 0.8125,
+          "recall": 0.65,
+          "f1": 0.7222222222222222,
+          "support": 20
+        },
+        "rock": {
+          "precision": 0.6818181818181818,
+          "recall": 0.75,
+          "f1": 0.7142857142857143,
+          "support": 20
+        }
+      },
+      "top3_accuracy": 0.98
+    },
+    {
+      "n_tracks": 199,
+      "n_classes": 10,
+      "accuracy": 0.8844221105527639,
+      "macro_f1": 0.8853916432478692,
+      "per_class": {
+        "blues": {
+          "precision": 0.8181818181818182,
+          "recall": 0.9,
+          "f1": 0.8571428571428571,
+          "support": 20
+        },
+        "classical": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 20
+        },
+        "country": {
+          "precision": 0.7727272727272727,
+          "recall": 0.85,
+          "f1": 0.8095238095238095,
+          "support": 20
+        },
+        "disco": {
+          "precision": 0.9411764705882353,
+          "recall": 0.8,
+          "f1": 0.8648648648648649,
+          "support": 20
+        },
+        "hiphop": {
+          "precision": 1.0,
+          "recall": 0.85,
+          "f1": 0.918918918918919,
+          "support": 20
+        },
+        "jazz": {
+          "precision": 0.9473684210526315,
+          "recall": 0.9473684210526315,
+          "f1": 0.9473684210526315,
+          "support": 19
+        },
+        "metal": {
+          "precision": 0.9047619047619048,
+          "recall": 0.95,
+          "f1": 0.926829268292683,
+          "support": 20
+        },
+        "pop": {
+          "precision": 0.8095238095238095,
+          "recall": 0.85,
+          "f1": 0.8292682926829268,
+          "support": 20
+        },
+        "reggae": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9,
+          "support": 20
+        },
+        "rock": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "support": 20
+        }
+      },
+      "top3_accuracy": 0.9597989949748744
+    }
+  ],
+  "accuracy_mean": 0.8708844221105527,
+  "accuracy_std": 0.01763000998552169,
+  "macro_f1_mean": 0.8703295511842247,
+  "macro_f1_std": 0.018095824984311358,
+  "pooled": {
+    "n_tracks": 999,
+    "n_classes": 10,
+    "accuracy": 0.8708708708708709,
+    "macro_f1": 0.8710372338570378,
+    "per_class": {
+      "blues": {
+        "precision": 0.9108910891089109,
+        "recall": 0.92,
+        "f1": 0.9154228855721394,
+        "support": 100
+      },
+      "classical": {
+        "precision": 0.9615384615384616,
+        "recall": 1.0,
+        "f1": 0.9803921568627451,
+        "support": 100
+      },
+      "country": {
+        "precision": 0.8037383177570093,
+        "recall": 0.86,
+        "f1": 0.8309178743961353,
+        "support": 100
+      },
+      "disco": {
+        "precision": 0.8494623655913979,
+        "recall": 0.79,
+        "f1": 0.8186528497409327,
+        "support": 100
+      },
+      "hiphop": {
+        "precision": 0.9157894736842105,
+        "recall": 0.87,
+        "f1": 0.8923076923076924,
+        "support": 100
+      },
+      "jazz": {
+        "precision": 0.9591836734693877,
+        "recall": 0.9494949494949495,
+        "f1": 0.9543147208121827,
+        "support": 99
+      },
+      "metal": {
+        "precision": 0.8921568627450981,
+        "recall": 0.91,
+        "f1": 0.900990099009901,
+        "support": 100
+      },
+      "pop": {
+        "precision": 0.8333333333333334,
+        "recall": 0.85,
+        "f1": 0.8415841584158416,
+        "support": 100
+      },
+      "reggae": {
+        "precision": 0.8924731182795699,
+        "recall": 0.83,
+        "f1": 0.8601036269430051,
+        "support": 100
+      },
+      "rock": {
+        "precision": 0.7019230769230769,
+        "recall": 0.73,
+        "f1": 0.7156862745098039,
+        "support": 100
+      }
+    }
+  },
+  "_note": "GTZAN 分层 5 折交叉验证；GTZAN 无官方划分且未提供艺术家信息，同一艺术家的多首曲目可能跨折，指标偏乐观，需在报告中披露"
+}

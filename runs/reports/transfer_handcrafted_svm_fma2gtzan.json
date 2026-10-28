@@ -1,0 +1,33 @@
+{
+  "n_tracks": 300,
+  "n_classes": 3,
+  "accuracy": 0.59,
+  "macro_f1": 0.5654938162947316,
+  "per_class": {
+    "hiphop": {
+      "precision": 0.7323943661971831,
+      "recall": 0.52,
+      "f1": 0.6081871345029239,
+      "support": 100
+    },
+    "pop": {
+      "precision": 0.4824120603015075,
+      "recall": 0.96,
+      "f1": 0.6421404682274248,
+      "support": 100
+    },
+    "rock": {
+      "precision": 0.9666666666666667,
+      "recall": 0.29,
+      "f1": 0.4461538461538462,
+      "support": 100
+    }
+  },
+  "top3_accuracy": 1.0,
+  "direction": "fma2gtzan",
+  "train_dataset": "fma_small",
+  "test_dataset": "gtzan",
+  "train_tracks": 2970,
+  "random_baseline": 0.3333333333333333,
+  "_note": "只用 GTZAN 与 FMA small 共有的 3 类；两数据集录音条件与曲风分布不同，GTZAN 又未提供艺术家信息，跨集指标应低于同集指标"
+}
