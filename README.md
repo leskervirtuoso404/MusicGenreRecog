@@ -1,478 +1,423 @@
-# 音乐流派识别系统（Music Genre Recognition）
-## 课程期中汇报材料 —— 项目立项 / 数据卡片 / 进度安排
+# 基于预训练音频表征的音乐流派自动识别系统
 
-> 项目目录：`d:\Desktop\program\Music Genre Recog`
-> 文档用途：直接作为期中汇报 PPT 的内容底稿，按「项目立项 → 数据卡片 → 进度安排」三块组织，每节均可拆成 1~3 页幻灯片。
-> 数据口径：以当前工程内 `runs/manifest.csv`、`runs/reports/*` 的真实产物为准（截至本次整理）。
+给一段音频，输出它最可能属于哪几个流派以及对应置信度。
+
+系统提供两条可对照的技术路线：**手工声学特征 + 传统分类器**（CPU 可跑、可解释），以及 **MERT 预训练表征 + 轻量分类头**（精度更高、需 GPU）。全部流程通过命令行完成，训练与评估可复现。
+
+| 基准 | 最佳配置 | 准确率 | 宏平均 F1 |
+|---|---|---:|---:|
+| FMA medium（16 类，长尾） | 多层 embedding + MLP | **0.6758** | 0.4677 |
+| FMA medium（16 类，长尾） | 多层 embedding + LogReg | 0.6633 | **0.4836** |
+| GTZAN（10 类，均衡） | 多层 embedding + LogReg | **0.9099** | **0.9095** |
+
+> 相关文档：[期中汇报材料](docs/midterm_report.md) ｜ [摇滚细分领域分析](docs/rock_subgenre_analysis.md)
 
 ---
 
 ## 目录
 
-- [一、项目立项](#一项目立项)
-- [二、数据卡片](#二数据卡片)
-- [三、进度安排（7~8 周）](#三进度安排78-周)
-- [附录 A：当前实验结果](#附录-a当前实验结果)
-- [附录 B：PPT 页面拆分建议](#附录-bppt-页面拆分建议)
+- [1. 环境准备](#1-环境准备)
+- [2. 数据准备](#2-数据准备)
+- [3. 首次运行](#3-首次运行)
+- [4. 完整流程（路线 C：预训练表征）](#4-完整流程路线-c预训练表征)
+- [5. 命令参考](#5-命令参考)
+- [6. 配置文件](#6-配置文件)
+- [7. 产物说明](#7-产物说明)
+- [8. 常见问题](#8-常见问题)
+- [9. 实验结果](#9-实验结果)
+- [10. 项目结构](#10-项目结构)
 
 ---
 
-# 一、项目立项
+## 1. 环境准备
 
-## 1.1 项目名称
+**Python ≥ 3.10**（本项目在 3.14 上验证）。安装依赖：
 
-**基于预训练音频表征的音乐流派自动识别系统**
-（Music Genre Recognition with Pretrained Audio Representations）
-
-- 副标题可用：从「手工声学特征 + 传统分类器」到「自监督预训练 embedding + 轻量分类头」的双路线实践。
-
-## 1.2 目标用户
-
-| 用户类型 | 典型场景 | 核心诉求 |
-|---|---|---|
-| 流媒体 / 音乐平台运营 | 曲库自动打标、歌单与频道生成 | 大批量、低成本、可解释的流派标签 |
-| 音乐推荐 / 搜索系统开发者 | 冷启动曲目、相似音乐检索 | 结构化流派特征，接入推荐与召回 |
-| DJ、音乐制作人、音乐教育者 | 曲库整理、教学素材归类 | 快速得到 Top-k 流派与置信度 |
-| 个人音乐收藏用户 | 本地曲库自动分类 | 单曲一键识别、离线可用的 CLI 工具 |
-
-## 1.3 解决什么问题（现状、痛点）
-
-**现状**
-
-主流音乐平台曲库规模已达千万级，但「流派」这一最基础的结构化标签，至今仍主要靠非音频手段获得。可以从三个层面看当前现状：
-
-**（1）流派标签目前是怎么来的**
-
-| 标签来源 | 覆盖情况 | 主要问题 |
-|---|---|---|
-| 发行商 / 版权方元数据 | 主流商业曲目覆盖较好 | 粒度粗、更新滞后；独立音乐与 UGC 几乎空白 |
-| 平台人工标注 / 众包运营 | 头部曲目有覆盖 | 逐首试听成本高、速度慢；不同标注者口径不一致 |
-| 用户行为推断（歌单、社区标签） | 长尾有一定覆盖 | 是间接信号，反映的是「用户怎么用」而非「音频是什么」 |
-
-也就是说：**真正基于音频内容本身判断流派的曲目占比很低**，绝大多数标签是「别人告诉我们的」，而不是「从声音里算出来的」。
-
-**（2）流派概念本身存在天然的不确定性**
-
-- **边界模糊**：Rock / Alternative / Indie / Punk 之间没有公认的硬边界，同一首歌被不同人归入不同流派很常见。
-- **多标签现实**：一首歌可以同时属于 Electronic 和 Pop，但工程落地时通常被压缩成单标签，必然损失信息。
-- **体系不统一**：不同平台与数据集的分类法互不兼容——本项目所用的 FMA 是 16 类、GTZAN 是 10 类，只有 hiphop / pop / rock 三类可直接对齐。
-- **长尾且持续演化**：新流派不断出现（Hyperpop、Phonk 等），标签体系需要长期维护，人工规则难以跟上。
-
-**（3）现有自动化手段的局限**
-
-- **音频指纹 / 检索匹配**：只能回答「这是不是某一首歌」，无法回答「这首是什么流派」。
-- **传统 MIR 特征 + 浅层分类器**：依赖人工设计特征（MFCC、谱质心、Chroma 等），实现简单、可解释，但跨数据集泛化能力弱——本项目实测该路线在 FMA small 上准确率仅 **0.4746**。
-- **端到端深度模型**：精度上限高，但需要大量标注数据与算力，训练周期长、可解释性差，且换数据集后往往需要重新调参。
-
-**痛点**
-
-| # | 痛点 | 具体表现 | 造成的后果 |
-|---|---|---|---|
-| 1 | **人工标注不可扩展** | 逐首试听 + 打标，单曲耗时以分钟计 | 无法覆盖千万级曲库，新增曲目长期处于「无标签」状态 |
-| 2 | **标签质量不稳定** | 标注者主观差异、元数据录入错误、同一曲目多平台标签冲突 | 下游模型学到噪声标签，评估结论不可信 |
-| 3 | **长尾类别被系统性忽视** | 热门流派样本充足，冷门流派极少——FMA 中 Rock 7103 首，Easy Listening 仅 21 首，相差 **338 倍** | 冷门流派召回率接近 0，宏平均 F1 被严重拖低（本项目初版仅 0.4230） |
-| 4 | **冷启动与 UGC 场景无标签** | 独立音乐人上传、现场录音、翻唱作品普遍缺少元数据 | 新曲目无法进入基于流派的推荐与检索通道 |
-| 5 | **跨数据集 / 跨平台迁移困难** | 录音条件、母带处理、标签体系均不同 | 在一个数据集上训练的模型换库即掉点——本项目 FMA→GTZAN 三共有类迁移准确率 **0.6467**，明显低于同集 0.87+ |
-| 6 | **下游任务强依赖流派** | 推荐召回、相似音乐检索、歌单生成、广告投放、版权结算都需要结构化流派字段 | 标签缺失或错误会逐级放大，影响用户体验与商业决策 |
-
-**本项目的切入点**
-
-> 用「音频 → 预训练表征 → 分类器」的自动化流水线，在 **GTZAN** 与 **FMA** 两套公开基准上验证：
-> ① 自动流派识别的可行性；② 预训练模型相对手工特征的增益；③ 长尾与跨数据集迁移的真实难度。
-
-针对上述痛点，本项目的对应关系是：
-
-| 痛点 | 本项目的应对 |
-|---|---|
-| 1 人工标注不可扩展 | 全自动流水线，单曲推理只需一条 CLI 命令 |
-| 2 标签质量不稳定 | 只用两套公开基准的官方标签，固定 seed 与官方划分，保证可复现 |
-| 3 长尾类别被忽视 | 分类头引入 `class_weight="balanced"`，配合多层表征后宏平均 F1 从 0.4230 提升到 **0.4836** |
-| 4 冷启动无标签 | 纯音频输入，不依赖任何元数据即可推断流派 |
-| 5 跨数据集迁移困难 | 单独设置 `transfer` 实验，如实测量并报告迁移掉点幅度 |
-| 6 下游依赖流派 | 输出 Top-k 流派 + 概率，可直接作为结构化字段接入下游 |
-
-## 1.4 输入数据
-
-| 项目 | 说明 |
-|---|---|
-| 输入形式 | 单个音频文件（`.mp3` / `.wav`） |
-| 采样率 / 声道 | 统一重采样到 **22050 Hz、单声道** |
-| 分析时长 | 每首截取前 **30 秒**（覆盖主歌/副歌，控制计算量） |
-| 训练切片 | 30 秒再切成 **10 个 3 秒切片**，切片级训练、曲目级聚合 |
-| 特征输入 | ① 102 维手工声学特征；② MERT-v1-95M 预训练 embedding（768 维单层 / 5376 维多层拼接） |
-
-## 1.5 对应 AI 任务
-
-| 维度 | 结论 |
-|---|---|
-| 任务类型 | **音频分类（Audio Classification）** |
-| 具体形式 | **单标签、多类别分类**（Single-label Multi-class Classification） |
-| 是否分割 | 否。3 秒切片只是「多示例采样」，不做像素/帧级语义分割 |
-| 是否检测 | 否。不定位事件起止时间，只输出整曲流派 |
-| 学习范式 | 预训练表征 + 监督分类头（线性探针 / MLP）；另设手工特征基线做对照 |
-
-> 汇报时可明确一句话：**这是「分类」任务，不是「分割」或「检测」任务；切片只是工程上的多示例处理手段。**
-
-## 1.6 输出结果
-
-**形式**
-
-- 命令行输出（CLI）：Top-k 流派及概率。
-- 结构化结果：可写入 JSON / 报告文件（评估阶段）。
-- 模型产物：`runs/models/*.joblib`，供 `predict` 子命令直接加载。
-
-**内容示例**
-
-```text
-输入：song.mp3
-输出：
-  Top-1  Rock          0.62
-  Top-2  Electronic    0.18
-  Top-3  Pop           0.09
+```bash
+pip install torch transformers librosa soundfile soxr numpy pandas scikit-learn joblib matplotlib tqdm
 ```
 
-**聚合方式**：先把 10 个 3 秒切片的概率按曲目平均，再取 argmax / Top-k。
+如需 GPU 加速，请按本机 CUDA 版本安装对应轮子的 PyTorch，例如：
 
-## 1.7 评价指标
+```bash
+pip install torch --index-url https://download.pytorch.org/whl/cu124
+```
 
-| 指标 | 作用 | 说明 |
-|---|---|---|
-| **Accuracy（准确率）** | 主指标 | 曲目级 Top-1 正确率 |
-| **Macro-F1（宏平均 F1）** | 长尾主指标 | 各类 F1 等权平均，暴露长尾类被牺牲的问题 |
-| **Top-3 Accuracy** | 用户体验指标 | 前 3 命中率，适合推荐场景 |
-| 逐类 Precision / Recall / F1 | 诊断指标 | 定位哪些流派难分 |
-| 混淆矩阵 | 错误分析 | 观察流派间的系统性混淆 |
-| 跨数据集迁移指标 | 泛化指标 | FMA→GTZAN 三共有类（hiphop/pop/rock） |
+验证 GPU 是否可用：
 
-> 汇报要点：**准确率与宏平均 F1 必须同时看**。FMA 是长尾分布，只看准确率会掩盖冷门流派「全军覆没」。
+```bash
+python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
+```
 
-## 1.8 为什么需要 AI
+### Windows 用户注意
 
-1. **声学模式高维且非线性**：节奏、音色、和声、频谱包络等特征维度高、交互复杂，人工规则难以覆盖。
-2. **流派边界模糊**：需要从数据中学习统计边界，而非硬编码规则。
-3. **规模不可人工**：数万至千万级曲目，只能依赖自动化模型。
-4. **预训练模型已具备通用音乐知识**：MERT 等自监督模型在海量音乐上预训练，可显著降低标注依赖。
-5. **可持续迭代**：模型可随新数据增量更新，人工标注体系难以快速扩展。
+若使用虚拟环境，请显式调用虚拟环境解释器，否则可能命中系统 Python 而报 `ModuleNotFoundError: No module named 'soundfile'`：
+
+```powershell
+& '.venv\Scripts\python.exe' -m src.cli predict --audio song.mp3
+```
+
+下文所有命令中的 `python` 均指「项目虚拟环境的解释器」，且**必须在项目根目录执行**。
 
 ---
 
-# 二、数据卡片
+## 2. 数据准备
 
-## 2.1 数据来源
+### 2.1 目录结构
 
-| 数据集 | 来源性质 | 说明 |
+系统默认从 `configs/default.yaml` 指定的位置读取数据：
+
+```
+dataset/
+├── GTZAN/
+│   └── genres/
+│       ├── blues/       *.wav
+│       ├── classical/   *.wav
+│       └── ...          （共 10 个流派，各 100 首）
+└── fma/
+    ├── fma_medium/      000/ 001/ ... （25000 首 mp3）
+    └── fma_metadata/
+        └── tracks.csv
+```
+
+### 2.2 下载
+
+两个脚本均支持断点续传、校验与解压：
+
+```bash
+# FMA medium（脚本会自动校验并解压）
+python dataset/scripts/download_fma.py --subset medium
+
+# GTZAN
+python dataset/scripts/download_gtzan.py
+```
+
+可选：由 `fma_medium` 硬链接出 `fma_small`（不额外占空间，便于复现 small 子集实验）：
+
+```bash
+python dataset/scripts/download_fma.py --link-small
+```
+
+> 本项目默认只使用 `fma_medium` 与 `GTZAN`，`fma_small` 非必需。
+
+### 2.3 生成统一清单
+
+```bash
+python -m src.cli build-manifest
+```
+
+产物：`runs/manifest.csv`，字段包括 `uid / dataset / path / label / label_norm / split / source_id / duration / readable`。
+
+清单阶段会逐文件探测可解码性，自动剔除损坏文件（本项目 26000 条原始记录中剔除 210 条）。加 `--no-probe` 可跳过探测以加快速度，但后续特征提取可能因坏文件中断。
+
+---
+
+## 3. 首次运行
+
+不依赖 GPU 的最小可用路径（以 GTZAN 手工特征基线为例）：
+
+```bash
+# 1) 生成清单
+python -m src.cli build-manifest
+
+# 2) 提取手工声学特征（CPU 多进程）
+python -m src.cli cache-features --jobs 8
+
+# 3) 训练与评估 GTZAN 5 折
+python -m src.cli train-baseline --dataset gtzan --model hgb --kind handcrafted
+
+# 4) 查看已保存的模型
+python -m src.cli predict --list-models
+
+# 5) 单曲识别
+python -m src.cli predict \
+  --audio "D:/music/song.mp3" \
+  --model-path runs/models/handcrafted_gtzan_hgb.joblib \
+  --topk 3
+```
+
+预期输出：
+
+```text
+文件     D:\music\song.mp3
+模型     handcrafted_gtzan_hgb.joblib
+       （特征 handcrafted / 数据集 gtzan / hgb）
+切片数   10
+预测结果：
+  1. rock            62.31%
+  2. metal           18.02%
+  3. pop              8.74%
+```
+
+> 首次提取全量手工特征耗时较长（约 25 万切片）。可先加 `--limit 200` 跑一小批确认流程正常，再去掉该参数重跑全量。
+
+---
+
+## 4. 完整流程（路线 C：预训练表征）
+
+### 4.1 单进程提取 embedding
+
+```bash
+# 单层（最后一层，768 维）
+python -m src.cli cache-embeddings --backbone mert95 --device cuda:0
+
+# 多层（第 6-12 层拼接，5376 维）
+python -m src.cli cache-embeddings --backbone mert95 --layers 6-12 --device cuda:0
+```
+
+首次运行会自动从 HuggingFace 下载 MERT-v1-95M 权重（约数百 MB）。若 `models/MERT-v1-95M/` 已存在，则优先使用本地权重。
+
+### 4.2 多进程分片并发（推荐）
+
+单进程时 GPU 大部分时间在等 CPU 解码音频。按行号取模拆成多片、每个进程锁定同一张卡，可把 GPU 利用率拉到接近 100%：
+
+```bash
+# 三个终端分别执行，只有 shard-index 不同
+python -m src.cli cache-embeddings --backbone mert95 --layers 6-12 --device cuda:0 --shard-index 0 --num-shards 3
+python -m src.cli cache-embeddings --backbone mert95 --layers 6-12 --device cuda:0 --shard-index 1 --num-shards 3
+python -m src.cli cache-embeddings --backbone mert95 --layers 6-12 --device cuda:0 --shard-index 2 --num-shards 3
+```
+
+各分片写入不同 `uid` 的文件，互不冲突；中断后重新执行即可断点续跑。
+
+### 4.3 训练与评估
+
+```bash
+# 单层
+python -m src.cli train-baseline --kind embed_mert95 --dataset both --model both
+
+# 多层（注意 kind 必须与缓存目录名一致）
+python -m src.cli train-baseline --kind embed_mert95_L6-12 --dataset both --model both
+```
+
+`--model both` 在 embedding 路线下会依次训练 `logreg` 与 `mlp`；在手工特征路线下为 `svm` 与 `hgb`。
+
+### 4.4 用训练好的模型推理
+
+```bash
+python -m src.cli predict \
+  --audio "D:/music/song.mp3" \
+  --model-path runs/models/embed_mert95_L6-12_fma_mlp.joblib \
+  --topk 5
+```
+
+模型文件内已保存特征来源、backbone、层号与类别列表，推理时会自动按相同口径提特征，无需手动指定 `--kind`。
+
+### 4.5 跨数据集迁移
+
+```bash
+python -m src.cli transfer --kind embed_mert95 --model logreg --direction fma2gtzan
+```
+
+只在 `hiphop / pop / rock` 三个共有类上训练与评估，结果写入 `runs/reports/transfer_*.json`。
+
+---
+
+## 5. 命令参考
+
+所有子命令均可加 `-h` 查看完整参数，例如 `python -m src.cli cache-embeddings -h`。
+
+### `build-manifest`
+
+| 参数 | 默认 | 说明 |
 |---|---|---|
-| **GTZAN** | 公开学术基准 | 10 个流派、每类 100 首、30 秒 wav，经典音乐流派基准 |
-| **FMA（Free Music Archive）** | 公开数据集 | 采用官方 `small`（8000 首）+ `medium`（17000 首）两个互不重叠子集，合并 **25000 首** |
+| `--config` | `configs/default.yaml` | 配置文件路径 |
+| `--out` | `runs/manifest.csv` | 输出清单路径 |
+| `--no-probe` | 关闭 | 跳过可解码性探测 |
 
-- 两套数据均为**公开数据**，不涉及私有/敏感数据。
-- 标签体系：FMA 使用官方 16 类流派标签；GTZAN 使用 10 类流派标签。
+### `cache-features`（路线 A）
 
-## 2.2 数据规模
+| 参数 | 默认 | 说明 |
+|---|---|---|
+| `--kind` | `handcrafted` | 缓存类别，决定输出子目录 |
+| `--jobs` | CPU 核数 - 1 | 并行进程数 |
+| `--limit` | 全部 | 仅处理清单前 N 条 |
 
-| 数据集 | 原始曲目数 | 可用曲目数 | 不可读 | 划分方式 |
-|---|---:|---:|---:|---|
-| GTZAN | 1000 | **999** | 1 | 分层 5 折（200/200/200/200/199） |
-| FMA medium（small+medium 合并） | 25000 | **24791** | 209 | 官方划分：train 19922 / val 2505 / test 2573 |
-| **合计** | **26000** | **25790** | **210** | — |
+### `cache-embeddings`（路线 C）
 
-**切片规模**
+| 参数 | 默认 | 说明 |
+|---|---|---|
+| `--backbone` | `mert95` | 可选 `mert95` / `mert330` / `ast` |
+| `--layers` | `last` | `last` / `mean` / `6-12`（拼接）/ `6,9,12`（拼接） |
+| `--device` | 自动 | `cuda:0` / `cpu` |
+| `--batch-size` | `16` | 显存不足时调小（如 8 或 4） |
+| `--shard-index` | `0` | 当前分片序号（0-based） |
+| `--num-shards` | `1` | 分片总数，>1 时按行号取模拆分 |
+| `--limit` | 全部 | 仅处理清单前 N 条 |
 
-- GTZAN：约 **9981** 个 3 秒切片。
-- FMA medium：约 **233450** 个 3 秒切片（部分曲目短于 30 秒，切片数略少于 10×曲目数）。
-- 手工特征路线：FMA 共 **247859** 个切片（切片口径与音频解码略有差异）。
+`--layers` 与输出维度（MERT-95M，12 层 × 768）：
 
-## 2.3 数据类型
+| 取值 | 含义 | 单切片维度 |
+|---|---|---:|
+| `last` | 仅最后一层 | 768 |
+| `mean` | 各层时序均值再平均 | 768 |
+| `6-12` | 第 6~12 层拼接 | 5376 |
+| `6,9,12` | 指定层拼接 | 2304 |
 
-| 维度 | 内容 |
+### `train-baseline`
+
+| 参数 | 默认 | 说明 |
+|---|---|---|
+| `--dataset` | `both` | `fma` / `gtzan` / `both` |
+| `--model` | `both` | `svm` / `hgb` / `logreg` / `mlp` / `both` |
+| `--kind` | `handcrafted` | 特征来源，须与缓存目录名一致 |
+
+训练产物：`runs/models/{kind}_{dataset}_{model}.joblib`；评估产物：`runs/reports/{kind}_{dataset}_{model}.json` 与混淆矩阵 PNG。
+
+### `predict`
+
+| 参数 | 默认 | 说明 |
+|---|---|---|
+| `--audio` | — | 待识别音频路径（必填，或改用 `--list-models`） |
+| `--model-path` | `runs/models/handcrafted_fma_svm.joblib` | 模型文件 |
+| `--topk` | `3` | 输出前 k 个候选 |
+| `--list-models` | 关闭 | 列出 `runs/models/` 下所有 `.joblib` |
+
+### `transfer`
+
+| 参数 | 默认 | 说明 |
+|---|---|---|
+| `--direction` | `fma2gtzan` | `fma2gtzan` / `gtzan2fma` |
+| `--kind` | `handcrafted` | 特征来源 |
+| `--model` | `svm` | `svm` / `hgb` / `logreg` |
+
+---
+
+## 6. 配置文件
+
+`configs/default.yaml`：
+
+| 键 | 默认值 | 说明 |
+|---|---|---|
+| `seed` | `42` | 随机种子，保证可复现 |
+| `paths.fma_audio` | `dataset/fma/fma_medium` | FMA 音频目录 |
+| `paths.fma_tracks` | `dataset/fma/fma_metadata/tracks.csv` | FMA 元数据 |
+| `paths.gtzan_audio` | `dataset/GTZAN/genres` | GTZAN 音频目录 |
+| `paths.runs` | `runs` | 所有产物根目录 |
+| `audio.sample_rate` | `22050` | 手工特征路线的采样率 |
+| `audio.mono` | `true` | 单声道 |
+| `audio.clip_seconds` | `30` | 单曲最长分析时长 |
+| `audio.segment_seconds` | `3` | 切片长度 |
+| `features.n_mels` | `128` | 梅尔滤波器数 |
+| `features.n_fft` | `2048` | FFT 窗口大小 |
+| `features.hop_length` | `512` | 帧移 |
+
+所有相对路径均以**项目根目录**为基准解析。
+
+> 注意：MERT 路线固定使用 24 kHz（模型要求），不受 `audio.sample_rate` 影响。
+
+---
+
+## 7. 产物说明
+
+| 路径 | 内容 |
 |---|---|
-| 模态 | **音频（一维时序信号）** |
-| 文件格式 | GTZAN：`.wav`；FMA：`.mp3` |
-| 采样率 | 22050 Hz（统一） |
-| 声道 | 单声道（统一） |
-| 时长 | GTZAN ≈ 30.02 s；FMA ≈ 29.98 s（截取后） |
-| 标签 | 离散类别字符串（流派名） |
+| `runs/manifest.csv` | 统一数据清单 |
+| `runs/features/{kind}/{dataset}/{uid}.npy` | 每首曲目的切片特征矩阵，形状 `(n_segments, dim)` |
+| `runs/models/{kind}_{dataset}_{model}.joblib` | 模型包（含特征来源、backbone、layers、类别列表、维度） |
+| `runs/reports/*.json` | 评估指标（准确率、宏 F1、逐类指标、混淆矩阵） |
+| `runs/reports/confusion_*.png` | 混淆矩阵图 |
 
-## 2.4 标签类型
+**缓存按 `uid` 落盘**，已存在的文件会被自动跳过，因此支持断点续跑。
 
-- **单标签、多类别（Single-label Multi-class）**。
-- 标签为**离散流派名**，不是连续值、不是多标签集合。
-- 两套数据标签粒度不一致：
-  - FMA：16 类（Rock、Electronic、Experimental、Hip-Hop、Folk、Instrumental、Pop、International、Classical、Old-Time / Historic、Jazz、Country、Soul-RnB、Spoken、Blues、Easy Listening）。
-  - GTZAN：10 类（blues、classical、country、disco、hiphop、jazz、metal、pop、reggae、rock）。
-  - 仅 **hiphop / pop / rock** 三类可对齐，用于跨数据集迁移实验。
+### 缓存复用注意事项
 
-## 2.5 类别分布
-
-### FMA medium（16 类，长尾显著）
-
-| 流派 | 曲目数 | 占比 |
-|---|---:|---:|
-| Rock | 7103 | 28.41% |
-| Electronic | 6314 | 25.26% |
-| Experimental | 2251 | 9.00% |
-| Hip-Hop | 2201 | 8.80% |
-| Folk | 1519 | 6.08% |
-| Instrumental | 1350 | 5.40% |
-| Pop | 1186 | 4.74% |
-| International | 1018 | 4.07% |
-| Classical | 619 | 2.48% |
-| Old-Time / Historic | 510 | 2.04% |
-| Jazz | 384 | 1.54% |
-| Country | 178 | 0.71% |
-| Soul-RnB | 154 | 0.62% |
-| Spoken | 118 | 0.47% |
-| Blues | 74 | 0.30% |
-| Easy Listening | 21 | 0.08% |
-| **合计** | **25000** | **100%** |
-
-- **最大/最小类别比 ≈ 338 : 1**（Rock 7103 vs Easy Listening 21）。
-- 前 2 类合计占 **53.7%**，后 6 类合计不足 **5%**。
-
-### GTZAN（10 类，完全均衡）
-
-| 流派 | 曲目数 |
-|---|---:|
-| blues / classical / country / disco / hiphop / jazz / metal / pop / reggae / rock | 各 100 |
-| **合计** | **1000** |
-
-![FMA 类别分布](docs/figures/fma_class_distribution.png)
-
-![GTZAN 类别分布](docs/figures/gtzan_class_distribution.png)
-
-> 汇报口径：**FMA 用来暴露真实世界的长尾问题，GTZAN 用来做均衡条件下的对照**；两套基准互补。
-
-## 2.6 数据清洗措施
-
-1. **统一清单（manifest）**：扫描原始目录，生成统一字段：`uid / dataset / path / label / label_norm / split / source_id / duration / readable`。
-2. **可读性探测**：逐文件尝试解码，剔除损坏文件（FMA 209 首、GTZAN 1 首），避免训练时中断。
-3. **时长约束**：统一截取前 30 秒；过短音频在切片阶段自然丢弃，不参与训练。
-4. **格式归一**：统一重采样到 22050 Hz、单声道，消除采样率/声道差异。
-5. **标签规范化**：统一大小写与空格，生成 `label_norm`（如 `Hip-Hop → hiphop`），保证跨集可对齐。
-6. **去重与合并**：FMA `small` 是 `medium` 的子集（官方为硬链接），合并时按 `uid` 去重，避免重复计入。
-7. **划分隔离**：FMA 严格采用官方 train/val/test；GTZAN 采用预置分层 5 折，避免自造划分带来的泄漏。
-8. **异常值处理**：对超长/超短、静音、解码失败样本统一在清单层过滤并记录数量，保证实验可复现。
-
-## 2.7 数据增强措施
-
-**已采用（隐式增强）**
-
-- **多切片采样**：每首 30 秒切成 10 个 3 秒切片，作为多示例训练样本，等价于对时间位置的随机覆盖。
-- **曲目级概率平均**：推理时对多切片概率求平均，降低单切片噪声。
-
-**计划采用（显式增强，待实验验证）**
-
-| 增强手段 | 目的 | 备注 |
-|---|---|---|
-| 随机时间裁剪 / 片段抖动 | 提升时间鲁棒性 | 与现有切片策略兼容 |
-| 音高偏移（±2 半音） | 缓解调性偏差 | 需保持流派语义 |
-| 时间拉伸（0.9~1.1×） | 缓解速度偏差 | 注意与节奏特征解耦 |
-| 加性噪声 / 音量扰动 | 提升录音条件鲁棒性 | 模拟低质量音源 |
-| SpecAugment（时频掩码） | 正则化 embedding 模型 | 作用于梅尔谱输入 |
-| Mixup | 缓解长尾过拟合 | 需谨慎，流派标签线性混合可能失真 |
-
-> 汇报口径：**当前阶段以「多切片采样」为主，显式增强作为下一阶段消融实验内容**，避免夸大已完成工作。
-
-## 2.8 存在的其他数据问题及措施
-
-| 问题 | 影响 | 已采取措施 | 后续计划 |
-|---|---|---|---|
-| **类别长尾（338:1）** | 冷门类 F1 趋近 0，宏 F1 被拖低 | 分类头加 `class_weight="balanced"`；HGB 使用平衡样本权重 | 重采样 / 类别均衡损失 / 分层采样 |
-| **坏文件（210 首）** | 训练中断、特征缺失 | 清单阶段探测并剔除 | 记录失败清单，支持断点续跑 |
-| **录音条件差异** | 跨数据集分布偏移 | 统一采样率/声道/时长 | 域适应、标准化、重采样增强 |
-| **标签粒度不一致（16 vs 10 类）** | 无法直接合并训练 | 仅用 3 个共有类做迁移实验 | 构建标签映射表，扩展到更多共有类 |
-| **GTZAN 无艺术家信息** | 同艺术家曲目可能跨折，指标偏乐观 | 报告中明确标注该局限 | 引入艺术家分组划分或换用带艺术家信息的数据 |
-| **FMA 元数据噪声** | 少量标签可能错误 | 使用官方标签，不做二次清洗 | 标签噪声学习 / 置信学习 |
-| **切片口径差异** | 手工特征与 embedding 切片数不同 | 统一 30 秒 / 3 秒配置 | 统一解码与切片实现 |
+缓存目录名只编码 `backbone` 与 `layers`，**不包含切片长度**。若修改 `audio.segment_seconds`（例如 3 → 10），新旧特征会写入同一目录并被误认为已完成，从而混入不同口径的数据。修改切片配置前，请先更换 `--kind` 或手动迁移/清空对应缓存目录。
 
 ---
 
-# 三、进度安排（7~8 周）
+## 8. 常见问题
 
-## 3.1 总览
+**`ModuleNotFoundError: No module named 'soundfile'`**
+命中了系统 Python。改用虚拟环境解释器：`& '.venv\Scripts\python.exe' -m src.cli ...`。
 
-> 按 **8 周**排布（可压缩为 7 周：将 W7 与 W8 合并）。覆盖：发现问题 → 问题定义 → 需求分析 → 数据处理 → 模型选择 → 模型训练 → 实验评价 → 系统实现 → 部署优化。
+**`CUDA out of memory`**
+调小 `--batch-size`（16 → 8 → 4），或改用 `--device cpu`（会很慢）。
 
-| 周次 | 阶段 | 核心任务 | 交付物 | 状态 |
-|---|---|---|---|---|
-| W1 | 发现问题 | 选题调研、文献阅读、明确流派识别价值与难点 | 选题报告、竞品/论文综述 | ✅ 已完成 |
-| W2 | 问题定义 + 需求分析 | 明确任务边界（分类而非分割/检测）、用户与场景、指标口径 | 需求说明、指标定义 | ✅ 已完成 |
-| W3 | 数据处理 | 数据采集、清单构建、清洗、切片与特征缓存 | `manifest.csv`、特征缓存 | ✅ 已完成 |
-| W4 | 模型选择 | 路线 A（手工特征+SVM/HGB）与路线 C（MERT embedding）选型 | 模型方案对比、基线代码 | ✅ 已完成 |
-| W5 | 模型训练 | GPU embedding 提取、分片并发、两套基准训练 | 训练日志、模型权重 | ✅ 已完成 |
-| W6 | 实验评价 | 双基准评估、长尾分析、跨数据集迁移、提分消融 | 评估报告、混淆矩阵 | 🔄 进行中 |
-| W7 | 系统实现 | 统一 CLI、单曲推理、模型持久化 | CLI 工具链、`predict` 可用 | ✅ 基本完成 |
-| W8 | 部署优化 | 性能优化、缓存复用、文档与演示、最终答辩 | 演示 Demo、最终报告 | ⏳ 待进行 |
+**GPU 利用率低（约 10%~30%）**
+属正常现象：瓶颈在 CPU 解码。使用 [多进程分片](#42-多进程分片并发推荐) 可显著提升。
 
-## 3.2 阶段任务拆解
+**特征维度不匹配**
+`--kind` 与模型期望不一致。例如模型由 `embed_mert95_L6-12` 训练，推理时却取到单层缓存。检查模型包中的 `layers` 字段。
 
-### W1 发现问题（已完成）
+**`ConvergenceWarning: max_iter reached`**
+LogisticRegression 在 5376 维上迭代不足。属已知问题，不影响可用性；提高 `max_iter` 或改用 `mlp` 可获得更优结果。
 
-- 调研音乐流派识别的研究与工业现状（GTZAN/FMA 基准、传统特征 vs 深度学习）。
-- 明确核心矛盾：**人工标注不可扩展 vs 曲库规模爆炸**。
-- 形成选题：以公开基准验证「预训练表征 + 轻量分类头」的可行性与增益。
+**个别曲目提取失败**
+通常是损坏文件。日志会打印失败 `uid`，其余曲目不受影响；重新执行命令会自动跳过已完成部分。
 
-### W2 问题定义 + 需求分析（已完成）
+**跨数据集迁移类别报错**
+两套数据只有 `hiphop / pop / rock` 三类可对齐，迁移实验仅在这三类上进行。
 
-- 任务定义：**单标签多类别音频分类**，输出 Top-k 流派。
-- 需求拆解：
-  - 功能需求：批量特征提取、训练评估、单曲推理、跨数据集迁移。
-  - 非功能需求：可复现（固定 seed / 官方划分）、可断点续跑、CPU/GPU 可切换。
-- 指标口径：Accuracy + Macro-F1 双主指标，辅以 Top-3、逐类 F1、混淆矩阵。
-
-### W3 数据处理（已完成）
-
-- 构建统一清单：26000 条原始记录 → 25790 条可用。
-- 清洗：坏文件剔除、重采样、单声道、30 秒截断、标签规范化、去重。
-- 切片与特征缓存：按 `uid` 落盘，支持断点续跑。
-- 产出：`runs/manifest.csv`、`runs/features/{kind}/{dataset}/{uid}.npy`。
-
-### W4 模型选择（已完成）
-
-| 路线 | 特征 | 分类器 | 定位 |
-|---|---|---|---|
-| 路线 A（基线） | 102 维手工声学特征（MFCC、谱质心/带宽/滚降/平坦度、对比度、ZCR、RMS、Chroma、Tonnetz） | SVM（RBF）/ HGB | 可解释、CPU 友好、作为下界 |
-| 路线 C（主方案） | MERT-v1-95M 预训练 embedding：单层 768 维 / 多层 6-12 拼接 5376 维 | Logistic Regression / MLP | 表征能力强、准确率上限高 |
-
-- 关键工程决策：embedding 按切片缓存；多层特征用 forward hook 抓取（解决 transformers 5.x 下 `hidden_states=None` 的问题）。
-
-### W5 模型训练（已完成）
-
-- 单卡 GPU（RTX 4070 Laptop）多进程分片并发，GPU 利用率提升至 ~99%。
-- 完成 FMA medium 24786 首、GTZAN 999 首的单层与多层 embedding 缓存。
-- 完成两条路线在两套基准上的训练与评估。
-
-### W6 实验评价（进行中）
-
-- 已完成：单层/多层 × logreg/mlp 的全量对比；GTZAN 5 折；FMA 官方 test。
-- 进行中：
-  - 路线 A 在 FMA medium 上的 before 对照（当前 RBF SVC 在 24.7 万切片上过慢，计划改用 HGB 或降采样重跑）。
-  - logreg 在 5376 维上 `max_iter=1000` 未收敛，计划提高迭代上限再刷一版。
-  - 显式数据增强的消融实验。
-
-### W7 系统实现（基本完成）
-
-统一 CLI（`python -m src.cli <子命令>`）：
-
-| 子命令 | 作用 |
-|---|---|
-| `build-manifest` | 扫描 GTZAN + FMA 生成统一清单 |
-| `cache-features` | 批量提取并缓存手工特征 |
-| `cache-embeddings` | 批量提取 MERT embedding（支持 `--layers`、`--shard-index/--num-shards`） |
-| `train-baseline` | 训练与评估（支持 `--kind`、`--model svm/hgb/logreg/mlp`） |
-| `predict` | 单曲 Top-k 推理 |
-| `transfer` | 跨数据集迁移实验（3 共有类） |
-
-- 模型持久化：`runs/models/*.joblib` 内含特征来源、backbone、layers、类别列表，保证推理与训练口径一致。
-
-### W8 部署优化（待进行）
-
-- 性能：embedding 缓存复用、批量推理、CPU/GPU 自适应。
-- 工程：日志与错误处理、失败清单、配置化路径。
-- 交付：一键复现脚本、演示 Demo、最终报告与答辩材料。
-- 可选：封装为本地服务（FastAPI）或桌面端入口。
-
-## 3.3 当前进展（期中节点）
-
-**已完成**
-
-- 数据：26000 条原始数据清洗为 25790 条可用；FMA 官方划分 + GTZAN 5 折。
-- 特征：102 维手工特征；768 维单层 embedding；5376 维多层 embedding。
-- 模型：路线 A（SVM/HGB）与路线 C（logreg/MLP）全部可训练、可评估、可保存。
-- 系统：6 个 CLI 子命令可用。
-
-**关键结果（详见附录 A）**
-
-- FMA medium：多层 embedding + MLP 准确率 **0.6758**，多层 + logreg 宏 F1 **0.4836**。
-- GTZAN：多层 embedding + logreg 准确率 **0.9099**、宏 F1 **0.9095**。
-- 相比初版单层 logreg：FMA 准确率 **+2.0pt**、宏 F1 **+6.1pt**；GTZAN 准确率 **+4.1pt**。
-
-**待完成**
-
-- 路线 A 的 FMA medium before 对照。
-- logreg 收敛优化与显式数据增强消融。
-- 部署优化与最终演示。
-
-## 3.4 风险与应对
-
-| 风险 | 影响 | 应对 |
-|---|---|---|
-| 长尾类样本极少（Easy Listening 21 首） | 该类指标波动大、F1 可能为 0 | 报告中单列支持数；采用宏 F1；后续重采样/均衡损失 |
-| RBF SVC 在 24.7 万切片上过慢 | 路线 A 对照延期 | 改用 HGB / 线性 SVM / 降采样 |
-| logreg 未收敛 | 结果未达上限 | 提高 `max_iter`、特征标准化、换 solver |
-| GTZAN 无艺术家信息 | 指标偏乐观 | 报告中明确局限，不夸大结论 |
-| 跨数据集域差异 | 迁移指标偏低 | 作为真实难度如实报告，后续做域适应 |
-| GPU 单卡资源有限 | 特征提取耗时长 | 多进程分片 + 缓存复用 + 断点续跑 |
+**`predict` 找不到默认模型**
+默认路径为 `runs/models/handcrafted_fma_svm.joblib`。先用 `--list-models` 查看实际存在的模型，再通过 `--model-path` 指定。
 
 ---
 
-# 附录 A：当前实验结果
+## 9. 实验结果
 
-## A.1 主线结果（路线 C）
+### 9.1 FMA medium（官方 test，2551 首）
 
-![模型对比](docs/figures/model_comparison.png)
-
-| 数据集 | 配置 | 准确率 | 宏平均 F1 |
-|---|---|---:|---:|
-| FMA medium(test) | 单层 embed_mert95 + logreg（初版基线） | 0.6558 | 0.4230 |
-| FMA medium(test) | 单层 + logreg + class_weight | 0.6100 | 0.4311 |
-| FMA medium(test) | 单层 + mlp | 0.6507 | 0.4156 |
-| FMA medium(test) | **多层 L6-12 + logreg** | **0.6633** | **0.4836** |
-| FMA medium(test) | **多层 L6-12 + mlp** | **0.6758** | 0.4677 |
-| GTZAN(5 折) | 单层 + logreg（初版基线） | 0.8689 | 0.8683 |
-| GTZAN(5 折) | 单层 + mlp | 0.8599 | 0.8606 |
-| GTZAN(5 折) | **多层 L6-12 + logreg** | **0.9099** | **0.9095** |
-| GTZAN(5 折) | 多层 L6-12 + mlp | 0.8969 | 0.8961 |
-
-**结论**
-
-1. **多层 embedding 是最大增益来源**：GTZAN +4.1pt、FMA +2.0pt（配 MLP），且是唯一让准确率与宏 F1 同时上升的改动。
-2. **分类头各有所长**：MLP 在 FMA 准确率最高；logreg + class_weight 在宏 F1 与 GTZAN 上更优。
-3. **class_weight 是「换指标」而非单纯提分**：单层上准确率 −4.6pt、宏 F1 +0.8pt；配合多层后宏 F1 从 0.4230 提升到 0.4836。
-
-## A.2 路线 A 基线（FMA small / GTZAN）
-
-| 数据集 | 模型 | 准确率 | 宏平均 F1 |
-|---|---|---:|---:|
-| FMA small(test) | handcrafted + svm | 0.4669 | 0.4655 |
-| FMA small(test) | handcrafted + hgb | 0.4746 | 0.4734 |
-| GTZAN(5 折) | handcrafted + svm | 0.8228 | 0.8209 |
-| GTZAN(5 折) | handcrafted + hgb | 0.8278 | 0.8269 |
-
-> 说明：路线 A 的 FMA medium 版本尚未完成（RBF SVC 过慢），上表为 small 子集结果，仅作方法对照。
-
-## A.3 跨数据集迁移（FMA → GTZAN，3 共有类）
-
-| 特征/模型 | 准确率 | 宏平均 F1 | Top-3 |
+| 配置 | 准确率 | 宏平均 F1 | Top-3 |
 |---|---:|---:|---:|
-| handcrafted + svm | 0.5900 | 0.5655 | 1.0000 |
-| embed_mert95 + logreg | 0.6467 | 0.6312 | 1.0000 |
+| 单层 + LogReg（初版） | 0.6558 | 0.4230 | 0.8503 |
+| 单层 + LogReg + class_weight | 0.6100 | 0.4311 | 0.8142 |
+| 单层 + MLP | 0.6507 | 0.4156 | — |
+| **多层 L6-12 + LogReg** | 0.6633 | **0.4836** | 0.8510 |
+| **多层 L6-12 + MLP** | **0.6758** | 0.4677 | — |
 
-> 结论：预训练表征在跨数据集场景下同样更稳；但两集录音条件与分布不同，迁移指标明显低于同集指标，符合预期。
+### 9.2 GTZAN（分层 5 折）
 
----
+| 配置 | 准确率 | 宏平均 F1 |
+|---|---:|---:|
+| 手工特征 + HGB | 0.8278 | 0.8269 |
+| 单层 + LogReg（初版） | 0.8689 | 0.8683 |
+| **多层 L6-12 + LogReg** | **0.9099** | **0.9095** |
+| 多层 L6-12 + MLP | 0.8969 | 0.8961 |
 
-# 附录 B：PPT 页面拆分建议
+### 9.3 跨数据集迁移（FMA → GTZAN，3 共有类）
 
-| 页码 | 页面 | 内容来源 |
-|---|---|---|
-| 1 | 封面 | 项目名称、姓名/学号、日期 |
-| 2 | 目录 | 三大块：立项 / 数据卡片 / 进度 |
-| 3 | 项目立项：背景与痛点 | 1.3 |
-| 4 | 项目立项：目标用户与场景 | 1.2 |
-| 5 | 项目立项：任务定义与输入输出 | 1.4 / 1.5 / 1.6 |
-| 6 | 项目立项：评价指标与为什么需要 AI | 1.7 / 1.8 |
-| 7 | 数据卡片：来源、规模、类型、标签 | 2.1 ~ 2.4 |
-| 8 | 数据卡片：类别分布（FMA 长尾） | 2.5 + `fma_class_distribution.png` |
-| 9 | 数据卡片：类别分布（GTZAN 均衡）与两集对比 | 2.5 + `gtzan_class_distribution.png` |
-| 10 | 数据卡片：清洗措施 | 2.6 |
-| 11 | 数据卡片：增强措施与数据问题 | 2.7 / 2.8 |
-| 12 | 进度安排：8 周甘特/总览 | 3.1 |
-| 13 | 进度安排：已完成工作 | 3.3 |
-| 14 | 阶段成果：模型对比 | 附录 A.1 + `model_comparison.png` |
-| 15 | 问题与风险、下一步计划 | 3.4 + 3.3 待完成 |
-| 16 | 致谢 / Q&A | — |
+| 特征 / 模型 | 准确率 | 宏平均 F1 |
+|---|---:|---:|
+| 手工特征 + SVM | 0.5900 | 0.5655 |
+| 预训练表征 + LogReg | **0.6467** | **0.6312** |
+
+**结论**：多层预训练表征是最大增益来源；准确率与宏平均 F1 必须同时看——FMA 长尾场景下二者相差约 18 个百分点，只看准确率会掩盖冷门类别失效。
 
 ---
 
-*文档生成说明：所有数字取自工程内 `runs/manifest.csv` 与 `runs/reports/*`；图表由 `docs/figures/` 下 PNG 提供。*
+## 10. 项目结构
+
+```
+Music Genre Recog/
+├── configs/
+│   └── default.yaml            全局配置
+├── dataset/
+│   └── scripts/                数据集下载与校验脚本
+├── docs/
+│   ├── figures/                统计图（类别分布、模型对比）
+│   ├── midterm_report.md       期中汇报材料
+│   └── rock_subgenre_analysis.md
+├── models/
+│   └── MERT-v1-95M/            本地模型权重（不入库，首次运行自动下载）
+├── runs/                       所有产物（不入库）
+│   ├── manifest.csv
+│   ├── features/               特征缓存
+│   ├── models/                 模型权重
+│   └── reports/                评估指标与图表
+├── src/
+│   ├── cli.py                  统一命令行入口
+│   ├── common/
+│   │   ├── audio.py            音频加载与重采样
+│   │   ├── cache.py            批量特征缓存
+│   │   ├── config.py           配置解析
+│   │   ├── features.py         手工声学特征
+│   │   ├── manifest.py         清单构建
+│   │   └── metrics.py          指标与聚合
+│   └── ml/
+│       ├── baseline.py         训练与评估
+│       ├── embedding.py        MERT 表征提取
+│       ├── predict.py          单曲推理
+│       └── transfer.py         跨数据集迁移
+└── README.md
+```
