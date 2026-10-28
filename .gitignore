@@ -12,10 +12,9 @@ dataset/gtzan/
 # 模型权重（从 HuggingFace 下载，不入库）
 models/
 
-# 实验中间产物（特征缓存、日志、清单）
+# 实验中间产物（特征缓存、日志、清单）；reports 下的结果保留
 runs/*
 !runs/reports/
-runs/reports/*.png
 
 # 压缩包与临时文件
 *.rar

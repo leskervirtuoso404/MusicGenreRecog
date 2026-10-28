@@ -26,6 +26,7 @@
 - [8. 常见问题](#8-常见问题)
 - [9. 实验结果](#9-实验结果)
 - [10. 项目结构](#10-项目结构)
+- [11. 图像清单与来源](#11-图像清单与来源)
 
 ---
 
@@ -421,3 +422,47 @@ Music Genre Recog/
 │       └── transfer.py         跨数据集迁移
 └── README.md
 ```
+
+---
+
+## 11. 图像清单与来源
+
+仓库共纳入 **17 张 PNG**：3 张文档配图 + 14 张实验结果图。所有图片均可由仓库内代码与数据重新生成；`runs/reports_small/` 下的早期对照图不入库，避免与主线结果混淆。
+
+### 11.1 文档配图（`docs/figures/`）
+
+| 文件 | 内容 | 数据来源 |
+|---|---|---|
+| `fma_class_distribution.png` | FMA medium 16 类曲目数分布（长尾） | `runs/manifest.csv` 按 `label` 聚合 |
+| `gtzan_class_distribution.png` | GTZAN 10 类曲目数分布（均衡） | `runs/manifest.csv` 按 `label` 聚合 |
+| `model_comparison.png` | 单层/多层 × LogReg/MLP 的准确率与宏 F1 对比 | `runs/reports/*.json` 汇总 |
+
+> 这三张图的绘制脚本为临时统计脚本，未纳入仓库；数据源与聚合口径即上表所列，可按 [第 2 节](#2-数据准备) 重建清单后重绘。
+
+### 11.2 实验结果图（`runs/reports/`）
+
+**混淆矩阵**：由 `src/common/metrics.py` 的 `save_confusion()` 生成（按真实类别归一化，dpi=140），每次 `train-baseline` 训练结束自动写出。
+
+| 文件 | 对应命令 |
+|---|---|
+| `confusion_fma_baseline_hgb.png` | `train-baseline --dataset fma --kind handcrafted --model hgb` |
+| `confusion_fma_baseline_svm.png` | `train-baseline --dataset fma --kind handcrafted --model svm` |
+| `confusion_fma_embed_mert95_logreg.png` | `train-baseline --dataset fma --kind embed_mert95 --model logreg` |
+| `confusion_fma_embed_mert95_mlp.png` | `train-baseline --dataset fma --kind embed_mert95 --model mlp` |
+| `confusion_fma_embed_mert95_L6-12_logreg.png` | `train-baseline --dataset fma --kind embed_mert95_L6-12 --model logreg` |
+| `confusion_fma_embed_mert95_L6-12_mlp.png` | `train-baseline --dataset fma --kind embed_mert95_L6-12 --model mlp` |
+| `confusion_gtzan_baseline_hgb.png` | `train-baseline --dataset gtzan --kind handcrafted --model hgb` |
+| `confusion_gtzan_baseline_svm.png` | `train-baseline --dataset gtzan --kind handcrafted --model svm` |
+| `confusion_gtzan_embed_mert95_logreg.png` | `train-baseline --dataset gtzan --kind embed_mert95 --model logreg` |
+| `confusion_gtzan_embed_mert95_mlp.png` | `train-baseline --dataset gtzan --kind embed_mert95 --model mlp` |
+| `confusion_gtzan_embed_mert95_L6-12_logreg.png` | `train-baseline --dataset gtzan --kind embed_mert95_L6-12 --model logreg` |
+| `confusion_gtzan_embed_mert95_L6-12_mlp.png` | `train-baseline --dataset gtzan --kind embed_mert95_L6-12 --model mlp` |
+
+> 文件名规则：`confusion_{dataset}_{prefix}_{model}.png`，其中 `prefix` 在手工特征路线下为 `baseline`，在 embedding 路线下为 `--kind` 的值。
+
+**跨数据集迁移图**：由 `src/ml/transfer.py` 生成，仅含 `hiphop / pop / rock` 三个共有类。
+
+| 文件 | 对应命令 |
+|---|---|
+| `transfer_handcrafted_svm_fma2gtzan.png` | `transfer --kind handcrafted --model svm --direction fma2gtzan` |
+| `transfer_embed_mert95_logreg_fma2gtzan.png` | `transfer --kind embed_mert95 --model logreg --direction fma2gtzan` |
