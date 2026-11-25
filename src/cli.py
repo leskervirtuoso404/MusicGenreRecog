@@ -11,7 +11,7 @@ import argparse
 import sys
 
 from src.common import cache, manifest
-from src.ml import baseline, embedding, predict, transfer
+from src.ml import baseline, embedding, predict, predict_v2, transfer
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -60,6 +60,15 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--topk", type=int, default=3)
     p.add_argument("--list-models", action="store_true")
     p.set_defaults(func=predict.main)
+
+    p = sub.add_parser("predict-v2", help="M4-v2：结构感知多段采样 + 加权融合推理")
+    p.add_argument("--audio", default=None)
+    p.add_argument("--model-path", default=None)
+    p.add_argument("--config", default=None)
+    p.add_argument("--topk", type=int, default=3)
+    p.add_argument("--json", default=None)
+    p.add_argument("--dry-run", action="store_true", help="只输出采样计划，不加载模型")
+    p.set_defaults(func=predict_v2.main)
 
     p = sub.add_parser("transfer", help="M4：跨数据集迁移实验（hiphop/pop/rock 三共有类）")
     p.add_argument("--config", default=None)

@@ -1,0 +1,32 @@
+{
+  "handcrafted_svm": {
+    "n_songs": 13,
+    "fallback": 0,
+    "changed": 7,
+    "agreement_mean": 0.6278894278894279,
+    "agreement_median": 0.5625625625625625,
+    "p1_v1_mean": 0.3960872188100742,
+    "p1_v2_mean": 0.40962785760407017,
+    "p1_v1_median": 0.39128780011760733,
+    "p1_v2_median": 0.3810429726663504,
+    "n_slices_v1": 130,
+    "n_slices_v2": 139,
+    "sec_v1_mean": 0.2203076923076923,
+    "sec_v2_mean": 1.7966923076923078
+  },
+  "mert_l6_12_logreg": {
+    "n_songs": 13,
+    "fallback": 0,
+    "changed": 8,
+    "agreement_mean": 0.7984920346060446,
+    "agreement_median": 0.8100574686465656,
+    "p1_v1_mean": 0.5253147712120643,
+    "p1_v2_mean": 0.5945709919838025,
+    "p1_v1_median": 0.44301992654800415,
+    "p1_v2_median": 0.5486334381574935,
+    "n_slices_v1": 130,
+    "n_slices_v2": 139,
+    "sec_v1_mean": 0.132,
+    "sec_v2_mean": 1.9123076923076925
+  }
+}
