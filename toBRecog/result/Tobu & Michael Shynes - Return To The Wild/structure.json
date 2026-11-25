@@ -1,0 +1,189 @@
+{
+  "file": "toBRecog\\mp3\\Tobu & Michael Shynes - Return To The Wild.mp3",
+  "duration": 198.24,
+  "features": {
+    "chroma": "chroma_cens",
+    "mfcc": 13,
+    "frame_seconds": 0.186
+  },
+  "n_segments": 13,
+  "n_clusters": 6,
+  "sequence": "A A B C D E F B B C D E E",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.7,
+      "duration": 11.7,
+      "rms_db": -22.0,
+      "cluster": 0,
+      "label": "A",
+      "role": "前奏"
+    },
+    {
+      "start": 11.7,
+      "end": 27.86,
+      "duration": 16.16,
+      "rms_db": -18.5,
+      "cluster": 0,
+      "label": "A",
+      "role": "重复段落"
+    },
+    {
+      "start": 27.86,
+      "end": 39.57,
+      "duration": 11.7,
+      "rms_db": -19.6,
+      "cluster": 1,
+      "label": "B",
+      "role": "主歌"
+    },
+    {
+      "start": 39.57,
+      "end": 53.5,
+      "duration": 13.93,
+      "rms_db": -12.5,
+      "cluster": 2,
+      "label": "C",
+      "role": "重复段落"
+    },
+    {
+      "start": 53.5,
+      "end": 70.59,
+      "duration": 17.09,
+      "rms_db": -14.5,
+      "cluster": 3,
+      "label": "D",
+      "role": "重复段落"
+    },
+    {
+      "start": 70.59,
+      "end": 81.18,
+      "duration": 10.59,
+      "rms_db": -9.8,
+      "cluster": 4,
+      "label": "E",
+      "role": "副歌"
+    },
+    {
+      "start": 81.18,
+      "end": 96.97,
+      "duration": 15.79,
+      "rms_db": -15.1,
+      "cluster": 5,
+      "label": "F",
+      "role": "间奏/桥段（候选）"
+    },
+    {
+      "start": 96.97,
+      "end": 110.34,
+      "duration": 13.37,
+      "rms_db": -19.5,
+      "cluster": 1,
+      "label": "B",
+      "role": "主歌"
+    },
+    {
+      "start": 110.34,
+      "end": 133.93,
+      "duration": 23.59,
+      "rms_db": -17.4,
+      "cluster": 1,
+      "label": "B",
+      "role": "主歌"
+    },
+    {
+      "start": 133.93,
+      "end": 145.82,
+      "duration": 11.89,
+      "rms_db": -12.7,
+      "cluster": 2,
+      "label": "C",
+      "role": "重复段落"
+    },
+    {
+      "start": 145.82,
+      "end": 162.91,
+      "duration": 17.09,
+      "rms_db": -13.8,
+      "cluster": 3,
+      "label": "D",
+      "role": "重复段落"
+    },
+    {
+      "start": 162.91,
+      "end": 172.38,
+      "duration": 9.47,
+      "rms_db": -9.8,
+      "cluster": 4,
+      "label": "E",
+      "role": "副歌"
+    },
+    {
+      "start": 172.38,
+      "end": 198.21,
+      "duration": 25.82,
+      "rms_db": -11.6,
+      "cluster": 4,
+      "label": "E",
+      "role": "副歌"
+    }
+  ],
+  "clusters": [
+    {
+      "label": "A",
+      "count": 2,
+      "total_duration": 27.9,
+      "role": "前奏",
+      "mean_rms_db": -20.2,
+      "ratio": 0.141
+    },
+    {
+      "label": "B",
+      "count": 3,
+      "total_duration": 48.7,
+      "role": "主歌",
+      "mean_rms_db": -18.8,
+      "ratio": 0.246
+    },
+    {
+      "label": "C",
+      "count": 2,
+      "total_duration": 25.8,
+      "role": "重复段落",
+      "mean_rms_db": -12.6,
+      "ratio": 0.13
+    },
+    {
+      "label": "D",
+      "count": 2,
+      "total_duration": 34.2,
+      "role": "重复段落",
+      "mean_rms_db": -14.2,
+      "ratio": 0.173
+    },
+    {
+      "label": "E",
+      "count": 3,
+      "total_duration": 45.9,
+      "role": "副歌",
+      "mean_rms_db": -10.4,
+      "ratio": 0.232
+    },
+    {
+      "label": "F",
+      "count": 1,
+      "total_duration": 15.8,
+      "role": "间奏/桥段（候选）",
+      "mean_rms_db": -15.1,
+      "ratio": 0.08
+    }
+  ],
+  "config": {
+    "sr": 22050,
+    "hop": 512,
+    "agg": 8,
+    "min_segment": 8.0,
+    "n_clusters": 6,
+    "kernel_size": 64
+  }
+}

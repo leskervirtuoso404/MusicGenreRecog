@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\Logic - man i is.mp3",
+  "duration": 269.23,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 152.0,
+    "bpm_raw": 152.0,
+    "octave_shift": 0,
+    "stability": 0.769,
+    "local_tempo_median": 152.0,
+    "beats": 676,
+    "beat_interval_cv": 0.0322
+  },
+  "key": {
+    "key": "F minor",
+    "key_score": 0.4868,
+    "runner_up": "C# major",
+    "margin": 0.2022,
+    "confidence": "高",
+    "tuning_offset": 0.09,
+    "topk": [
+      {
+        "key": "F minor",
+        "score": 0.4868
+      },
+      {
+        "key": "C# major",
+        "score": 0.2846
+      },
+      {
+        "key": "D# minor",
+        "score": 0.2655
+      }
+    ]
+  }
+}

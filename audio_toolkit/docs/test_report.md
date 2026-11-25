@@ -54,7 +54,7 @@ python audio_toolkit/normalize_audio.py toBRecog/music -o toBRecog/mp3
 批量脚本 `toBRecog/_batch_test.py` 对每个 MP3 依次调用 `detect_tempo_key.analyze()` 与 `segment_structure.analyze()`（与 CLI 完全相同的代码路径，默认参数：22050 Hz / hop 512 / agg 8 / min-segment 8 / clusters 6 / kernel 64），并记录单曲耗时。
 
 ```bash
-python toBRecog/_batch_test.py     # 生成 toBRecog/_results/summary.json
+python toBRecog/_batch_test.py     # 生成 toBRecog/result/summary.json 与每首歌的子文件夹
 python toBRecog/_stats.py          # 汇总统计
 ```
 
@@ -240,8 +240,8 @@ python audio_toolkit/segment_structure.py "toBRecog/mp3/Michael Jackson - Beat I
 # 1) 归一化
 python audio_toolkit/normalize_audio.py toBRecog/music -o toBRecog/mp3
 
-# 2) 批量识别 + 统计（临时脚本，位于测试目录）
-python toBRecog/_batch_test.py     # -> toBRecog/_results/summary.json
+# 2) 批量识别 + 统计（脚本位于测试目录）
+python toBRecog/_batch_test.py     # -> toBRecog/result/summary.json + 每首歌的子文件夹
 python toBRecog/_stats.py
 
 # 3) 单曲复核（CLI）
@@ -249,4 +249,4 @@ python audio_toolkit/detect_tempo_key.py "toBRecog/mp3/Michael Jackson - Beat It
 python audio_toolkit/segment_structure.py "toBRecog/mp3/Michael Jackson - Beat It.mp3" --plot out.png
 ```
 
-产物位置：归一化结果 `toBRecog/mp3/`、批量结果 `toBRecog/_results/summary.json`、结构图 `audio_toolkit/docs/figures/`。以上目录均已加入 `.gitignore`（`toBRecog/`），不会污染仓库。
+产物位置：归一化结果 `toBRecog/mp3/`、识别结果 `toBRecog/result/`（`summary.json` 为全量汇总，每首歌一个同名子文件夹，内含 `tempo_key.json`、`structure.json`、`structure.png`）、结构图 `audio_toolkit/docs/figures/`。其中 `toBRecog/music/` 原始无损音频体积过大，已由 `.gitignore` 排除，其余测试产物正常入库。

@@ -1,0 +1,207 @@
+{
+  "file": "toBRecog\\mp3\\AC_DC - Rock N Roll Train.mp3",
+  "duration": 261.51,
+  "features": {
+    "chroma": "chroma_cens",
+    "mfcc": 13,
+    "frame_seconds": 0.186
+  },
+  "n_segments": 15,
+  "n_clusters": 6,
+  "sequence": "A B B C C B B C C D B E C D F",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 28.05,
+      "duration": 28.05,
+      "rms_db": -15.9,
+      "cluster": 0,
+      "label": "A",
+      "role": "前奏"
+    },
+    {
+      "start": 28.05,
+      "end": 43.1,
+      "duration": 15.05,
+      "rms_db": -16.4,
+      "cluster": 1,
+      "label": "B",
+      "role": "主歌"
+    },
+    {
+      "start": 43.1,
+      "end": 57.59,
+      "duration": 14.49,
+      "rms_db": -15.0,
+      "cluster": 1,
+      "label": "B",
+      "role": "主歌"
+    },
+    {
+      "start": 57.59,
+      "end": 72.82,
+      "duration": 15.23,
+      "rms_db": -13.0,
+      "cluster": 2,
+      "label": "C",
+      "role": "副歌"
+    },
+    {
+      "start": 72.82,
+      "end": 86.19,
+      "duration": 13.37,
+      "rms_db": -12.9,
+      "cluster": 2,
+      "label": "C",
+      "role": "副歌"
+    },
+    {
+      "start": 86.19,
+      "end": 98.82,
+      "duration": 12.63,
+      "rms_db": -15.8,
+      "cluster": 1,
+      "label": "B",
+      "role": "主歌"
+    },
+    {
+      "start": 98.82,
+      "end": 120.0,
+      "duration": 21.18,
+      "rms_db": -14.1,
+      "cluster": 1,
+      "label": "B",
+      "role": "主歌"
+    },
+    {
+      "start": 120.0,
+      "end": 134.3,
+      "duration": 14.3,
+      "rms_db": -12.7,
+      "cluster": 2,
+      "label": "C",
+      "role": "副歌"
+    },
+    {
+      "start": 134.3,
+      "end": 145.64,
+      "duration": 11.33,
+      "rms_db": -12.9,
+      "cluster": 2,
+      "label": "C",
+      "role": "副歌"
+    },
+    {
+      "start": 145.64,
+      "end": 162.54,
+      "duration": 16.9,
+      "rms_db": -11.6,
+      "cluster": 3,
+      "label": "D",
+      "role": "重复段落"
+    },
+    {
+      "start": 162.54,
+      "end": 187.43,
+      "duration": 24.89,
+      "rms_db": -14.8,
+      "cluster": 1,
+      "label": "B",
+      "role": "主歌"
+    },
+    {
+      "start": 187.43,
+      "end": 212.69,
+      "duration": 25.26,
+      "rms_db": -12.2,
+      "cluster": 4,
+      "label": "E",
+      "role": "间奏/桥段（候选）"
+    },
+    {
+      "start": 212.69,
+      "end": 227.0,
+      "duration": 14.3,
+      "rms_db": -12.0,
+      "cluster": 2,
+      "label": "C",
+      "role": "副歌"
+    },
+    {
+      "start": 227.0,
+      "end": 251.7,
+      "duration": 24.71,
+      "rms_db": -11.8,
+      "cluster": 3,
+      "label": "D",
+      "role": "重复段落"
+    },
+    {
+      "start": 251.7,
+      "end": 261.36,
+      "duration": 9.66,
+      "rms_db": -15.6,
+      "cluster": 5,
+      "label": "F",
+      "role": "尾奏"
+    }
+  ],
+  "clusters": [
+    {
+      "label": "A",
+      "count": 1,
+      "total_duration": 28.1,
+      "role": "前奏",
+      "mean_rms_db": -15.9,
+      "ratio": 0.107
+    },
+    {
+      "label": "B",
+      "count": 5,
+      "total_duration": 88.2,
+      "role": "主歌",
+      "mean_rms_db": -15.2,
+      "ratio": 0.337
+    },
+    {
+      "label": "C",
+      "count": 5,
+      "total_duration": 68.5,
+      "role": "副歌",
+      "mean_rms_db": -12.7,
+      "ratio": 0.262
+    },
+    {
+      "label": "D",
+      "count": 2,
+      "total_duration": 41.6,
+      "role": "重复段落",
+      "mean_rms_db": -11.7,
+      "ratio": 0.159
+    },
+    {
+      "label": "E",
+      "count": 1,
+      "total_duration": 25.3,
+      "role": "间奏/桥段（候选）",
+      "mean_rms_db": -12.2,
+      "ratio": 0.097
+    },
+    {
+      "label": "F",
+      "count": 1,
+      "total_duration": 9.7,
+      "role": "尾奏",
+      "mean_rms_db": -15.6,
+      "ratio": 0.037
+    }
+  ],
+  "config": {
+    "sr": 22050,
+    "hop": 512,
+    "agg": 8,
+    "min_segment": 8.0,
+    "n_clusters": 6,
+    "kernel_size": 64
+  }
+}

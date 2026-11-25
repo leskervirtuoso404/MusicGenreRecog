@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\Keeno - Communications.mp3",
+  "duration": 248.19,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 86.1,
+    "bpm_raw": 86.1,
+    "octave_shift": 0,
+    "stability": 0.674,
+    "local_tempo_median": 86.1,
+    "beats": 358,
+    "beat_interval_cv": 0.0184
+  },
+  "key": {
+    "key": "E minor",
+    "key_score": 0.6658,
+    "runner_up": "A minor",
+    "margin": 0.0452,
+    "confidence": "低（调性模糊或转调）",
+    "tuning_offset": -0.08,
+    "topk": [
+      {
+        "key": "E minor",
+        "score": 0.6658
+      },
+      {
+        "key": "A minor",
+        "score": 0.6206
+      },
+      {
+        "key": "A major",
+        "score": 0.5582
+      }
+    ]
+  }
+}

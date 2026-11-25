@@ -1,0 +1,162 @@
+{
+  "file": "toBRecog\\mp3\\Lunak - Cherry Candy.mp3",
+  "duration": 141.03,
+  "features": {
+    "chroma": "chroma_cens",
+    "mfcc": 13,
+    "frame_seconds": 0.186
+  },
+  "n_segments": 10,
+  "n_clusters": 6,
+  "sequence": "A B B C B D E B C F",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 13.0,
+      "duration": 13.0,
+      "rms_db": -13.8,
+      "cluster": 0,
+      "label": "A",
+      "role": "前奏"
+    },
+    {
+      "start": 13.0,
+      "end": 22.48,
+      "duration": 9.47,
+      "rms_db": -11.8,
+      "cluster": 1,
+      "label": "B",
+      "role": "副歌"
+    },
+    {
+      "start": 22.48,
+      "end": 31.21,
+      "duration": 8.73,
+      "rms_db": -10.9,
+      "cluster": 1,
+      "label": "B",
+      "role": "副歌"
+    },
+    {
+      "start": 31.21,
+      "end": 47.55,
+      "duration": 16.35,
+      "rms_db": -10.9,
+      "cluster": 2,
+      "label": "C",
+      "role": "主歌"
+    },
+    {
+      "start": 47.55,
+      "end": 64.27,
+      "duration": 16.72,
+      "rms_db": -10.7,
+      "cluster": 1,
+      "label": "B",
+      "role": "副歌"
+    },
+    {
+      "start": 64.27,
+      "end": 83.22,
+      "duration": 18.95,
+      "rms_db": -11.6,
+      "cluster": 3,
+      "label": "D",
+      "role": "间奏/桥段（候选）"
+    },
+    {
+      "start": 83.22,
+      "end": 96.6,
+      "duration": 13.37,
+      "rms_db": -13.7,
+      "cluster": 4,
+      "label": "E",
+      "role": "间奏/桥段（候选）"
+    },
+    {
+      "start": 96.6,
+      "end": 115.73,
+      "duration": 19.13,
+      "rms_db": -11.1,
+      "cluster": 1,
+      "label": "B",
+      "role": "副歌"
+    },
+    {
+      "start": 115.73,
+      "end": 127.62,
+      "duration": 11.89,
+      "rms_db": -10.8,
+      "cluster": 2,
+      "label": "C",
+      "role": "主歌"
+    },
+    {
+      "start": 127.62,
+      "end": 140.99,
+      "duration": 13.37,
+      "rms_db": -12.5,
+      "cluster": 5,
+      "label": "F",
+      "role": "尾奏（候选）"
+    }
+  ],
+  "clusters": [
+    {
+      "label": "A",
+      "count": 1,
+      "total_duration": 13.0,
+      "role": "前奏",
+      "mean_rms_db": -13.8,
+      "ratio": 0.092
+    },
+    {
+      "label": "B",
+      "count": 4,
+      "total_duration": 54.0,
+      "role": "副歌",
+      "mean_rms_db": -11.1,
+      "ratio": 0.383
+    },
+    {
+      "label": "C",
+      "count": 2,
+      "total_duration": 28.2,
+      "role": "主歌",
+      "mean_rms_db": -10.9,
+      "ratio": 0.2
+    },
+    {
+      "label": "D",
+      "count": 1,
+      "total_duration": 18.9,
+      "role": "间奏/桥段（候选）",
+      "mean_rms_db": -11.6,
+      "ratio": 0.134
+    },
+    {
+      "label": "E",
+      "count": 1,
+      "total_duration": 13.4,
+      "role": "间奏/桥段（候选）",
+      "mean_rms_db": -13.7,
+      "ratio": 0.095
+    },
+    {
+      "label": "F",
+      "count": 1,
+      "total_duration": 13.4,
+      "role": "尾奏（候选）",
+      "mean_rms_db": -12.5,
+      "ratio": 0.095
+    }
+  ],
+  "config": {
+    "sr": 22050,
+    "hop": 512,
+    "agg": 8,
+    "min_segment": 8.0,
+    "n_clusters": 6,
+    "kernel_size": 64
+  }
+}

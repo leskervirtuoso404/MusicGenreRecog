@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\方大同 - 1234567.mp3",
+  "duration": 226.21,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 107.7,
+    "bpm_raw": 107.7,
+    "octave_shift": 0,
+    "stability": 0.657,
+    "local_tempo_median": 107.7,
+    "beats": 402,
+    "beat_interval_cv": 0.0313
+  },
+  "key": {
+    "key": "A major",
+    "key_score": 0.9025,
+    "runner_up": "E major",
+    "margin": 0.323,
+    "confidence": "高",
+    "tuning_offset": 0.05,
+    "topk": [
+      {
+        "key": "A major",
+        "score": 0.9025
+      },
+      {
+        "key": "E major",
+        "score": 0.5795
+      },
+      {
+        "key": "C# minor",
+        "score": 0.5096
+      }
+    ]
+  }
+}

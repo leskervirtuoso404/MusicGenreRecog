@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\Michael Jackson - Beat It.mp3",
+  "duration": 258.43,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 136.0,
+    "bpm_raw": 136.0,
+    "octave_shift": 0,
+    "stability": 0.971,
+    "local_tempo_median": 136.0,
+    "beats": 596,
+    "beat_interval_cv": 0.0288
+  },
+  "key": {
+    "key": "D# minor",
+    "key_score": 0.6593,
+    "runner_up": "D# major",
+    "margin": 0.2268,
+    "confidence": "高",
+    "tuning_offset": 0.17,
+    "topk": [
+      {
+        "key": "D# minor",
+        "score": 0.6593
+      },
+      {
+        "key": "D# major",
+        "score": 0.4325
+      },
+      {
+        "key": "C# major",
+        "score": 0.3721
+      }
+    ]
+  }
+}

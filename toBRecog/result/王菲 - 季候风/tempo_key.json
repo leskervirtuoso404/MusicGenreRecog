@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\王菲 - 季候风.mp3",
+  "duration": 277.64,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 136.0,
+    "bpm_raw": 136.0,
+    "octave_shift": 0,
+    "stability": 0.703,
+    "local_tempo_median": 136.0,
+    "beats": 614,
+    "beat_interval_cv": 0.0333
+  },
+  "key": {
+    "key": "D major",
+    "key_score": 0.9621,
+    "runner_up": "A major",
+    "margin": 0.2203,
+    "confidence": "高",
+    "tuning_offset": 0.04,
+    "topk": [
+      {
+        "key": "D major",
+        "score": 0.9621
+      },
+      {
+        "key": "A major",
+        "score": 0.7419
+      },
+      {
+        "key": "B minor",
+        "score": 0.6025
+      }
+    ]
+  }
+}

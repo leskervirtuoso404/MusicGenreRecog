@@ -1,0 +1,252 @@
+{
+  "file": "toBRecog\\mp3\\Radiohead - Fake Plastic Trees.mp3",
+  "duration": 290.71,
+  "features": {
+    "chroma": "chroma_cens",
+    "mfcc": 13,
+    "frame_seconds": 0.186
+  },
+  "n_segments": 20,
+  "n_clusters": 6,
+  "sequence": "A A B B C D E E E C F E E E E C C A E C",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 20.81,
+      "duration": 20.81,
+      "rms_db": -20.6,
+      "cluster": 0,
+      "label": "A",
+      "role": "前奏"
+    },
+    {
+      "start": 20.81,
+      "end": 31.39,
+      "duration": 10.59,
+      "rms_db": -20.1,
+      "cluster": 0,
+      "label": "A",
+      "role": "重复段落"
+    },
+    {
+      "start": 31.39,
+      "end": 46.81,
+      "duration": 15.42,
+      "rms_db": -15.1,
+      "cluster": 1,
+      "label": "B",
+      "role": "重复段落"
+    },
+    {
+      "start": 46.81,
+      "end": 58.33,
+      "duration": 11.52,
+      "rms_db": -18.0,
+      "cluster": 1,
+      "label": "B",
+      "role": "重复段落"
+    },
+    {
+      "start": 58.33,
+      "end": 72.26,
+      "duration": 13.93,
+      "rms_db": -20.8,
+      "cluster": 2,
+      "label": "C",
+      "role": "主歌"
+    },
+    {
+      "start": 72.26,
+      "end": 84.15,
+      "duration": 11.89,
+      "rms_db": -16.0,
+      "cluster": 3,
+      "label": "D",
+      "role": "间奏/桥段（候选）"
+    },
+    {
+      "start": 84.15,
+      "end": 99.57,
+      "duration": 15.42,
+      "rms_db": -13.7,
+      "cluster": 4,
+      "label": "E",
+      "role": "副歌"
+    },
+    {
+      "start": 99.57,
+      "end": 110.34,
+      "duration": 10.77,
+      "rms_db": -14.0,
+      "cluster": 4,
+      "label": "E",
+      "role": "副歌"
+    },
+    {
+      "start": 110.34,
+      "end": 130.22,
+      "duration": 19.88,
+      "rms_db": -13.9,
+      "cluster": 4,
+      "label": "E",
+      "role": "副歌"
+    },
+    {
+      "start": 130.22,
+      "end": 143.78,
+      "duration": 13.56,
+      "rms_db": -19.1,
+      "cluster": 2,
+      "label": "C",
+      "role": "主歌"
+    },
+    {
+      "start": 143.78,
+      "end": 155.3,
+      "duration": 11.52,
+      "rms_db": -16.2,
+      "cluster": 5,
+      "label": "F",
+      "role": "间奏/桥段（候选）"
+    },
+    {
+      "start": 155.3,
+      "end": 168.67,
+      "duration": 13.37,
+      "rms_db": -13.9,
+      "cluster": 4,
+      "label": "E",
+      "role": "副歌"
+    },
+    {
+      "start": 168.67,
+      "end": 182.6,
+      "duration": 13.93,
+      "rms_db": -14.3,
+      "cluster": 4,
+      "label": "E",
+      "role": "副歌"
+    },
+    {
+      "start": 182.6,
+      "end": 194.86,
+      "duration": 12.26,
+      "rms_db": -14.1,
+      "cluster": 4,
+      "label": "E",
+      "role": "副歌"
+    },
+    {
+      "start": 194.86,
+      "end": 208.61,
+      "duration": 13.75,
+      "rms_db": -15.6,
+      "cluster": 4,
+      "label": "E",
+      "role": "副歌"
+    },
+    {
+      "start": 208.61,
+      "end": 221.8,
+      "duration": 13.19,
+      "rms_db": -23.6,
+      "cluster": 2,
+      "label": "C",
+      "role": "主歌"
+    },
+    {
+      "start": 221.8,
+      "end": 249.1,
+      "duration": 27.31,
+      "rms_db": -20.7,
+      "cluster": 2,
+      "label": "C",
+      "role": "主歌"
+    },
+    {
+      "start": 249.1,
+      "end": 261.36,
+      "duration": 12.26,
+      "rms_db": -21.5,
+      "cluster": 0,
+      "label": "A",
+      "role": "重复段落"
+    },
+    {
+      "start": 261.36,
+      "end": 274.55,
+      "duration": 13.19,
+      "rms_db": -18.1,
+      "cluster": 4,
+      "label": "E",
+      "role": "副歌"
+    },
+    {
+      "start": 274.55,
+      "end": 290.71,
+      "duration": 16.15,
+      "rms_db": -22.5,
+      "cluster": 2,
+      "label": "C",
+      "role": "尾奏"
+    }
+  ],
+  "clusters": [
+    {
+      "label": "A",
+      "count": 3,
+      "total_duration": 43.7,
+      "role": "前奏",
+      "mean_rms_db": -20.7,
+      "ratio": 0.15
+    },
+    {
+      "label": "B",
+      "count": 2,
+      "total_duration": 26.9,
+      "role": "重复段落",
+      "mean_rms_db": -16.6,
+      "ratio": 0.093
+    },
+    {
+      "label": "C",
+      "count": 5,
+      "total_duration": 84.1,
+      "role": "主歌",
+      "mean_rms_db": -21.3,
+      "ratio": 0.289
+    },
+    {
+      "label": "D",
+      "count": 1,
+      "total_duration": 11.9,
+      "role": "间奏/桥段（候选）",
+      "mean_rms_db": -16.0,
+      "ratio": 0.041
+    },
+    {
+      "label": "E",
+      "count": 8,
+      "total_duration": 112.6,
+      "role": "副歌",
+      "mean_rms_db": -14.7,
+      "ratio": 0.387
+    },
+    {
+      "label": "F",
+      "count": 1,
+      "total_duration": 11.5,
+      "role": "间奏/桥段（候选）",
+      "mean_rms_db": -16.2,
+      "ratio": 0.04
+    }
+  ],
+  "config": {
+    "sr": 22050,
+    "hop": 512,
+    "agg": 8,
+    "min_segment": 8.0,
+    "n_clusters": 6,
+    "kernel_size": 64
+  }
+}

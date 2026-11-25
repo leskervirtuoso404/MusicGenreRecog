@@ -1,0 +1,198 @@
+{
+  "file": "toBRecog\\mp3\\周杰伦 - 青花瓷.mp3",
+  "duration": 239.36,
+  "features": {
+    "chroma": "chroma_cens",
+    "mfcc": 13,
+    "frame_seconds": 0.186
+  },
+  "n_segments": 14,
+  "n_clusters": 6,
+  "sequence": "A B C D B B D B D E E E F F",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 14.12,
+      "duration": 14.12,
+      "rms_db": -22.2,
+      "cluster": 0,
+      "label": "A",
+      "role": "前奏"
+    },
+    {
+      "start": 14.12,
+      "end": 31.02,
+      "duration": 16.9,
+      "rms_db": -17.2,
+      "cluster": 1,
+      "label": "B",
+      "role": "副歌"
+    },
+    {
+      "start": 31.02,
+      "end": 56.84,
+      "duration": 25.82,
+      "rms_db": -17.7,
+      "cluster": 2,
+      "label": "C",
+      "role": "间奏/桥段（候选）"
+    },
+    {
+      "start": 56.84,
+      "end": 80.99,
+      "duration": 24.15,
+      "rms_db": -13.9,
+      "cluster": 3,
+      "label": "D",
+      "role": "主歌"
+    },
+    {
+      "start": 80.99,
+      "end": 97.9,
+      "duration": 16.9,
+      "rms_db": -14.7,
+      "cluster": 1,
+      "label": "B",
+      "role": "副歌"
+    },
+    {
+      "start": 97.9,
+      "end": 115.36,
+      "duration": 17.46,
+      "rms_db": -15.7,
+      "cluster": 1,
+      "label": "B",
+      "role": "副歌"
+    },
+    {
+      "start": 115.36,
+      "end": 128.36,
+      "duration": 13.0,
+      "rms_db": -14.5,
+      "cluster": 3,
+      "label": "D",
+      "role": "主歌"
+    },
+    {
+      "start": 128.36,
+      "end": 141.18,
+      "duration": 12.82,
+      "rms_db": -14.5,
+      "cluster": 1,
+      "label": "B",
+      "role": "副歌"
+    },
+    {
+      "start": 141.18,
+      "end": 176.1,
+      "duration": 34.92,
+      "rms_db": -13.9,
+      "cluster": 3,
+      "label": "D",
+      "role": "主歌"
+    },
+    {
+      "start": 176.1,
+      "end": 187.62,
+      "duration": 11.52,
+      "rms_db": -14.4,
+      "cluster": 4,
+      "label": "E",
+      "role": "重复段落"
+    },
+    {
+      "start": 187.62,
+      "end": 199.69,
+      "duration": 12.07,
+      "rms_db": -13.5,
+      "cluster": 4,
+      "label": "E",
+      "role": "重复段落"
+    },
+    {
+      "start": 199.69,
+      "end": 213.25,
+      "duration": 13.56,
+      "rms_db": -13.6,
+      "cluster": 4,
+      "label": "E",
+      "role": "重复段落"
+    },
+    {
+      "start": 213.25,
+      "end": 221.61,
+      "duration": 8.36,
+      "rms_db": -16.6,
+      "cluster": 5,
+      "label": "F",
+      "role": "重复段落"
+    },
+    {
+      "start": 221.61,
+      "end": 239.26,
+      "duration": 17.65,
+      "rms_db": -20.8,
+      "cluster": 5,
+      "label": "F",
+      "role": "尾奏"
+    }
+  ],
+  "clusters": [
+    {
+      "label": "A",
+      "count": 1,
+      "total_duration": 14.1,
+      "role": "前奏",
+      "mean_rms_db": -22.2,
+      "ratio": 0.059
+    },
+    {
+      "label": "B",
+      "count": 4,
+      "total_duration": 64.1,
+      "role": "副歌",
+      "mean_rms_db": -15.5,
+      "ratio": 0.268
+    },
+    {
+      "label": "C",
+      "count": 1,
+      "total_duration": 25.8,
+      "role": "间奏/桥段（候选）",
+      "mean_rms_db": -17.7,
+      "ratio": 0.108
+    },
+    {
+      "label": "D",
+      "count": 3,
+      "total_duration": 72.1,
+      "role": "主歌",
+      "mean_rms_db": -14.1,
+      "ratio": 0.301
+    },
+    {
+      "label": "E",
+      "count": 3,
+      "total_duration": 37.1,
+      "role": "重复段落",
+      "mean_rms_db": -13.8,
+      "ratio": 0.155
+    },
+    {
+      "label": "F",
+      "count": 2,
+      "total_duration": 26.0,
+      "role": "重复段落",
+      "mean_rms_db": -18.7,
+      "ratio": 0.109
+    }
+  ],
+  "config": {
+    "sr": 22050,
+    "hop": 512,
+    "agg": 8,
+    "min_segment": 8.0,
+    "n_clusters": 6,
+    "kernel_size": 64
+  }
+}

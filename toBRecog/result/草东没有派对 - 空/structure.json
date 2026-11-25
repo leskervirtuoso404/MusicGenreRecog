@@ -1,0 +1,144 @@
+{
+  "file": "toBRecog\\mp3\\草东没有派对 - 空.mp3",
+  "duration": 177.65,
+  "features": {
+    "chroma": "chroma_cens",
+    "mfcc": 13,
+    "frame_seconds": 0.186
+  },
+  "n_segments": 8,
+  "n_clusters": 6,
+  "sequence": "A B C C D C E F",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 47.55,
+      "duration": 47.55,
+      "rms_db": -12.9,
+      "cluster": 0,
+      "label": "A",
+      "role": "前奏（候选）"
+    },
+    {
+      "start": 47.55,
+      "end": 58.89,
+      "duration": 11.33,
+      "rms_db": -12.1,
+      "cluster": 1,
+      "label": "B",
+      "role": "间奏/桥段（候选）"
+    },
+    {
+      "start": 58.89,
+      "end": 69.29,
+      "duration": 10.4,
+      "rms_db": -10.6,
+      "cluster": 2,
+      "label": "C",
+      "role": "副歌"
+    },
+    {
+      "start": 69.29,
+      "end": 81.73,
+      "duration": 12.45,
+      "rms_db": -10.2,
+      "cluster": 2,
+      "label": "C",
+      "role": "副歌"
+    },
+    {
+      "start": 81.73,
+      "end": 137.65,
+      "duration": 55.91,
+      "rms_db": -13.0,
+      "cluster": 3,
+      "label": "D",
+      "role": "间奏/桥段（候选）"
+    },
+    {
+      "start": 137.65,
+      "end": 147.86,
+      "duration": 10.22,
+      "rms_db": -10.9,
+      "cluster": 2,
+      "label": "C",
+      "role": "副歌"
+    },
+    {
+      "start": 147.86,
+      "end": 167.37,
+      "duration": 19.5,
+      "rms_db": -10.5,
+      "cluster": 4,
+      "label": "E",
+      "role": "间奏/桥段（候选）"
+    },
+    {
+      "start": 167.37,
+      "end": 177.59,
+      "duration": 10.22,
+      "rms_db": -11.7,
+      "cluster": 5,
+      "label": "F",
+      "role": "尾奏（候选）"
+    }
+  ],
+  "clusters": [
+    {
+      "label": "A",
+      "count": 1,
+      "total_duration": 47.5,
+      "role": "前奏（候选）",
+      "mean_rms_db": -12.9,
+      "ratio": 0.267
+    },
+    {
+      "label": "B",
+      "count": 1,
+      "total_duration": 11.3,
+      "role": "间奏/桥段（候选）",
+      "mean_rms_db": -12.1,
+      "ratio": 0.064
+    },
+    {
+      "label": "C",
+      "count": 3,
+      "total_duration": 33.1,
+      "role": "副歌",
+      "mean_rms_db": -10.6,
+      "ratio": 0.186
+    },
+    {
+      "label": "D",
+      "count": 1,
+      "total_duration": 55.9,
+      "role": "间奏/桥段（候选）",
+      "mean_rms_db": -13.0,
+      "ratio": 0.315
+    },
+    {
+      "label": "E",
+      "count": 1,
+      "total_duration": 19.5,
+      "role": "间奏/桥段（候选）",
+      "mean_rms_db": -10.5,
+      "ratio": 0.11
+    },
+    {
+      "label": "F",
+      "count": 1,
+      "total_duration": 10.2,
+      "role": "尾奏（候选）",
+      "mean_rms_db": -11.7,
+      "ratio": 0.057
+    }
+  ],
+  "config": {
+    "sr": 22050,
+    "hop": 512,
+    "agg": 8,
+    "min_segment": 8.0,
+    "n_clusters": 6,
+    "kernel_size": 64
+  }
+}

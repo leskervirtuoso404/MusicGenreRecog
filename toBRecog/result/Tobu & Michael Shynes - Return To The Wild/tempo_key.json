@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\Tobu & Michael Shynes - Return To The Wild.mp3",
+  "duration": 198.24,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 123.0,
+    "bpm_raw": 123.0,
+    "octave_shift": 0,
+    "stability": 0.723,
+    "local_tempo_median": 123.0,
+    "beats": 407,
+    "beat_interval_cv": 0.041
+  },
+  "key": {
+    "key": "F# major",
+    "key_score": 0.8474,
+    "runner_up": "C# major",
+    "margin": 0.0999,
+    "confidence": "中",
+    "tuning_offset": 0.03,
+    "topk": [
+      {
+        "key": "F# major",
+        "score": 0.8474
+      },
+      {
+        "key": "C# major",
+        "score": 0.7474
+      },
+      {
+        "key": "F# minor",
+        "score": 0.6017
+      }
+    ]
+  }
+}

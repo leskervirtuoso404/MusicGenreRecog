@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\AC_DC - Rock N Roll Train.mp3",
+  "duration": 261.51,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 117.5,
+    "bpm_raw": 117.5,
+    "octave_shift": 0,
+    "stability": 0.783,
+    "local_tempo_median": 117.5,
+    "beats": 515,
+    "beat_interval_cv": 0.0256
+  },
+  "key": {
+    "key": "A major",
+    "key_score": 0.7728,
+    "runner_up": "A minor",
+    "margin": 0.0599,
+    "confidence": "中",
+    "tuning_offset": 0.05,
+    "topk": [
+      {
+        "key": "A major",
+        "score": 0.7728
+      },
+      {
+        "key": "A minor",
+        "score": 0.7129
+      },
+      {
+        "key": "D major",
+        "score": 0.6822
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\Radiohead - Fake Plastic Trees.mp3",
+  "duration": 290.71,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 143.6,
+    "bpm_raw": 143.6,
+    "octave_shift": 0,
+    "stability": 0.539,
+    "local_tempo_median": 143.6,
+    "beats": 712,
+    "beat_interval_cv": 0.0364
+  },
+  "key": {
+    "key": "A major",
+    "key_score": 0.9291,
+    "runner_up": "D major",
+    "margin": 0.1562,
+    "confidence": "高",
+    "tuning_offset": 0.01,
+    "topk": [
+      {
+        "key": "A major",
+        "score": 0.9291
+      },
+      {
+        "key": "D major",
+        "score": 0.7729
+      },
+      {
+        "key": "F# minor",
+        "score": 0.6464
+      }
+    ]
+  }
+}

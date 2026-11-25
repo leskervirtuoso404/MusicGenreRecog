@@ -1,7 +1,8 @@
 [
   {
     "file": "AC_DC - Rock N Roll Train.mp3",
-    "cost_s": 10.2,
+    "dir": "toBRecog\\result\\AC_DC - Rock N Roll Train",
+    "cost_s": 13.4,
     "tempo_key": {
       "file": "toBRecog\\mp3\\AC_DC - Rock N Roll Train.mp3",
       "duration": 261.51,
@@ -248,7 +249,8 @@
   },
   {
     "file": "Keeno - Communications.mp3",
-    "cost_s": 3.2,
+    "dir": "toBRecog\\result\\Keeno - Communications",
+    "cost_s": 3.7,
     "tempo_key": {
       "file": "toBRecog\\mp3\\Keeno - Communications.mp3",
       "duration": 248.19,
@@ -513,7 +515,8 @@
   },
   {
     "file": "Logic - man i is.mp3",
-    "cost_s": 3.2,
+    "dir": "toBRecog\\result\\Logic - man i is",
+    "cost_s": 4.2,
     "tempo_key": {
       "file": "toBRecog\\mp3\\Logic - man i is.mp3",
       "duration": 269.23,
@@ -778,7 +781,8 @@
   },
   {
     "file": "Lunak - Cherry Candy.mp3",
-    "cost_s": 1.6,
+    "dir": "toBRecog\\result\\Lunak - Cherry Candy",
+    "cost_s": 2.2,
     "tempo_key": {
       "file": "toBRecog\\mp3\\Lunak - Cherry Candy.mp3",
       "duration": 141.03,
@@ -980,7 +984,8 @@
   },
   {
     "file": "Michael Jackson - Beat It.mp3",
-    "cost_s": 3.0,
+    "dir": "toBRecog\\result\\Michael Jackson - Beat It",
+    "cost_s": 3.9,
     "tempo_key": {
       "file": "toBRecog\\mp3\\Michael Jackson - Beat It.mp3",
       "duration": 258.43,
@@ -1218,7 +1223,8 @@
   },
   {
     "file": "Michael Jackson - Whatever Happens.mp3",
-    "cost_s": 3.5,
+    "dir": "toBRecog\\result\\Michael Jackson - Whatever Happens",
+    "cost_s": 4.4,
     "tempo_key": {
       "file": "toBRecog\\mp3\\Michael Jackson - Whatever Happens.mp3",
       "duration": 296.73,
@@ -1501,7 +1507,8 @@
   },
   {
     "file": "Radiohead - Fake Plastic Trees.mp3",
-    "cost_s": 3.3,
+    "dir": "toBRecog\\result\\Radiohead - Fake Plastic Trees",
+    "cost_s": 4.2,
     "tempo_key": {
       "file": "toBRecog\\mp3\\Radiohead - Fake Plastic Trees.mp3",
       "duration": 290.71,
@@ -1793,7 +1800,8 @@
   },
   {
     "file": "Tobu & Michael Shynes - Return To The Wild.mp3",
-    "cost_s": 2.3,
+    "dir": "toBRecog\\result\\Tobu & Michael Shynes - Return To The Wild",
+    "cost_s": 2.9,
     "tempo_key": {
       "file": "toBRecog\\mp3\\Tobu & Michael Shynes - Return To The Wild.mp3",
       "duration": 198.24,
@@ -2022,7 +2030,8 @@
   },
   {
     "file": "周杰伦 - 青花瓷.mp3",
-    "cost_s": 2.7,
+    "dir": "toBRecog\\result\\周杰伦 - 青花瓷",
+    "cost_s": 3.5,
     "tempo_key": {
       "file": "toBRecog\\mp3\\周杰伦 - 青花瓷.mp3",
       "duration": 239.36,
@@ -2260,7 +2269,8 @@
   },
   {
     "file": "方大同 - 1234567.mp3",
-    "cost_s": 2.6,
+    "dir": "toBRecog\\result\\方大同 - 1234567",
+    "cost_s": 3.4,
     "tempo_key": {
       "file": "toBRecog\\mp3\\方大同 - 1234567.mp3",
       "duration": 226.21,
@@ -2534,7 +2544,8 @@
   },
   {
     "file": "方大同 - 每天每天.mp3",
-    "cost_s": 2.9,
+    "dir": "toBRecog\\result\\方大同 - 每天每天",
+    "cost_s": 3.8,
     "tempo_key": {
       "file": "toBRecog\\mp3\\方大同 - 每天每天.mp3",
       "duration": 250.72,
@@ -2790,7 +2801,8 @@
   },
   {
     "file": "王菲 - 季候风.mp3",
-    "cost_s": 3.2,
+    "dir": "toBRecog\\result\\王菲 - 季候风",
+    "cost_s": 4.3,
     "tempo_key": {
       "file": "toBRecog\\mp3\\王菲 - 季候风.mp3",
       "duration": 277.64,
@@ -3064,7 +3076,8 @@
   },
   {
     "file": "草东没有派对 - 空.mp3",
-    "cost_s": 2.0,
+    "dir": "toBRecog\\result\\草东没有派对 - 空",
+    "cost_s": 2.6,
     "tempo_key": {
       "file": "toBRecog\\mp3\\草东没有派对 - 空.mp3",
       "duration": 177.65,

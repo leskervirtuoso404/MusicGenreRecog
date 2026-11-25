@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\周杰伦 - 青花瓷.mp3",
+  "duration": 239.36,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 107.7,
+    "bpm_raw": 107.7,
+    "octave_shift": 0,
+    "stability": 0.924,
+    "local_tempo_median": 107.7,
+    "beats": 426,
+    "beat_interval_cv": 0.0284
+  },
+  "key": {
+    "key": "A major",
+    "key_score": 0.7252,
+    "runner_up": "D major",
+    "margin": 0.025,
+    "confidence": "低（调性模糊或转调）",
+    "tuning_offset": 0.04,
+    "topk": [
+      {
+        "key": "A major",
+        "score": 0.7252
+      },
+      {
+        "key": "D major",
+        "score": 0.7002
+      },
+      {
+        "key": "F# minor",
+        "score": 0.4582
+      }
+    ]
+  }
+}

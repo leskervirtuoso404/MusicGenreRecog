@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\Lunak - Cherry Candy.mp3",
+  "duration": 141.03,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 117.5,
+    "bpm_raw": 117.5,
+    "octave_shift": 0,
+    "stability": 0.939,
+    "local_tempo_median": 117.5,
+    "beats": 273,
+    "beat_interval_cv": 0.0309
+  },
+  "key": {
+    "key": "F minor",
+    "key_score": 0.7813,
+    "runner_up": "C# major",
+    "margin": 0.2122,
+    "confidence": "高",
+    "tuning_offset": 0.0,
+    "topk": [
+      {
+        "key": "F minor",
+        "score": 0.7813
+      },
+      {
+        "key": "C# major",
+        "score": 0.5692
+      },
+      {
+        "key": "G# major",
+        "score": 0.4912
+      }
+    ]
+  }
+}

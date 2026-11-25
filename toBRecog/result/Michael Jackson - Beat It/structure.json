@@ -1,0 +1,198 @@
+{
+  "file": "toBRecog\\mp3\\Michael Jackson - Beat It.mp3",
+  "duration": 258.43,
+  "features": {
+    "chroma": "chroma_cens",
+    "mfcc": 13,
+    "frame_seconds": 0.186
+  },
+  "n_segments": 14,
+  "n_clusters": 6,
+  "sequence": "A B C C D E E E F F D D D B",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 14.12,
+      "duration": 14.12,
+      "rms_db": -20.2,
+      "cluster": 0,
+      "label": "A",
+      "role": "前奏"
+    },
+    {
+      "start": 14.12,
+      "end": 24.15,
+      "duration": 10.03,
+      "rms_db": -20.6,
+      "cluster": 1,
+      "label": "B",
+      "role": "重复段落"
+    },
+    {
+      "start": 24.15,
+      "end": 91.95,
+      "duration": 67.8,
+      "rms_db": -14.0,
+      "cluster": 2,
+      "label": "C",
+      "role": "主歌"
+    },
+    {
+      "start": 91.95,
+      "end": 105.7,
+      "duration": 13.75,
+      "rms_db": -14.8,
+      "cluster": 2,
+      "label": "C",
+      "role": "主歌"
+    },
+    {
+      "start": 105.7,
+      "end": 140.99,
+      "duration": 35.29,
+      "rms_db": -13.4,
+      "cluster": 3,
+      "label": "D",
+      "role": "副歌"
+    },
+    {
+      "start": 140.99,
+      "end": 149.91,
+      "duration": 8.92,
+      "rms_db": -15.1,
+      "cluster": 4,
+      "label": "E",
+      "role": "重复段落"
+    },
+    {
+      "start": 149.91,
+      "end": 158.08,
+      "duration": 8.17,
+      "rms_db": -15.0,
+      "cluster": 4,
+      "label": "E",
+      "role": "重复段落"
+    },
+    {
+      "start": 158.08,
+      "end": 171.08,
+      "duration": 13.0,
+      "rms_db": -14.5,
+      "cluster": 4,
+      "label": "E",
+      "role": "重复段落"
+    },
+    {
+      "start": 171.08,
+      "end": 179.82,
+      "duration": 8.73,
+      "rms_db": -14.1,
+      "cluster": 5,
+      "label": "F",
+      "role": "重复段落"
+    },
+    {
+      "start": 179.82,
+      "end": 206.56,
+      "duration": 26.75,
+      "rms_db": -13.4,
+      "cluster": 5,
+      "label": "F",
+      "role": "重复段落"
+    },
+    {
+      "start": 206.56,
+      "end": 220.31,
+      "duration": 13.75,
+      "rms_db": -13.8,
+      "cluster": 3,
+      "label": "D",
+      "role": "副歌"
+    },
+    {
+      "start": 220.31,
+      "end": 233.69,
+      "duration": 13.37,
+      "rms_db": -13.7,
+      "cluster": 3,
+      "label": "D",
+      "role": "副歌"
+    },
+    {
+      "start": 233.69,
+      "end": 242.97,
+      "duration": 9.29,
+      "rms_db": -13.9,
+      "cluster": 3,
+      "label": "D",
+      "role": "副歌"
+    },
+    {
+      "start": 242.97,
+      "end": 258.39,
+      "duration": 15.42,
+      "rms_db": -23.5,
+      "cluster": 1,
+      "label": "B",
+      "role": "尾奏"
+    }
+  ],
+  "clusters": [
+    {
+      "label": "A",
+      "count": 1,
+      "total_duration": 14.1,
+      "role": "前奏",
+      "mean_rms_db": -20.2,
+      "ratio": 0.055
+    },
+    {
+      "label": "B",
+      "count": 2,
+      "total_duration": 25.4,
+      "role": "重复段落",
+      "mean_rms_db": -22.1,
+      "ratio": 0.098
+    },
+    {
+      "label": "C",
+      "count": 2,
+      "total_duration": 81.5,
+      "role": "主歌",
+      "mean_rms_db": -14.4,
+      "ratio": 0.315
+    },
+    {
+      "label": "D",
+      "count": 4,
+      "total_duration": 71.7,
+      "role": "副歌",
+      "mean_rms_db": -13.7,
+      "ratio": 0.277
+    },
+    {
+      "label": "E",
+      "count": 3,
+      "total_duration": 30.1,
+      "role": "重复段落",
+      "mean_rms_db": -14.9,
+      "ratio": 0.116
+    },
+    {
+      "label": "F",
+      "count": 2,
+      "total_duration": 35.5,
+      "role": "重复段落",
+      "mean_rms_db": -13.8,
+      "ratio": 0.137
+    }
+  ],
+  "config": {
+    "sr": 22050,
+    "hop": 512,
+    "agg": 8,
+    "min_segment": 8.0,
+    "n_clusters": 6,
+    "kernel_size": 64
+  }
+}

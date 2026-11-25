@@ -1,4 +1,4 @@
-"""临时统计脚本（测试完成后删除）：对 summary.json 做汇总统计。
+"""统计脚本：对 toBRecog/result/summary.json 做汇总统计。
 
 用法： python toBRecog/_stats.py
 """
@@ -12,7 +12,7 @@ from pathlib import Path
 
 import numpy as np
 
-rows = json.loads(Path("toBRecog/_results/summary.json").read_text(encoding="utf-8"))
+rows = json.loads(Path("toBRecog/result/summary.json").read_text(encoding="utf-8"))
 
 print("=" * 78)
 print("一、BPM")
@@ -58,7 +58,7 @@ for r in rows:
     for s in r["structure"]["segments"]:
         roles[s["role"]] += 1
 print("全部段落的功能标签分布：", dict(roles.most_common()))
-print("平均每类出现次数：", {k: round(v / 13, 1) for k, v in roles.most_common()})
+print("平均每类出现次数：", {k: round(v / len(rows), 1) for k, v in roles.most_common()})
 
 print("=" * 78)
 print("五、逐曲结构（类别序列 / 段落数 / 最长段）")

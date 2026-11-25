@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\草东没有派对 - 空.mp3",
+  "duration": 177.65,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 92.3,
+    "bpm_raw": 92.3,
+    "octave_shift": 0,
+    "stability": 0.425,
+    "local_tempo_median": 123.0,
+    "beats": 271,
+    "beat_interval_cv": 0.041
+  },
+  "key": {
+    "key": "A minor",
+    "key_score": 0.7824,
+    "runner_up": "A major",
+    "margin": 0.1284,
+    "confidence": "中",
+    "tuning_offset": 0.06,
+    "topk": [
+      {
+        "key": "A minor",
+        "score": 0.7824
+      },
+      {
+        "key": "A major",
+        "score": 0.654
+      },
+      {
+        "key": "D minor",
+        "score": 0.5849
+      }
+    ]
+  }
+}

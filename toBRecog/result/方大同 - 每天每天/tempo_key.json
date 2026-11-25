@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\方大同 - 每天每天.mp3",
+  "duration": 250.72,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 172.3,
+    "bpm_raw": 172.3,
+    "octave_shift": 0,
+    "stability": 0.889,
+    "local_tempo_median": 172.3,
+    "beats": 724,
+    "beat_interval_cv": 0.0296
+  },
+  "key": {
+    "key": "C major",
+    "key_score": 0.8191,
+    "runner_up": "F major",
+    "margin": 0.0963,
+    "confidence": "中",
+    "tuning_offset": -0.03,
+    "topk": [
+      {
+        "key": "C major",
+        "score": 0.8191
+      },
+      {
+        "key": "F major",
+        "score": 0.7228
+      },
+      {
+        "key": "A minor",
+        "score": 0.6908
+      }
+    ]
+  }
+}

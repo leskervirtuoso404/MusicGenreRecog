@@ -1,0 +1,36 @@
+{
+  "file": "toBRecog\\mp3\\Michael Jackson - Whatever Happens.mp3",
+  "duration": 296.73,
+  "sample_rate": 22050,
+  "tempo": {
+    "bpm": 95.7,
+    "bpm_raw": 95.7,
+    "octave_shift": 0,
+    "stability": 0.763,
+    "local_tempo_median": 95.7,
+    "beats": 478,
+    "beat_interval_cv": 0.0242
+  },
+  "key": {
+    "key": "D# minor",
+    "key_score": 0.7906,
+    "runner_up": "D# major",
+    "margin": 0.0845,
+    "confidence": "中",
+    "tuning_offset": -0.01,
+    "topk": [
+      {
+        "key": "D# minor",
+        "score": 0.7906
+      },
+      {
+        "key": "D# major",
+        "score": 0.7062
+      },
+      {
+        "key": "G# major",
+        "score": 0.5209
+      }
+    ]
+  }
+}
