@@ -10,12 +10,13 @@
 | FMA medium（16 类，长尾） | 多层 embedding + LogReg | 0.6633 | **0.4836** |
 | GTZAN（10 类，均衡） | 多层 embedding + LogReg | **0.9099** | **0.9095** |
 
-> 相关文档：[期中汇报材料](docs/midterm_report.md) ｜ [摇滚细分领域分析](docs/rock_subgenre_analysis.md)
+> 相关文档：[期中汇报材料](docs/midterm_report.md) ｜ [摇滚细分领域分析](docs/rock_subgenre_analysis.md) ｜ [v1/v2 采样策略对比](toBRecog/v1_vs_v2/report.md)
 
 ---
 
 ## 目录
 
+- [项目速览](#项目速览)
 - [1. 环境准备](#1-环境准备)
 - [2. 数据准备](#2-数据准备)
 - [3. 首次运行](#3-首次运行)
@@ -27,6 +28,49 @@
 - [9. 实验结果](#9-实验结果)
 - [10. 项目结构](#10-项目结构)
 - [11. 图像清单与来源](#11-图像清单与来源)
+- [12. 术语表](#12-术语表)
+- [13. 设计问题速答](#13-设计问题速答)
+
+---
+
+## 项目速览
+
+一句话：把「听歌判流派」拆成 **统一解码 → 切 3 秒片段 → 提特征 → 训练分类头 → 曲目级融合** 五步。整个流程很像给歌曲做一次「体检」：
+
+| 体检环节 | 项目里的对应步骤 |
+|---|---|
+| 抽血、量身高体重 | 把音频读进来，统一采样率/声道/时长 |
+| 分段化验 | 把 30 秒切成 10 个 3 秒小段 |
+| 出化验单（一堆数值指标） | 每片提取特征向量（102 维手工特征，或 768/5376 维 embedding） |
+| 医生根据化验单判断 | 分类器输出该切片的流派概率 |
+| 综合多张化验单下结论 | 10 个切片概率求平均，得到整曲结论 |
+
+完整链路：
+
+```
+原始音频 song.mp3 / song.wav
+  │ ① 统一解码：22050 Hz / 单声道 / 取前 30 秒（MERT 路线固定 24 kHz）
+  │ ② 切片：30 s → 10 × 3 s（不重叠、不随机）
+  ├── 路线 A（手工）：librosa 计算 51 项指标 → 每片 mean/std → 102 维
+  └── 路线 C（预训练）：MERT-v1-95M 冻结 → 每片 768 维，或取 L6-12 拼接 5376 维
+  │ ③ 分类头：HGB / SVC / LogReg / MLP
+  │ ④ 曲目级聚合：切片概率按曲目取均值（保留置信度，抑制噪声片段）
+  └── ⑤ 输出 Top-k 流派 + 概率
+```
+
+各阶段的 CLI 子命令：
+
+| 子命令 | 作用 | 阶段 |
+|---|---|---|
+| `build-manifest` | 扫描两套数据集，生成统一清单 | 数据准备（一次性） |
+| `cache-features` | 批量计算手工特征并落盘 | 路线 A 特征 |
+| `cache-embeddings` | 批量计算 MERT 表征并落盘 | 路线 C 特征 |
+| `train-baseline` | 训练 + 评估 | 建模 |
+| `predict` / `predict-v2` | 单曲推理（v1 前 30 秒 / v2 结构感知多段采样） | 使用 |
+| `transfer` | 跨数据集迁移实验 | 研究 |
+
+> **为什么把特征缓存到文件？** 提特征慢（GPU 跑 2.5 万首要几十分钟），训练分类头只要几分钟。每次调参都重提特征会让迭代无法接受，所以特征存成 `runs/features/{kind}/{dataset}/{uid}.npy`，训练时直接读。
+
 
 ---
 
@@ -204,7 +248,29 @@ python -m src.cli predict \
 
 模型文件内已保存特征来源、backbone、层号与类别列表，推理时会自动按相同口径提特征，无需手动指定 `--kind`。
 
-### 4.5 跨数据集迁移
+### 4.5 结构感知推理（v2，推荐用于全长歌曲）
+
+`predict` 只看**前 30 秒**，遇到「前奏不等于全曲风格」的歌曲容易误判。`predict-v2` 复用同一个模型与同样的 3 秒切片，只改变**取片位置与聚合方式**：
+
+1. 先做结构分析（`audio_toolkit/segment_structure.py`），得到段落边界与各段能量；
+2. 取**高能量段**（15 s / 5 片 / 权重 0.45）、**中能量段**（12 s / 4 片 / 0.35）、**首段**（9 s / 3 片 / 0.20）；
+3. 段内求均值 → 熵置信度修正（`c = clip(1 − H/log C, 0.7, 1)`）→ 权重归一化 → 加权融合；
+4. 结构分析不可用（音频过短、有效段不足 2 个）时自动回退到 v1 的口径。
+
+```bash
+# 只看采样计划，不加载模型
+python -m src.cli predict-v2 --audio "toBRecog/mp3/Radiohead - Fake Plastic Trees.mp3" --dry-run
+
+# 完整推理
+python -m src.cli predict-v2 \
+  --audio "toBRecog/mp3/Radiohead - Fake Plastic Trees.mp3" \
+  --model-path runs/models/embed_mert95_L6-12_fma_logreg.joblib \
+  --topk 5 --json out.json
+```
+
+代价是单曲多花约 1.5–2 s（结构分析），收益见 9.4 节。
+
+### 4.6 跨数据集迁移
 
 ```bash
 python -m src.cli transfer --kind embed_mert95 --model logreg --direction fma2gtzan
@@ -274,6 +340,16 @@ python -m src.cli transfer --kind embed_mert95 --model logreg --direction fma2gt
 | `--topk` | `3` | 输出前 k 个候选 |
 | `--list-models` | 关闭 | 列出 `runs/models/` 下所有 `.joblib` |
 
+### `predict-v2`（结构感知多段采样）
+
+| 参数 | 默认 | 说明 |
+|---|---|---|
+| `--audio` | — | 待识别音频路径（必填） |
+| `--model-path` | `runs/models/handcrafted_fma_svm.joblib` | 模型文件，与 `predict` 共用同一批产物 |
+| `--topk` | `3` | 输出前 k 个候选 |
+| `--json` | — | 把采样计划与完整概率写入 JSON |
+| `--dry-run` | 关闭 | 只输出采样计划，不加载模型 |
+
 ### `transfer`
 
 | 参数 | 默认 | 说明 |
@@ -318,6 +394,8 @@ python -m src.cli transfer --kind embed_mert95 --model logreg --direction fma2gt
 | `runs/models/{kind}_{dataset}_{model}.joblib` | 模型包（含特征来源、backbone、layers、类别列表、维度） |
 | `runs/reports/*.json` | 评估指标（准确率、宏 F1、逐类指标、混淆矩阵） |
 | `runs/reports/confusion_*.png` | 混淆矩阵图 |
+| `toBRecog/result/<歌曲>/` | 单曲 BPM/调式 `tempo_key.json`、段落 `structure.json` 与 `structure.png` |
+| `toBRecog/v1_vs_v2/` | v1/v2 对比的逐曲 JSON、`per_song.csv`、`summary.json`、图表与报告 |
 
 **缓存按 `uid` 落盘**，已存在的文件会被自动跳过，因此支持断点续跑。
 
@@ -385,6 +463,23 @@ LogisticRegression 在 5376 维上迭代不足。属已知问题，不影响可�
 
 **结论**：多层预训练表征是最大增益来源；准确率与宏平均 F1 必须同时看——FMA 长尾场景下二者相差约 18 个百分点，只看准确率会掩盖冷门类别失效。
 
+### 9.4 v1 / v2 采样策略对比（13 首全长歌曲）
+
+固定模型与 3 秒切片，只改「取哪些切片 + 如何聚合」。参考标注为人工粗标（12 首可判），仅用于观察趋势，不是金标准：
+
+| 指标 | MERT v1 | MERT v2 | 手工 v1 | 手工 v2 |
+|---|---:|---:|---:|---:|
+| Top-1 命中（/12） | 5 | **7** | 4 | **5** |
+| Top-3 命中（/12） | 6 | **9** | 5 | **7** |
+| Top-1 平均置信度 | 0.525 | **0.595** | 0.396 | 0.410 |
+| 段间一致性 均值 | — | 0.798 | — | 0.628 |
+| 单曲耗时 | 0.13 s | 1.91 s | 0.22 s | 1.80 s |
+
+- 收益主要来自「前 30 秒只是前奏」的歌曲（如 Fake Plastic Trees 由 Folk 改为 Rock、Return To The Wild 由 Pop 改为 Electronic）。
+- 反向案例：Beat It 被高能量段的吉他 riff 主导，Pop 被判成 Rock，说明纯能量选段有偏。
+- 熵置信度修正在 8 类手工模型上因概率分布平坦而全部退化到下界 0.7，等于未启用。
+- 逐曲过程记录、5 张对比图与完整结论见 [`toBRecog/v1_vs_v2/report.md`](toBRecog/v1_vs_v2/report.md)。
+
 ---
 
 ## 10. 项目结构
@@ -399,6 +494,15 @@ Music Genre Recog/
 │   ├── figures/                统计图（类别分布、模型对比）
 │   ├── midterm_report.md       期中汇报材料
 │   └── rock_subgenre_analysis.md
+├── audio_toolkit/              音频分析工具（独立于分类主线，可单独使用）
+│   ├── normalize_audio.py      响度归一化
+│   ├── detect_tempo_key.py     BPM 与调式检测
+│   ├── segment_structure.py    结构/段落切分
+│   └── docs/                   工具说明与 13 首测试报告
+├── toBRecog/                   全长歌曲落地验证
+│   ├── mp3/                    13 首测试音频
+│   ├── result/                 每首歌的 BPM/调式/结构结果与图
+│   └── v1_vs_v2/               v1/v2 采样策略对比（脚本、逐曲记录、图表、报告）
 ├── models/
 │   └── MERT-v1-95M/            本地模型权重（不入库，首次运行自动下载）
 ├── runs/                       所有产物（不入库）
@@ -418,7 +522,8 @@ Music Genre Recog/
 │   └── ml/
 │       ├── baseline.py         训练与评估
 │       ├── embedding.py        MERT 表征提取
-│       ├── predict.py          单曲推理
+│       ├── predict.py          单曲推理（v1：前 30 秒）
+│       ├── predict_v2.py       结构感知多段采样推理（v2）
 │       └── transfer.py         跨数据集迁移
 └── README.md
 ```
@@ -427,7 +532,7 @@ Music Genre Recog/
 
 ## 11. 图像清单与来源
 
-仓库共纳入 **17 张 PNG**：3 张文档配图 + 14 张实验结果图。所有图片均可由仓库内代码与数据重新生成；`runs/reports_small/` 下的早期对照图不入库，避免与主线结果混淆。
+仓库共纳入 **38 张 PNG**：3 张文档配图 + 14 张实验结果图 + 2 张音频工具配图 + 14 张单曲结构图 + 5 张 v1/v2 对比图。所有图片均可由仓库内代码与数据重新生成；`runs/reports_small/` 下的早期对照图不入库，避免与主线结果混淆。
 
 ### 11.1 文档配图（`docs/figures/`）
 
@@ -466,3 +571,108 @@ Music Genre Recog/
 |---|---|
 | `transfer_handcrafted_svm_fma2gtzan.png` | `transfer --kind handcrafted --model svm --direction fma2gtzan` |
 | `transfer_embed_mert95_logreg_fma2gtzan.png` | `transfer --kind embed_mert95 --model logreg --direction fma2gtzan` |
+
+### 11.3 音频工具配图（`audio_toolkit/docs/figures/`）
+
+| 文件 | 内容 | 生成方式 |
+|---|---|---|
+| `structure_beat_it.png` | Michael Jackson《Beat It》段落切分与聚类可视化 | `segment_structure.py` |
+| `structure_caodong.png` | 草东没有派对《空》段落切分与聚类可视化 | `segment_structure.py` |
+
+### 11.4 单曲结构图（`toBRecog/result/<歌曲>/`）
+
+`toBRecog/` 下 13 首全长歌曲各一张 `structure.png`（共 13 张），另加 `Radiohead - Fake Plastic Trees` 的合并版本 `structure_merge.png`（1 张），共 **14 张**。由 `audio_toolkit/segment_structure.py` 生成，同目录的 `structure.json` / `tempo_key.json` 保存对应数值结果。
+
+### 11.5 v1/v2 对比图（`toBRecog/v1_vs_v2/figures/`）
+
+5 张图统一由 `toBRecog/v1_vs_v2/run_compare.py` 生成（`--figures-only` 可只重画）：
+
+| 文件 | 内容 |
+|---|---|
+| `f01_agreement.png` | 每首歌 v2 三段投票的加权一致性 |
+| `f02_confidence.png` | v1 vs v2 的 Top-1 概率对比 |
+| `f03_slices.png` | v2 每首歌的高/中/首段切片构成 |
+| `f04_timing.png` | v1 vs v2 单曲推理耗时 |
+| `f05_label_change.png` | 两条路线 Top-1 标签变更计数 |
+
+---
+
+## 12. 术语表
+
+### 12.1 音频与 MIR
+
+| 名词 | 解释 |
+|---|---|
+| 采样率 (Sample Rate) | 每秒记录多少个采样点。本项目手工路线 22050 Hz，MERT 路线 24000 Hz |
+| 单声道 (Mono) | 只有一路信号。流派识别不需要空间信息，还能省一半数据量 |
+| 切片 / 片段 (Segment) | 从长音频中截出的一小段，本项目为 3 秒 |
+| 帧 (Frame) | 频谱分析的最小时间窗口，本项目 hop=512（约 23 ms） |
+| MFCC | 梅尔频率倒谱系数，模拟人耳非线性感知，音频领域最经典的特征 |
+| 频谱质心 / 带宽 / 滚降 / 平坦度 | 描述音色亮度、频谱宽度、能量集中度、噪声程度的统计量 |
+| 过零率 (ZCR) | 波形穿过零轴的频率，打击乐、嘶嘶声偏高 |
+| RMS | 均方根能量，衡量响度；v2 用 `rms_db` 判断段落能量高低 |
+| Chroma / Tonnetz | 12 音级能量分布 / 和声关系的几何表示 |
+| BPM / Tempo | 每分钟节拍数 |
+| Onset | 音符或打击的起始时刻，是节拍检测的基础 |
+| MIR | Music Information Retrieval，音乐信息检索，本课题所属学科 |
+
+### 12.2 深度学习与表征
+
+| 名词 | 解释 |
+|---|---|
+| 预训练 (Pre-training) | 先在大规模数据上训练通用模型，再用于下游任务 |
+| 自监督学习 (Self-supervised) | 不用人工标签，用数据自身构造监督信号；MERT 即如此训练 |
+| 表征 / Embedding | 把复杂输入压缩成定长向量，向量中隐含语义 |
+| Backbone | 负责提特征的主体网络，本项目为 MERT |
+| Transformer | 基于自注意力的网络架构，擅长处理序列 |
+| 层 / Hidden State | Transformer 由多层堆叠，不同层捕获不同抽象级别 |
+| 冻结 (Freeze) | 训练时不更新该部分参数 |
+| 微调 (Fine-tuning) | 用目标任务数据继续训练预训练模型；本项目**没有**做 |
+| 线性探针 (Linear Probing) | 冻结 backbone，只在其输出上训练线性分类器，用于评估表征质量 |
+| Forward Hook | PyTorch 机制，可拦截某一层的输入输出；本项目用它取 MERT 中间层 |
+| 批处理 (Batch) | 一次同时处理多个样本，提升硬件利用率 |
+
+### 12.3 分类与评估
+
+| 名词 | 解释 |
+|---|---|
+| 多类别单标签分类 | 每个样本只属于 N 类中的 1 个 |
+| Softmax / Logits | 把未归一化分数转成概率分布 / 转之前的原始分数 |
+| Argmax / Top-k | 取概率最大类 / 输出概率最高的前 k 个候选 |
+| 过拟合 (Overfitting) | 训练集表现好、新数据上差 |
+| Early Stopping | 验证集指标不再提升就停止训练 |
+| class_weight / sample_weight | 类别级 / 样本级权重，让稀有类的错误罚得更重 |
+| 准确率 (Accuracy) | 判对比例 |
+| 精确率 / 召回率 / F1 | 不冤枉 / 不漏掉 / 二者的调和平均 |
+| 宏平均 (Macro) | 每类单独算指标再等权平均，稀有类与大类同权 |
+| 混淆矩阵 | N×N 表格，看「A 被误判成 B」的分布 |
+| 支持度 (Support) | 某类在测试集中的真实样本数 |
+
+### 12.4 数据与工程
+
+| 名词 | 解释 |
+|---|---|
+| 长尾分布 (Long-tail) | 极端类别不平衡；本项目 FMA 头尾比 338:1 |
+| 数据泄漏 (Data Leakage) | 测试信息混入训练；本项目按**曲目级**划分，避免同曲切片跨集 |
+| 分层采样 (Stratified) | 划分数据时保持各类比例一致 |
+| 多示例学习 (Multi-Instance) | 一个「包」（曲目）含多个「实例」（切片），标签在包级别 |
+| 测试时增强 (TTA) | 推理时对多个变换版本分别预测再融合 |
+| 域偏移 (Domain Shift) | 训练与测试分布不同（FMA → GTZAN 即存在） |
+| 分片 (Sharding) | 把数据按规则切成 N 份，多进程并行处理 |
+| GPU 利用率 | GPU 实际忙碌的时间占比；低说明在等 CPU 解码 |
+| 断点续跑 | 中断后从已完成处继续；本项目按 `uid` 判断文件是否已存在 |
+
+---
+
+## 13. 设计问题速答
+
+| 问题 | 回答 |
+|---|---|
+| 为什么不做端到端微调？ | 数据量与算力都不够（2.5 万首微调 9500 万参数易过拟合），且会污染「特征好坏」这一对比结论 |
+| 为什么切片而不是整曲输入？ | 数据量放大 10 倍、可抑制局部噪声、算力可控 |
+| 为什么手工特征和 embedding 都做？ | 需要对照组才能证明预训练表征的增益（GTZAN +4.1 pt、FMA +4.5 pt） |
+| 为什么用两套数据集？ | GTZAN 验证**上限**（均衡），FMA 暴露**真实长尾难度** |
+| 为什么缓存特征？ | 提特征慢、训练快，分离后调参迭代效率高 |
+| 为什么同时看准确率和宏 F1？ | 长尾场景下准确率会掩盖尾部失效（FMA 上二者相差 18 pt） |
+| 3 秒切片会不会太短？ | 3 秒约覆盖 1–2 小节，是音色与节奏信息量的折中；手工特征本身不含节奏项，加长切片收益有限 |
+| v2 为什么不改训练侧？ | 训练素材只有 30 秒且无明显段落，改训练侧会破坏既有模型与结论；v2 的收益来自推理端信息利用 |
