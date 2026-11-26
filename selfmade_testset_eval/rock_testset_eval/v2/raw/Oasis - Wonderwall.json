@@ -1,0 +1,632 @@
+{
+  "file": "Oasis - Wonderwall.mp3",
+  "title": "Wonderwall",
+  "artist": "Oasis",
+  "language": "英语",
+  "source": "given_playlist",
+  "rank": 65,
+  "meta_matched": true,
+  "models": {
+    "GTZAN · MERT-L12": {
+      "top1": "rock",
+      "top3": [
+        "rock",
+        "country",
+        "pop"
+      ],
+      "p_top1": 0.5326531808871279,
+      "p_rock": 0.5326531808871279,
+      "n_slices": 11,
+      "n_segments": 12,
+      "fallback": false,
+      "fallback_reason": null,
+      "weights": [
+        0.4273742500155982,
+        0.33240219445657637,
+        0.24022355552782543
+      ],
+      "raw_weights": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "conf": [
+        0.7,
+        0.7,
+        0.8852945631200663
+      ],
+      "agreement": 0.5726257499844019,
+      "group_top": [
+        "country",
+        "rock",
+        "rock"
+      ],
+      "plans": [
+        {
+          "name": "高能量段",
+          "seg_index": 4,
+          "seg_start": 83.22,
+          "seg_end": 101.42,
+          "seg_duration": 18.2,
+          "rms_db": -11.3,
+          "start": 84.82,
+          "end": 99.82,
+          "n_slices": 5,
+          "weight": 0.45
+        },
+        {
+          "name": "中能量段",
+          "seg_index": 6,
+          "seg_start": 114.06,
+          "seg_end": 124.09,
+          "seg_duration": 10.03,
+          "rms_db": -11.8,
+          "start": 114.06,
+          "end": 123.06,
+          "n_slices": 3,
+          "weight": 0.35
+        },
+        {
+          "name": "首段",
+          "seg_index": 0,
+          "seg_start": 0.0,
+          "seg_end": 21.36,
+          "seg_duration": 21.36,
+          "rms_db": -26.6,
+          "start": 6.18,
+          "end": 15.18,
+          "n_slices": 3,
+          "weight": 0.2
+        }
+      ],
+      "sec_model": 0.607,
+      "scores": {
+        "rock": 0.5326531808871279,
+        "country": 0.3383043431343024,
+        "pop": 0.05063651516416893,
+        "reggae": 0.03062401756904637,
+        "metal": 0.024374875439247365,
+        "hiphop": 0.017261272348403082,
+        "disco": 0.004410812219712651,
+        "classical": 0.0014862923778356546,
+        "jazz": 0.00017319746405911925,
+        "blues": 7.556348551109279e-05
+      }
+    },
+    "GTZAN · 手工-SVM": {
+      "top1": "country",
+      "top3": [
+        "country",
+        "rock",
+        "metal"
+      ],
+      "p_top1": 0.5237092738049154,
+      "p_rock": 0.31053646103075333,
+      "n_slices": 11,
+      "n_segments": 12,
+      "fallback": false,
+      "fallback_reason": null,
+      "weights": [
+        0.45,
+        0.35,
+        0.19999999999999998
+      ],
+      "raw_weights": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "conf": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "agreement": 0.5499999999999999,
+      "group_top": [
+        "rock",
+        "country",
+        "country"
+      ],
+      "plans": [
+        {
+          "name": "高能量段",
+          "seg_index": 4,
+          "seg_start": 83.22,
+          "seg_end": 101.42,
+          "seg_duration": 18.2,
+          "rms_db": -11.3,
+          "start": 84.82,
+          "end": 99.82,
+          "n_slices": 5,
+          "weight": 0.45
+        },
+        {
+          "name": "中能量段",
+          "seg_index": 6,
+          "seg_start": 114.06,
+          "seg_end": 124.09,
+          "seg_duration": 10.03,
+          "rms_db": -11.8,
+          "start": 114.06,
+          "end": 123.06,
+          "n_slices": 3,
+          "weight": 0.35
+        },
+        {
+          "name": "首段",
+          "seg_index": 0,
+          "seg_start": 0.0,
+          "seg_end": 21.36,
+          "seg_duration": 21.36,
+          "rms_db": -26.6,
+          "start": 6.18,
+          "end": 15.18,
+          "n_slices": 3,
+          "weight": 0.2
+        }
+      ],
+      "sec_model": 0.506,
+      "scores": {
+        "country": 0.5237092738049154,
+        "rock": 0.31053646103075333,
+        "metal": 0.08758135404592093,
+        "disco": 0.05208541254197952,
+        "classical": 0.011928183345580214,
+        "pop": 0.006078260741498897,
+        "reggae": 0.004706784070991254,
+        "hiphop": 0.002059069075557952,
+        "jazz": 0.0008943504692936776,
+        "blues": 0.00042085087350868185
+      }
+    },
+    "GTZAN · 手工-HGB": {
+      "top1": "country",
+      "top3": [
+        "country",
+        "metal",
+        "rock"
+      ],
+      "p_top1": 0.5698319002087505,
+      "p_rock": 0.16860381139391847,
+      "n_slices": 11,
+      "n_segments": 12,
+      "fallback": false,
+      "fallback_reason": null,
+      "weights": [
+        0.45,
+        0.35,
+        0.19999999999999998
+      ],
+      "raw_weights": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "conf": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "agreement": 0.8,
+      "group_top": [
+        "country",
+        "country",
+        "rock"
+      ],
+      "plans": [
+        {
+          "name": "高能量段",
+          "seg_index": 4,
+          "seg_start": 83.22,
+          "seg_end": 101.42,
+          "seg_duration": 18.2,
+          "rms_db": -11.3,
+          "start": 84.82,
+          "end": 99.82,
+          "n_slices": 5,
+          "weight": 0.45
+        },
+        {
+          "name": "中能量段",
+          "seg_index": 6,
+          "seg_start": 114.06,
+          "seg_end": 124.09,
+          "seg_duration": 10.03,
+          "rms_db": -11.8,
+          "start": 114.06,
+          "end": 123.06,
+          "n_slices": 3,
+          "weight": 0.35
+        },
+        {
+          "name": "首段",
+          "seg_index": 0,
+          "seg_start": 0.0,
+          "seg_end": 21.36,
+          "seg_duration": 21.36,
+          "rms_db": -26.6,
+          "start": 6.18,
+          "end": 15.18,
+          "n_slices": 3,
+          "weight": 0.2
+        }
+      ],
+      "sec_model": 0.529,
+      "scores": {
+        "country": 0.5698319002087505,
+        "metal": 0.17266124864256494,
+        "rock": 0.16860381139391847,
+        "disco": 0.08621876921717597,
+        "blues": 0.001962803167221828,
+        "pop": 0.0003452257638488755,
+        "classical": 0.00023626559163264713,
+        "jazz": 0.00010377304191868343,
+        "reggae": 2.206316889665145e-05,
+        "hiphop": 1.413980407144144e-05
+      }
+    },
+    "FMA · MERT-L6-12": {
+      "top1": "Pop",
+      "top3": [
+        "Pop",
+        "Country",
+        "Rock"
+      ],
+      "p_top1": 0.28273666873574255,
+      "p_rock": 0.166363194771111,
+      "n_slices": 11,
+      "n_segments": 12,
+      "fallback": false,
+      "fallback_reason": null,
+      "weights": [
+        0.45,
+        0.35,
+        0.19999999999999998
+      ],
+      "raw_weights": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "conf": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "agreement": 0.0,
+      "group_top": [
+        "Country",
+        "Rock",
+        "Instrumental"
+      ],
+      "plans": [
+        {
+          "name": "高能量段",
+          "seg_index": 4,
+          "seg_start": 83.22,
+          "seg_end": 101.42,
+          "seg_duration": 18.2,
+          "rms_db": -11.3,
+          "start": 84.82,
+          "end": 99.82,
+          "n_slices": 5,
+          "weight": 0.45
+        },
+        {
+          "name": "中能量段",
+          "seg_index": 6,
+          "seg_start": 114.06,
+          "seg_end": 124.09,
+          "seg_duration": 10.03,
+          "rms_db": -11.8,
+          "start": 114.06,
+          "end": 123.06,
+          "n_slices": 3,
+          "weight": 0.35
+        },
+        {
+          "name": "首段",
+          "seg_index": 0,
+          "seg_start": 0.0,
+          "seg_end": 21.36,
+          "seg_duration": 21.36,
+          "rms_db": -26.6,
+          "start": 6.18,
+          "end": 15.18,
+          "n_slices": 3,
+          "weight": 0.2
+        }
+      ],
+      "sec_model": 0.488,
+      "scores": {
+        "Pop": 0.28273666873574255,
+        "Country": 0.23387297532897264,
+        "Rock": 0.166363194771111,
+        "Instrumental": 0.14357476094737648,
+        "Folk": 0.074953969521448,
+        "International": 0.05604585627443157,
+        "Spoken": 0.014732574915212479,
+        "Experimental": 0.013613730412907896,
+        "Classical": 0.006768783132266385,
+        "Electronic": 0.006441260466817767,
+        "Hip-Hop": 0.000785297722904943,
+        "Blues": 5.847671368386376e-05,
+        "Jazz": 3.597630304739141e-05,
+        "Soul-RnB": 8.395184046261494e-06,
+        "Easy Listening": 7.656903446739972e-06,
+        "Old-Time / Historic": 4.4511630328258887e-07
+      }
+    },
+    "FMA · MERT-L12": {
+      "top1": "Rock",
+      "top3": [
+        "Rock",
+        "Pop",
+        "Folk"
+      ],
+      "p_top1": 0.44493084549903866,
+      "p_rock": 0.44493084549903866,
+      "n_slices": 11,
+      "n_segments": 12,
+      "fallback": false,
+      "fallback_reason": null,
+      "weights": [
+        0.45,
+        0.35,
+        0.19999999999999998
+      ],
+      "raw_weights": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "conf": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "agreement": 0.8,
+      "group_top": [
+        "Rock",
+        "Rock",
+        "Folk"
+      ],
+      "plans": [
+        {
+          "name": "高能量段",
+          "seg_index": 4,
+          "seg_start": 83.22,
+          "seg_end": 101.42,
+          "seg_duration": 18.2,
+          "rms_db": -11.3,
+          "start": 84.82,
+          "end": 99.82,
+          "n_slices": 5,
+          "weight": 0.45
+        },
+        {
+          "name": "中能量段",
+          "seg_index": 6,
+          "seg_start": 114.06,
+          "seg_end": 124.09,
+          "seg_duration": 10.03,
+          "rms_db": -11.8,
+          "start": 114.06,
+          "end": 123.06,
+          "n_slices": 3,
+          "weight": 0.35
+        },
+        {
+          "name": "首段",
+          "seg_index": 0,
+          "seg_start": 0.0,
+          "seg_end": 21.36,
+          "seg_duration": 21.36,
+          "rms_db": -26.6,
+          "start": 6.18,
+          "end": 15.18,
+          "n_slices": 3,
+          "weight": 0.2
+        }
+      ],
+      "sec_model": 0.457,
+      "scores": {
+        "Rock": 0.44493084549903866,
+        "Pop": 0.17362235635519027,
+        "Folk": 0.14373032860457896,
+        "Country": 0.07703067248803563,
+        "Hip-Hop": 0.044605282903648916,
+        "International": 0.034807715285569425,
+        "Instrumental": 0.034764701372478155,
+        "Electronic": 0.031729182414710524,
+        "Experimental": 0.009691775031387805,
+        "Jazz": 0.0025134901341516526,
+        "Blues": 0.001480211524904007,
+        "Soul-RnB": 0.00041148697418975645,
+        "Spoken": 0.0003616878242610255,
+        "Classical": 0.00031437133511644786,
+        "Easy Listening": 5.496957729533846e-06,
+        "Old-Time / Historic": 3.55771577715408e-07
+      }
+    },
+    "FMA · 手工-SVM": {
+      "top1": "Rock",
+      "top3": [
+        "Rock",
+        "Pop",
+        "Instrumental"
+      ],
+      "p_top1": 0.4019256801922533,
+      "p_rock": 0.4019256801922533,
+      "n_slices": 11,
+      "n_segments": 12,
+      "fallback": false,
+      "fallback_reason": null,
+      "weights": [
+        0.45,
+        0.35,
+        0.19999999999999998
+      ],
+      "raw_weights": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "conf": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "agreement": 0.8,
+      "group_top": [
+        "Rock",
+        "Rock",
+        "Instrumental"
+      ],
+      "plans": [
+        {
+          "name": "高能量段",
+          "seg_index": 4,
+          "seg_start": 83.22,
+          "seg_end": 101.42,
+          "seg_duration": 18.2,
+          "rms_db": -11.3,
+          "start": 84.82,
+          "end": 99.82,
+          "n_slices": 5,
+          "weight": 0.45
+        },
+        {
+          "name": "中能量段",
+          "seg_index": 6,
+          "seg_start": 114.06,
+          "seg_end": 124.09,
+          "seg_duration": 10.03,
+          "rms_db": -11.8,
+          "start": 114.06,
+          "end": 123.06,
+          "n_slices": 3,
+          "weight": 0.35
+        },
+        {
+          "name": "首段",
+          "seg_index": 0,
+          "seg_start": 0.0,
+          "seg_end": 21.36,
+          "seg_duration": 21.36,
+          "rms_db": -26.6,
+          "start": 6.18,
+          "end": 15.18,
+          "n_slices": 3,
+          "weight": 0.2
+        }
+      ],
+      "sec_model": 0.573,
+      "scores": {
+        "Rock": 0.4019256801922533,
+        "Pop": 0.3036685069621472,
+        "Instrumental": 0.09330177319388883,
+        "International": 0.08536609969975015,
+        "Folk": 0.06991303292267743,
+        "Electronic": 0.03563150979569867,
+        "Experimental": 0.009277323591557318,
+        "Hip-Hop": 0.0009160736420270311
+      }
+    },
+    "FMA · 手工-HGB": {
+      "top1": "Pop",
+      "top3": [
+        "Pop",
+        "Rock",
+        "International"
+      ],
+      "p_top1": 0.47815472336659187,
+      "p_rock": 0.3985656428561308,
+      "n_slices": 11,
+      "n_segments": 12,
+      "fallback": false,
+      "fallback_reason": null,
+      "weights": [
+        0.45,
+        0.35,
+        0.19999999999999998
+      ],
+      "raw_weights": [
+        0.45,
+        0.35,
+        0.2
+      ],
+      "conf": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "agreement": 0.5499999999999999,
+      "group_top": [
+        "Rock",
+        "Pop",
+        "Pop"
+      ],
+      "plans": [
+        {
+          "name": "高能量段",
+          "seg_index": 4,
+          "seg_start": 83.22,
+          "seg_end": 101.42,
+          "seg_duration": 18.2,
+          "rms_db": -11.3,
+          "start": 84.82,
+          "end": 99.82,
+          "n_slices": 5,
+          "weight": 0.45
+        },
+        {
+          "name": "中能量段",
+          "seg_index": 6,
+          "seg_start": 114.06,
+          "seg_end": 124.09,
+          "seg_duration": 10.03,
+          "rms_db": -11.8,
+          "start": 114.06,
+          "end": 123.06,
+          "n_slices": 3,
+          "weight": 0.35
+        },
+        {
+          "name": "首段",
+          "seg_index": 0,
+          "seg_start": 0.0,
+          "seg_end": 21.36,
+          "seg_duration": 21.36,
+          "rms_db": -26.6,
+          "start": 6.18,
+          "end": 15.18,
+          "n_slices": 3,
+          "weight": 0.2
+        }
+      ],
+      "sec_model": 0.527,
+      "scores": {
+        "Pop": 0.47815472336659187,
+        "Rock": 0.3985656428561308,
+        "International": 0.03284622828683019,
+        "Folk": 0.03221002486551715,
+        "Instrumental": 0.020561892514742365,
+        "Experimental": 0.017984911499615282,
+        "Electronic": 0.01228028658948817,
+        "Hip-Hop": 0.007396290021084276
+      }
+    }
+  },
+  "structure": {
+    "sec": 1.679,
+    "n_segments": 12,
+    "duration": 258.84,
+    "sequence": "A A B C D E B B C D D F",
+    "error": null
+  },
+  "timing": {
+    "sec_song_batch": 5.367,
+    "sec_struct": 1.679
+  }
+}

@@ -41,6 +41,18 @@ MIN_GROUP = 6.0     # 段内可用长度不足该值时丢弃该组
 CONF_LOW = 0.7      # 置信度系数的下界
 STRUCT_SR = 22050   # 结构分析采样率，与 audio_toolkit 的工具保持一致
 
+# 进程级 Embedder 缓存：批量推理时避免每首歌重复加载 MERT 权重
+_EMBEDDER_CACHE: dict[tuple[str, str], object] = {}
+
+
+def get_embedder(backbone: str, layers: str):
+    key = (backbone, layers)
+    if key not in _EMBEDDER_CACHE:
+        from src.ml.embedding import Embedder
+
+        _EMBEDDER_CACHE[key] = Embedder(backbone, layers=layers)
+    return _EMBEDDER_CACHE[key]
+
 
 # ---------------------------------------------------------------- 结构分析
 
@@ -168,9 +180,7 @@ def featurize_handcrafted(cfg: Config, y: np.ndarray, sr: int,
 def featurize_embedding(cfg: Config, audio: Path, bundle: dict,
                         spans: list[tuple]) -> np.ndarray | None:
     """逐切片提预训练 embedding；切片长度与训练时一致（3 秒）。"""
-    from src.ml.embedding import Embedder
-
-    emb = Embedder(bundle["backbone"], layers=bundle.get("layers", "last"))
+    emb = get_embedder(bundle["backbone"], bundle.get("layers", "last"))
     y = load(audio, sr=emb.sr, max_seconds=None)
     if y is None:
         return None
@@ -233,7 +243,8 @@ def fuse(group_probas: list[np.ndarray], weights: list[float]) -> dict:
 # ---------------------------------------------------------------- 主流程
 
 def predict_v2(cfg: Config, audio: Path, bundle: dict, topk: int = 3,
-               dry_run: bool = False) -> dict:
+               dry_run: bool = False, structure: dict | None = None) -> dict:
+    """structure: 可选，批量推理时传入已算好的结构分析结果以复用（省掉重复的 3-5 秒）。"""
     t0 = time.perf_counter()
     seg_seconds = float(cfg["audio.segment_seconds"])
     labels = list(bundle.get("labels") or [])
@@ -243,7 +254,7 @@ def predict_v2(cfg: Config, audio: Path, bundle: dict, topk: int = 3,
 
     plans: list[dict] = []
     try:
-        st = analyze_structure(audio)
+        st = structure or analyze_structure(audio)
         info.update(n_segments=st["n_segments"], sequence=st["sequence"],
                     duration=st["duration"])
         groups = select_groups(st["segments"])
