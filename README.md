@@ -10,7 +10,7 @@
 | FMA medium（16 类，长尾） | 多层 embedding + LogReg | 0.6633 | **0.4836** |
 | GTZAN（10 类，均衡） | 多层 embedding + LogReg | **0.9099** | **0.9095** |
 
-> 相关文档：[期中汇报材料](docs/midterm_report.md) ｜ [摇滚细分领域分析](docs/rock_subgenre_analysis.md) ｜ [v1/v2 采样策略对比](toBRecog/v1_vs_v2/report.md)
+> 相关文档：[期中汇报材料](docs/midterm_report.md) ｜ [摇滚细分领域分析](docs/rock_subgenre_analysis.md) ｜ [v1/v2 采样策略对比（13 首）](toBRecog/v1_vs_v2/report.md) ｜ [自建摇滚测试集 v1 评测](selfmade_testset_eval/rock_testset_eval/v1/report.md) ｜ [自建摇滚测试集 v1/v2 对比](selfmade_testset_eval/rock_testset_eval/v2/report.md)
 
 ---
 
@@ -268,7 +268,7 @@ python -m src.cli predict-v2 \
   --topk 5 --json out.json
 ```
 
-代价是单曲多花约 1.5–2 s（结构分析），收益见 9.4 节。
+代价是单曲多花约 1.5–2 s（结构分析），收益见 9.4 / 9.5 节。批量评测时结构分析每首歌只做一次、多个模型共享（`predict_v2(..., structure=...)`），MERT 权重也做了进程级缓存，避免逐首重复加载。
 
 ### 4.6 跨数据集迁移
 
@@ -396,6 +396,7 @@ python -m src.cli transfer --kind embed_mert95 --model logreg --direction fma2gt
 | `runs/reports/confusion_*.png` | 混淆矩阵图 |
 | `toBRecog/result/<歌曲>/` | 单曲 BPM/调式 `tempo_key.json`、段落 `structure.json` 与 `structure.png` |
 | `toBRecog/v1_vs_v2/` | v1/v2 对比的逐曲 JSON、`per_song.csv`、`summary.json`、图表与报告 |
+| `selfmade_testset_eval/rock_testset_eval/{v1,v2}/` | 自建摇滚测试集 100 首 × 7 模型的评测：逐曲 `raw/*.json`、长表、`summary.json`、图表与报告（v1/v2 目录结构一致） |
 
 **缓存按 `uid` 落盘**，已存在的文件会被自动跳过，因此支持断点续跑。
 
@@ -480,6 +481,33 @@ LogisticRegression 在 5376 维上迭代不足。属已知问题，不影响可�
 - 熵置信度修正在 8 类手工模型上因概率分布平坦而全部退化到下界 0.7，等于未启用。
 - 逐曲过程记录、5 张对比图与完整结论见 [`toBRecog/v1_vs_v2/report.md`](toBRecog/v1_vs_v2/report.md)。
 
+### 9.5 自建摇滚测试集（100 首）：v1 / v2 多层面对比
+
+自建测试集 `D:\Desktop\program\ncmWS\genre_testset`（100 首、全部 Rock、英语，附 `testset_rock.csv` 元数据，100/100 匹配）。固定训练侧、只改推理口径，让 7 个已训练模型各跑一遍：
+
+| 模型 | Top-1 v1 → v2 | Top-3 v1 → v2 |
+|---|---:|---:|
+| **FMA · MERT-L12** | 64% → **91%** | 83% → **99%** |
+| FMA · 手工-HGB | 26% → 56% | 43% → 86% |
+| FMA · 手工-SVM | 27% → 56% | 48% → 83% |
+| FMA · MERT-L6-12 | 34% → 58% | 58% → 81% |
+| GTZAN · MERT-L12 | 44% → 52% | 78% → 88% |
+| GTZAN · 手工-SVM | 22% → 30% | 57% → 81% |
+| GTZAN · 手工-HGB | 12% → 6% | 40% → 53% |
+
+- **v2 直接命中 v1 的失败模式**：v1 中被 7 个模型全判错的 25 首，v2 有 19 首被至少一个模型救回；最佳模型是 28 首「错→对」对 1 首「对→错」的单向改善。
+- 唯一退化的 GTZAN 手工-HGB 揭示了类别体系问题：它的 Rock/Metal 边界靠响度，采到高能量段反而把 50 首推向 Metal。推理口径的收益需要匹配的分类粒度。
+- **计时**（RTX 4070 Laptop）：v1 全量 53.7 s、单首 0.535 s（7 模型 + 3 种特征）；v2 全量 592 s、单首 5.918 s（其中结构分析固定 1.91 s）。线上单模型口径 v1 约 0.14–0.21 s/首、v2 约 2.42–2.58 s/首，即 **11–19 倍延迟换 +27 pt 准确率**。
+- 单类测试集只能测 Rock 召回（= Top-1 判为 Rock 的比例），precision / 宏 F1 无定义；两份报告均在局限一节声明了这点。
+- 复现（先 v1、再 v2，v2 的对比要读 v1 结果）：
+
+```bash
+python selfmade_testset_eval/rock_testset_eval/v1/run_eval.py
+python selfmade_testset_eval/rock_testset_eval/v2/run_eval_v2.py
+```
+
+- 逐曲结果、13 张图与分层面分析：[`v1/report.md`](selfmade_testset_eval/rock_testset_eval/v1/report.md)、[`v2/report.md`](selfmade_testset_eval/rock_testset_eval/v2/report.md)。
+
 ---
 
 ## 10. 项目结构
@@ -503,6 +531,10 @@ Music Genre Recog/
 │   ├── mp3/                    13 首测试音频
 │   ├── result/                 每首歌的 BPM/调式/结构结果与图
 │   └── v1_vs_v2/               v1/v2 采样策略对比（脚本、逐曲记录、图表、报告）
+├── selfmade_testset_eval/     自建测试集评测（v1 / v2 目录结构一致）
+│   └── rock_testset_eval/
+│       ├── v1/                 前 30 秒等权平均：脚本、指标、7 张图、报告
+│       └── v2/                 结构加权采样：脚本、指标、6 张图、对比报告
 ├── models/
 │   └── MERT-v1-95M/            本地模型权重（不入库，首次运行自动下载）
 ├── runs/                       所有产物（不入库）
@@ -532,7 +564,7 @@ Music Genre Recog/
 
 ## 11. 图像清单与来源
 
-仓库共纳入 **38 张 PNG**：3 张文档配图 + 14 张实验结果图 + 2 张音频工具配图 + 14 张单曲结构图 + 5 张 v1/v2 对比图。所有图片均可由仓库内代码与数据重新生成；`runs/reports_small/` 下的早期对照图不入库，避免与主线结果混淆。
+仓库共纳入 **51 张 PNG**：3 张文档配图 + 14 张实验结果图 + 2 张音频工具配图 + 14 张单曲结构图 + 5 张 v1/v2 对比图 + 7 张自建测试集 v1 图 + 6 张自建测试集 v2 图。所有图片均可由仓库内代码与数据重新生成；`runs/reports_small/` 下的早期对照图不入库，避免与主线结果混淆。
 
 ### 11.1 文档配图（`docs/figures/`）
 
@@ -594,6 +626,31 @@ Music Genre Recog/
 | `f03_slices.png` | v2 每首歌的高/中/首段切片构成 |
 | `f04_timing.png` | v1 vs v2 单曲推理耗时 |
 | `f05_label_change.png` | 两条路线 Top-1 标签变更计数 |
+
+### 11.6 自建测试集评测图（`selfmade_testset_eval/rock_testset_eval/`）
+
+v1 的 7 张由 `v1/run_eval.py` 生成（`--figures-only` 只重画）：
+
+| 文件 | 内容 |
+|---|---|
+| `f01_accuracy.png` | 7 个模型的 Top-1 / Top-3 准确率 |
+| `f02_pred_distribution.png` | 各模型 Top-1 预测分布（误判去向） |
+| `f03_p_rock_box.png` | 各模型 P(Rock) 分布箱线图 |
+| `f04_hit_heatmap.png` | 100 首 × 7 模型命中热力图 |
+| `f05_conf_vs_acc.png` | 置信度与准确率的关系 |
+| `f06_model_agreement.png` | 跨模型预测一致性 |
+| `f07_timing.png` | 单首端到端耗时分布与各模型打分耗时 |
+
+v2 的 6 张由 `v2/run_eval_v2.py` 生成：
+
+| 文件 | 内容 |
+|---|---|
+| `f01_v1_vs_v2_accuracy.png` | 逐模型 v1/v2 准确率双柱与差值 |
+| `f02_label_flips.png` | v1 错→v2 对 / v1 对→v2 错 的双向翻转 |
+| `f03_p_rock_shift.png` | 逐曲 P(Rock) 从 v1 到 v2 的迁移散点 |
+| `f04_timing.png` | v2 在线耗时分布与 v1 单首基准线 |
+| `f05_sampling_behaviour.png` | 切片数分布与段间一致性 |
+| `f06_confidence_shift.png` | P(Rock) 与 Top-1 置信度的双栏对照 |
 
 ---
 
@@ -676,3 +733,4 @@ Music Genre Recog/
 | 为什么同时看准确率和宏 F1？ | 长尾场景下准确率会掩盖尾部失效（FMA 上二者相差 18 pt） |
 | 3 秒切片会不会太短？ | 3 秒约覆盖 1–2 小节，是音色与节奏信息量的折中；手工特征本身不含节奏项，加长切片收益有限 |
 | v2 为什么不改训练侧？ | 训练素材只有 30 秒且无明显段落，改训练侧会破坏既有模型与结论；v2 的收益来自推理端信息利用 |
+| v2 多花 11–19 倍延迟值得吗？ | 在自建 100 首摇滚集上换来 +27 pt Top-1（64% → 91%）与 Top-3 99%，且只需一次结构分析；若追求低延迟可保留 v1，或按 [v2 报告](selfmade_testset_eval/rock_testset_eval/v2/report.md) 5.3 节的思路只解码需要的三个窗口，把 2.4 s 压到 1 s 内 |
