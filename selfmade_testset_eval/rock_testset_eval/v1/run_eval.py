@@ -6,8 +6,8 @@
 Top-1 置信度与误判去向。
 
 用法（在项目根目录、使用虚拟环境解释器）：
-    python rock_testset_eval/run_eval.py
-    python rock_testset_eval/run_eval.py --figures-only
+    python selfmade_testset_eval/rock_testset_eval/v1/run_eval.py
+    python selfmade_testset_eval/rock_testset_eval/v1/run_eval.py --figures-only
 """
 
 from __future__ import annotations
