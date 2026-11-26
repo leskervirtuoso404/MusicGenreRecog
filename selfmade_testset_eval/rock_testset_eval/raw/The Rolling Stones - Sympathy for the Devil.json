@@ -1,0 +1,189 @@
+{
+  "file": "The Rolling Stones - Sympathy for the Devil.mp3",
+  "title": "Sympathy for the Devil",
+  "artist": "The Rolling Stones",
+  "language": "英语",
+  "source": "given_playlist",
+  "rank": 24,
+  "meta_matched": true,
+  "models": {
+    "GTZAN · MERT-L12": {
+      "top1": "rock",
+      "top3": [
+        "rock",
+        "hiphop",
+        "classical"
+      ],
+      "p_top1": 0.6203294992446899,
+      "p_rock": 0.6203294992446899,
+      "n_slices": 10,
+      "scores": {
+        "rock": 0.6203294992446899,
+        "hiphop": 0.17291975021362305,
+        "classical": 0.11396745592355728,
+        "blues": 0.05643284320831299,
+        "reggae": 0.02709132991731167,
+        "country": 0.005093918647617102,
+        "disco": 0.002177551621571183,
+        "jazz": 0.0018216960597783327,
+        "pop": 0.00016548516578041017,
+        "metal": 4.730412968001474e-07
+      }
+    },
+    "GTZAN · 手工-SVM": {
+      "top1": "disco",
+      "top3": [
+        "disco",
+        "reggae",
+        "hiphop"
+      ],
+      "p_top1": 0.3113233004740822,
+      "p_rock": 0.11470342449326884,
+      "n_slices": 10,
+      "scores": {
+        "disco": 0.3113233004740822,
+        "reggae": 0.295372442669163,
+        "hiphop": 0.1289128268914475,
+        "rock": 0.11470342449326884,
+        "jazz": 0.1116928603285032,
+        "classical": 0.023996259106450722,
+        "country": 0.004270917105412767,
+        "metal": 0.0039633723346211335,
+        "pop": 0.003812008994040094,
+        "blues": 0.0019525876030105007
+      }
+    },
+    "GTZAN · 手工-HGB": {
+      "top1": "rock",
+      "top3": [
+        "rock",
+        "hiphop",
+        "jazz"
+      ],
+      "p_top1": 0.28964853754689573,
+      "p_rock": 0.28964853754689573,
+      "n_slices": 10,
+      "scores": {
+        "rock": 0.28964853754689573,
+        "hiphop": 0.2862129324332706,
+        "jazz": 0.2014804544194313,
+        "metal": 0.1842209921662768,
+        "disco": 0.027499174504843776,
+        "reggae": 0.008614720446120867,
+        "blues": 0.0010588744876339421,
+        "classical": 0.0006451388314770278,
+        "pop": 0.000518073978155163,
+        "country": 0.00010110118589476073
+      }
+    },
+    "FMA · MERT-L6-12": {
+      "top1": "Experimental",
+      "top3": [
+        "Experimental",
+        "Pop",
+        "International"
+      ],
+      "p_top1": 0.2588714063167572,
+      "p_rock": 0.021242955699563026,
+      "n_slices": 10,
+      "scores": {
+        "Experimental": 0.2588714063167572,
+        "Pop": 0.2369081974029541,
+        "International": 0.15693175792694092,
+        "Hip-Hop": 0.13183480501174927,
+        "Folk": 0.10182006657123566,
+        "Electronic": 0.05566431209445,
+        "Jazz": 0.03307356312870979,
+        "Rock": 0.021242955699563026,
+        "Easy Listening": 0.0018426587339490652,
+        "Instrumental": 0.0017906896537169814,
+        "Spoken": 1.111424899136182e-05,
+        "Old-Time / Historic": 7.526220088038826e-06,
+        "Country": 8.085006015789986e-07,
+        "Blues": 1.336880188773648e-07,
+        "Classical": 5.5479256744206396e-09,
+        "Soul-RnB": 2.0358810193243926e-09
+      }
+    },
+    "FMA · MERT-L12": {
+      "top1": "Experimental",
+      "top3": [
+        "Experimental",
+        "Electronic",
+        "Jazz"
+      ],
+      "p_top1": 0.2704241871833801,
+      "p_rock": 0.057457566261291504,
+      "n_slices": 10,
+      "scores": {
+        "Experimental": 0.2704241871833801,
+        "Electronic": 0.1865161955356598,
+        "Jazz": 0.12591104209423065,
+        "Folk": 0.0991305261850357,
+        "Pop": 0.09690883755683899,
+        "Hip-Hop": 0.07972775399684906,
+        "Rock": 0.057457566261291504,
+        "International": 0.05571521446108818,
+        "Instrumental": 0.01597939431667328,
+        "Country": 0.007135449908673763,
+        "Blues": 0.0024951989762485027,
+        "Spoken": 0.0010344742331653833,
+        "Classical": 0.0008759131887927651,
+        "Easy Listening": 0.0004107421264052391,
+        "Soul-RnB": 0.00014196595293469727,
+        "Old-Time / Historic": 0.00013555004261434078
+      }
+    },
+    "FMA · 手工-SVM": {
+      "top1": "Pop",
+      "top3": [
+        "Pop",
+        "Experimental",
+        "Electronic"
+      ],
+      "p_top1": 0.5085088862442932,
+      "p_rock": 0.05079263029437435,
+      "n_slices": 10,
+      "scores": {
+        "Pop": 0.5085088862442932,
+        "Experimental": 0.19142886812540985,
+        "Electronic": 0.16289599709968344,
+        "Hip-Hop": 0.058543679339951485,
+        "Rock": 0.05079263029437435,
+        "Instrumental": 0.014247798707488163,
+        "International": 0.012836408905669594,
+        "Folk": 0.0007457312831298699
+      }
+    },
+    "FMA · 手工-HGB": {
+      "top1": "Experimental",
+      "top3": [
+        "Experimental",
+        "Pop",
+        "Electronic"
+      ],
+      "p_top1": 0.3657204443038675,
+      "p_rock": 0.01817583862701302,
+      "n_slices": 10,
+      "scores": {
+        "Experimental": 0.3657204443038675,
+        "Pop": 0.22052654285075063,
+        "Electronic": 0.15838364583916964,
+        "International": 0.11236438436127627,
+        "Hip-Hop": 0.09689607812235433,
+        "Instrumental": 0.0187358147034681,
+        "Rock": 0.01817583862701302,
+        "Folk": 0.009197251192100428
+      }
+    }
+  },
+  "timing": {
+    "sec_song": 0.533,
+    "sec_feat": 0.439,
+    "by_kind": {
+      "embed_mert95": 0.138,
+      "handcrafted": 0.171,
+      "embed_mert95_L6-12": 0.129
+    }
+  }
+}

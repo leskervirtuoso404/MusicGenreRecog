@@ -1,0 +1,37 @@
+﻿[数据] 100 个 mp3，目标类别 = rock
+[模型] GTZAN · MERT-L12   类别=10 dim=768
+[模型] GTZAN · 手工-SVM     类别=10 dim=102
+[模型] GTZAN · 手工-HGB     类别=10 dim=102
+[模型] FMA · MERT-L6-12   类别=16 dim=5376
+[模型] FMA · MERT-L12     类别=16 dim=768
+[模型] FMA · 手工-SVM       类别=8 dim=102
+[模型] FMA · 手工-HGB       类别=8 dim=102
+WARNING: feature_extractor_cqt requires the libray 'nnAudio'
+.\.venv\Scripts\python.exe : 
+At line:15 char:4027
++ ... t@trae.ai'; .\.venv\Scripts\python.exe selfmade_testset_eval\rock_tes ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading weights:   0%|          | 0/211 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 211/211 [00:00<00:00, 58698.56it/s]
+[embedder] layers=last device=cuda dim=768 加载 26.7s
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+
+Loading weights:   0%|          | 0/211 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 211/211 [00:00<00:00, 44412.01it/s]
+[embedder] layers=6-12 device=cuda dim=768 加载 0.2s
+[预热] 特征提取器就绪 29.6s（不计入单首计时）
+[进度] 10/100  6s
+[进度] 20/100  11s
+[进度] 30/100  17s
+[进度] 40/100  22s
+[进度] 50/100  27s
+[进度] 60/100  33s
+[进度] 70/100  38s
+[进度] 80/100  43s
+[进度] 90/100  48s
+[进度] 100/100  54s
+[完成] 总耗时 53.7s -> D:\Desktop\program\Music Genre Recog\selfmade_testset_eval\rock_testset_eval
+[图] 已生成 7 张 -> D:\Desktop\program\Music Genre Recog\selfmade_testset_eval\rock_testset_eval\figures

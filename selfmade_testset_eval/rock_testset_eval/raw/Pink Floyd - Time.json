@@ -1,0 +1,189 @@
+{
+  "file": "Pink Floyd - Time.mp3",
+  "title": "Time",
+  "artist": "Pink Floyd",
+  "language": "英语",
+  "source": "given_playlist",
+  "rank": 22,
+  "meta_matched": true,
+  "models": {
+    "GTZAN · MERT-L12": {
+      "top1": "rock",
+      "top3": [
+        "rock",
+        "country",
+        "classical"
+      ],
+      "p_top1": 0.4889957010746002,
+      "p_rock": 0.4889957010746002,
+      "n_slices": 10,
+      "scores": {
+        "rock": 0.4889957010746002,
+        "country": 0.3940114378929138,
+        "classical": 0.11088315397500992,
+        "blues": 0.00495904078707099,
+        "pop": 0.00048545925528742373,
+        "metal": 0.0003363638825248927,
+        "jazz": 0.00029614585218951106,
+        "reggae": 2.0112021957174875e-05,
+        "hiphop": 1.112821792048635e-05,
+        "disco": 1.4104341516940622e-06
+      }
+    },
+    "GTZAN · 手工-SVM": {
+      "top1": "jazz",
+      "top3": [
+        "jazz",
+        "classical",
+        "reggae"
+      ],
+      "p_top1": 0.5766268642280207,
+      "p_rock": 0.03159682362864132,
+      "n_slices": 10,
+      "scores": {
+        "jazz": 0.5766268642280207,
+        "classical": 0.19972940212253962,
+        "reggae": 0.08027688714286031,
+        "disco": 0.047318305935691155,
+        "rock": 0.03159682362864132,
+        "pop": 0.028826471167818092,
+        "blues": 0.01877185638895513,
+        "hiphop": 0.009228803772358317,
+        "metal": 0.006316967739784479,
+        "country": 0.0013076178733307997
+      }
+    },
+    "GTZAN · 手工-HGB": {
+      "top1": "classical",
+      "top3": [
+        "classical",
+        "metal",
+        "jazz"
+      ],
+      "p_top1": 0.28527130869969836,
+      "p_rock": 0.01153996720341598,
+      "n_slices": 10,
+      "scores": {
+        "classical": 0.28527130869969836,
+        "metal": 0.24297842709367773,
+        "jazz": 0.24005057143447966,
+        "hiphop": 0.09262397670224982,
+        "reggae": 0.09214186451661807,
+        "blues": 0.030384525041727166,
+        "rock": 0.01153996720341598,
+        "pop": 0.00461314787875354,
+        "disco": 0.0003752388121203536,
+        "country": 2.097261725935769e-05
+      }
+    },
+    "FMA · MERT-L6-12": {
+      "top1": "Experimental",
+      "top3": [
+        "Experimental",
+        "Instrumental",
+        "International"
+      ],
+      "p_top1": 0.7013781666755676,
+      "p_rock": 0.006077914498746395,
+      "n_slices": 10,
+      "scores": {
+        "Experimental": 0.7013781666755676,
+        "Instrumental": 0.14546501636505127,
+        "International": 0.10237976163625717,
+        "Jazz": 0.017150714993476868,
+        "Pop": 0.014594572596251965,
+        "Electronic": 0.00713333860039711,
+        "Rock": 0.006077914498746395,
+        "Hip-Hop": 0.0030616377480328083,
+        "Folk": 0.0024238326586782932,
+        "Classical": 0.00033492589136585593,
+        "Blues": 1.3997612313687569e-07,
+        "Country": 3.610948340337927e-08,
+        "Spoken": 7.115072975238945e-10,
+        "Easy Listening": 7.75079098125353e-11,
+        "Old-Time / Historic": 3.364889963886064e-11,
+        "Soul-RnB": 2.941926743804457e-17
+      }
+    },
+    "FMA · MERT-L12": {
+      "top1": "Experimental",
+      "top3": [
+        "Experimental",
+        "Instrumental",
+        "Electronic"
+      ],
+      "p_top1": 0.5378454327583313,
+      "p_rock": 0.04831905663013458,
+      "n_slices": 10,
+      "scores": {
+        "Experimental": 0.5378454327583313,
+        "Instrumental": 0.1926375925540924,
+        "Electronic": 0.1072937399148941,
+        "Rock": 0.04831905663013458,
+        "Folk": 0.03877420350909233,
+        "Classical": 0.03386683017015457,
+        "International": 0.01450834609568119,
+        "Pop": 0.013461312279105186,
+        "Hip-Hop": 0.008015829138457775,
+        "Jazz": 0.005038233939558268,
+        "Blues": 0.00012865163444075733,
+        "Country": 6.032333476468921e-05,
+        "Spoken": 3.80788987968117e-05,
+        "Old-Time / Historic": 1.0590264537313487e-05,
+        "Soul-RnB": 1.7690383629087592e-06,
+        "Easy Listening": 2.6418206289235968e-08
+      }
+    },
+    "FMA · 手工-SVM": {
+      "top1": "Experimental",
+      "top3": [
+        "Experimental",
+        "Instrumental",
+        "Pop"
+      ],
+      "p_top1": 0.6147814100083028,
+      "p_rock": 0.006677386959742205,
+      "n_slices": 10,
+      "scores": {
+        "Experimental": 0.6147814100083028,
+        "Instrumental": 0.09762480680396939,
+        "Pop": 0.0797256175651106,
+        "Electronic": 0.07403220580496218,
+        "International": 0.06896376027111109,
+        "Folk": 0.05474816101039642,
+        "Rock": 0.006677386959742205,
+        "Hip-Hop": 0.0034466515764053803
+      }
+    },
+    "FMA · 手工-HGB": {
+      "top1": "Experimental",
+      "top3": [
+        "Experimental",
+        "Electronic",
+        "Instrumental"
+      ],
+      "p_top1": 0.8021131908501266,
+      "p_rock": 0.00279155837763501,
+      "n_slices": 10,
+      "scores": {
+        "Experimental": 0.8021131908501266,
+        "Electronic": 0.09381576630412847,
+        "Instrumental": 0.042459743089082416,
+        "Pop": 0.03735700643637071,
+        "Folk": 0.013736759711884714,
+        "Hip-Hop": 0.004242131772795179,
+        "International": 0.0034838434579770304,
+        "Rock": 0.00279155837763501
+      }
+    }
+  },
+  "timing": {
+    "sec_song": 0.517,
+    "sec_feat": 0.428,
+    "by_kind": {
+      "embed_mert95": 0.132,
+      "handcrafted": 0.167,
+      "embed_mert95_L6-12": 0.129
+    }
+  }
+}

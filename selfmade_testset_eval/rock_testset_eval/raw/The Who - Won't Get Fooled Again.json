@@ -1,0 +1,189 @@
+{
+  "file": "The Who - Won't Get Fooled Again.mp3",
+  "title": "Won't Get Fooled Again",
+  "artist": "The Who",
+  "language": "英语",
+  "source": "given_playlist",
+  "rank": 36,
+  "meta_matched": true,
+  "models": {
+    "GTZAN · MERT-L12": {
+      "top1": "country",
+      "top3": [
+        "country",
+        "pop",
+        "disco"
+      ],
+      "p_top1": 0.7618999481201172,
+      "p_rock": 2.6835105018108152e-05,
+      "n_slices": 10,
+      "scores": {
+        "country": 0.7618999481201172,
+        "pop": 0.14015288650989532,
+        "disco": 0.09687705338001251,
+        "jazz": 0.0008338545449078083,
+        "classical": 0.00014311118866316974,
+        "blues": 5.99530540057458e-05,
+        "rock": 2.6835105018108152e-05,
+        "hiphop": 6.287761607381981e-06,
+        "reggae": 1.3366103246426064e-07,
+        "metal": 3.854281124945555e-14
+      }
+    },
+    "GTZAN · 手工-SVM": {
+      "top1": "classical",
+      "top3": [
+        "classical",
+        "jazz",
+        "country"
+      ],
+      "p_top1": 0.6109387961812216,
+      "p_rock": 0.014633691898465992,
+      "n_slices": 10,
+      "scores": {
+        "classical": 0.6109387961812216,
+        "jazz": 0.26014830380016585,
+        "country": 0.05612808748537183,
+        "blues": 0.049433541158509474,
+        "rock": 0.014633691898465992,
+        "pop": 0.006080633144605873,
+        "disco": 0.0019170553979436403,
+        "reggae": 0.0003321080090569551,
+        "hiphop": 0.0002901300219843846,
+        "metal": 9.765290267445044e-05
+      }
+    },
+    "GTZAN · 手工-HGB": {
+      "top1": "classical",
+      "top3": [
+        "classical",
+        "country",
+        "rock"
+      ],
+      "p_top1": 0.867730174928837,
+      "p_rock": 0.04064751645031505,
+      "n_slices": 10,
+      "scores": {
+        "classical": 0.867730174928837,
+        "country": 0.050724648444385526,
+        "rock": 0.04064751645031505,
+        "jazz": 0.03596079554448141,
+        "hiphop": 0.0033033570898117334,
+        "disco": 0.001502028141222606,
+        "blues": 6.175150436961758e-05,
+        "pop": 3.230631261252347e-05,
+        "metal": 2.688397131689096e-05,
+        "reggae": 1.0537612647681842e-05
+      }
+    },
+    "FMA · MERT-L6-12": {
+      "top1": "Pop",
+      "top3": [
+        "Pop",
+        "Electronic",
+        "Hip-Hop"
+      ],
+      "p_top1": 0.5203527212142944,
+      "p_rock": 0.006298969034105539,
+      "n_slices": 10,
+      "scores": {
+        "Pop": 0.5203527212142944,
+        "Electronic": 0.4533047080039978,
+        "Hip-Hop": 0.01141190342605114,
+        "Rock": 0.006298969034105539,
+        "Spoken": 0.0030504162423312664,
+        "Experimental": 0.00261472980491817,
+        "Classical": 0.0018571015680208802,
+        "Instrumental": 0.0011076334631070495,
+        "Folk": 1.6575726249357103e-06,
+        "International": 1.108845566477612e-07,
+        "Jazz": 4.246309259769987e-08,
+        "Easy Listening": 1.1478613615167887e-08,
+        "Old-Time / Historic": 1.6741694697230969e-09,
+        "Country": 2.3827845078983056e-12,
+        "Soul-RnB": 3.756114410930107e-14,
+        "Blues": 2.6171594358110218e-15
+      }
+    },
+    "FMA · MERT-L12": {
+      "top1": "Electronic",
+      "top3": [
+        "Electronic",
+        "Pop",
+        "Rock"
+      ],
+      "p_top1": 0.5373109579086304,
+      "p_rock": 0.09183328598737717,
+      "n_slices": 10,
+      "scores": {
+        "Electronic": 0.5373109579086304,
+        "Pop": 0.26906532049179077,
+        "Rock": 0.09183328598737717,
+        "Experimental": 0.05016249418258667,
+        "Instrumental": 0.02098977193236351,
+        "Hip-Hop": 0.02062089368700981,
+        "Folk": 0.008618084713816643,
+        "Classical": 0.000902827363461256,
+        "Spoken": 0.0002434601483400911,
+        "Country": 0.00014785633538849652,
+        "International": 3.891141386702657e-05,
+        "Jazz": 3.122982889181003e-05,
+        "Soul-RnB": 2.556518666096963e-05,
+        "Easy Listening": 9.166493327938952e-06,
+        "Old-Time / Historic": 1.3889192018723406e-07,
+        "Blues": 1.1555003176511036e-08
+      }
+    },
+    "FMA · 手工-SVM": {
+      "top1": "Instrumental",
+      "top3": [
+        "Instrumental",
+        "Experimental",
+        "Electronic"
+      ],
+      "p_top1": 0.5379225777163199,
+      "p_rock": 0.0035445797531783035,
+      "n_slices": 10,
+      "scores": {
+        "Instrumental": 0.5379225777163199,
+        "Experimental": 0.19619144217049475,
+        "Electronic": 0.11240550567168786,
+        "Folk": 0.10040589646897562,
+        "Pop": 0.035699838482731366,
+        "International": 0.013468299428311667,
+        "Rock": 0.0035445797531783035,
+        "Hip-Hop": 0.0003618603083005744
+      }
+    },
+    "FMA · 手工-HGB": {
+      "top1": "Instrumental",
+      "top3": [
+        "Instrumental",
+        "Experimental",
+        "Electronic"
+      ],
+      "p_top1": 0.4360688813121126,
+      "p_rock": 0.040418441428033906,
+      "n_slices": 10,
+      "scores": {
+        "Instrumental": 0.4360688813121126,
+        "Experimental": 0.19014457878328933,
+        "Electronic": 0.11112853241337417,
+        "Folk": 0.10781054367341444,
+        "Pop": 0.10211828647935346,
+        "Rock": 0.040418441428033906,
+        "International": 0.01088038025500389,
+        "Hip-Hop": 0.0014303556554182563
+      }
+    }
+  },
+  "timing": {
+    "sec_song": 0.535,
+    "sec_feat": 0.446,
+    "by_kind": {
+      "embed_mert95": 0.145,
+      "handcrafted": 0.164,
+      "embed_mert95_L6-12": 0.137
+    }
+  }
+}

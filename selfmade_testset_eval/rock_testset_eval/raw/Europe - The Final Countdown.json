@@ -1,0 +1,189 @@
+{
+  "file": "Europe - The Final Countdown.mp3",
+  "title": "The Final Countdown",
+  "artist": "Europe",
+  "language": "英语",
+  "source": "given_playlist",
+  "rank": 60,
+  "meta_matched": true,
+  "models": {
+    "GTZAN · MERT-L12": {
+      "top1": "metal",
+      "top3": [
+        "metal",
+        "rock",
+        "classical"
+      ],
+      "p_top1": 0.346450537443161,
+      "p_rock": 0.2146749049425125,
+      "n_slices": 10,
+      "scores": {
+        "metal": 0.346450537443161,
+        "rock": 0.2146749049425125,
+        "classical": 0.13600470125675201,
+        "pop": 0.11867275089025497,
+        "hiphop": 0.10641874372959137,
+        "jazz": 0.04818703979253769,
+        "reggae": 0.027365675196051598,
+        "country": 0.002206651959568262,
+        "disco": 1.8993949197465554e-05,
+        "blues": 2.6400689634442642e-08
+      }
+    },
+    "GTZAN · 手工-SVM": {
+      "top1": "classical",
+      "top3": [
+        "classical",
+        "jazz",
+        "country"
+      ],
+      "p_top1": 0.2988565828505132,
+      "p_rock": 0.10595676935009171,
+      "n_slices": 10,
+      "scores": {
+        "classical": 0.2988565828505132,
+        "jazz": 0.29227961028930227,
+        "country": 0.12129738097659173,
+        "rock": 0.10595676935009171,
+        "metal": 0.09668512033097469,
+        "hiphop": 0.05047784334350371,
+        "blues": 0.021916707310304963,
+        "reggae": 0.005178738353826518,
+        "disco": 0.004582190774223573,
+        "pop": 0.002769056420667701
+      }
+    },
+    "GTZAN · 手工-HGB": {
+      "top1": "country",
+      "top3": [
+        "country",
+        "metal",
+        "hiphop"
+      ],
+      "p_top1": 0.560035772021537,
+      "p_rock": 0.007738553011078666,
+      "n_slices": 10,
+      "scores": {
+        "country": 0.560035772021537,
+        "metal": 0.22275891538052445,
+        "hiphop": 0.08825517723591,
+        "blues": 0.08158774069958216,
+        "jazz": 0.038201778983671456,
+        "rock": 0.007738553011078666,
+        "classical": 0.0006619903787344862,
+        "reggae": 0.0005919681930732424,
+        "pop": 9.019167789487045e-05,
+        "disco": 7.791241799369799e-05
+      }
+    },
+    "FMA · MERT-L6-12": {
+      "top1": "Instrumental",
+      "top3": [
+        "Instrumental",
+        "Experimental",
+        "Classical"
+      ],
+      "p_top1": 0.3253823220729828,
+      "p_rock": 0.08416549861431122,
+      "n_slices": 10,
+      "scores": {
+        "Instrumental": 0.3253823220729828,
+        "Experimental": 0.2888447940349579,
+        "Classical": 0.15451577305793762,
+        "Rock": 0.08416549861431122,
+        "Pop": 0.06523633003234863,
+        "Electronic": 0.051898013800382614,
+        "Folk": 0.011910016648471355,
+        "Jazz": 0.009827904403209686,
+        "International": 0.008009077981114388,
+        "Hip-Hop": 0.00018269525025971234,
+        "Old-Time / Historic": 1.2468437489587814e-05,
+        "Blues": 7.913428817118984e-06,
+        "Easy Listening": 7.016765266598668e-06,
+        "Spoken": 1.4135474657450686e-07,
+        "Soul-RnB": 1.2143962502264571e-09,
+        "Country": 1.245214348299939e-11
+      }
+    },
+    "FMA · MERT-L12": {
+      "top1": "Electronic",
+      "top3": [
+        "Electronic",
+        "Experimental",
+        "Rock"
+      ],
+      "p_top1": 0.31206852197647095,
+      "p_rock": 0.20523348450660706,
+      "n_slices": 10,
+      "scores": {
+        "Electronic": 0.31206852197647095,
+        "Experimental": 0.22434695065021515,
+        "Rock": 0.20523348450660706,
+        "Instrumental": 0.09744204580783844,
+        "Pop": 0.06748606264591217,
+        "Folk": 0.028176287189126015,
+        "Classical": 0.02397267520427704,
+        "Hip-Hop": 0.01374811865389347,
+        "International": 0.013310695998370647,
+        "Jazz": 0.013300557620823383,
+        "Spoken": 0.00047807861119508743,
+        "Soul-RnB": 0.00022553556482307613,
+        "Country": 0.00010794014815473929,
+        "Blues": 9.5791467174422e-05,
+        "Easy Listening": 6.522487183246994e-06,
+        "Old-Time / Historic": 7.036692295514513e-07
+      }
+    },
+    "FMA · 手工-SVM": {
+      "top1": "Instrumental",
+      "top3": [
+        "Instrumental",
+        "Experimental",
+        "International"
+      ],
+      "p_top1": 0.3870889052307464,
+      "p_rock": 0.07170972461222198,
+      "n_slices": 10,
+      "scores": {
+        "Instrumental": 0.3870889052307464,
+        "Experimental": 0.24047098113966153,
+        "International": 0.1177267413607688,
+        "Electronic": 0.10922704677717736,
+        "Rock": 0.07170972461222198,
+        "Folk": 0.04399290348579319,
+        "Pop": 0.015361991678009803,
+        "Hip-Hop": 0.014421705715621
+      }
+    },
+    "FMA · 手工-HGB": {
+      "top1": "Instrumental",
+      "top3": [
+        "Instrumental",
+        "International",
+        "Experimental"
+      ],
+      "p_top1": 0.28383757386298053,
+      "p_rock": 0.034551177477863924,
+      "n_slices": 10,
+      "scores": {
+        "Instrumental": 0.28383757386298053,
+        "International": 0.24256089022142646,
+        "Experimental": 0.22892059852607521,
+        "Pop": 0.08257191086299362,
+        "Electronic": 0.06308557031226344,
+        "Folk": 0.036625711816777665,
+        "Rock": 0.034551177477863924,
+        "Hip-Hop": 0.027846566919619176
+      }
+    }
+  },
+  "timing": {
+    "sec_song": 0.543,
+    "sec_feat": 0.45,
+    "by_kind": {
+      "embed_mert95": 0.139,
+      "handcrafted": 0.175,
+      "embed_mert95_L6-12": 0.136
+    }
+  }
+}

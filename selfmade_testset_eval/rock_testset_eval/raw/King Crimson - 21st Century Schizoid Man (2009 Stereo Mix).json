@@ -1,0 +1,189 @@
+{
+  "file": "King Crimson - 21st Century Schizoid Man (2009 Stereo Mix).mp3",
+  "title": "21st Century Schizoid Man (2009 Stereo Mix)",
+  "artist": "King Crimson",
+  "language": "英语",
+  "source": "given_playlist",
+  "rank": 73,
+  "meta_matched": true,
+  "models": {
+    "GTZAN · MERT-L12": {
+      "top1": "classical",
+      "top3": [
+        "classical",
+        "metal",
+        "jazz"
+      ],
+      "p_top1": 0.8663961291313171,
+      "p_rock": 0.0019208157900720835,
+      "n_slices": 10,
+      "scores": {
+        "classical": 0.8663961291313171,
+        "metal": 0.09921744465827942,
+        "jazz": 0.03147106617689133,
+        "rock": 0.0019208157900720835,
+        "hiphop": 0.000986082130111754,
+        "country": 6.313407993729925e-06,
+        "reggae": 1.9633437204902293e-06,
+        "blues": 1.0958792984183674e-07,
+        "pop": 6.924148809872577e-09,
+        "disco": 8.19414184400312e-14
+      }
+    },
+    "GTZAN · 手工-SVM": {
+      "top1": "classical",
+      "top3": [
+        "classical",
+        "metal",
+        "jazz"
+      ],
+      "p_top1": 0.3819028914879479,
+      "p_rock": 0.006349854585220867,
+      "n_slices": 10,
+      "scores": {
+        "classical": 0.3819028914879479,
+        "metal": 0.32767182309186504,
+        "jazz": 0.20400797535454723,
+        "hiphop": 0.06037957204621548,
+        "blues": 0.009238323202373168,
+        "rock": 0.006349854585220867,
+        "pop": 0.006070530277889455,
+        "reggae": 0.003979409211742676,
+        "disco": 0.00033078556935788283,
+        "country": 6.883517284021455e-05
+      }
+    },
+    "GTZAN · 手工-HGB": {
+      "top1": "metal",
+      "top3": [
+        "metal",
+        "classical",
+        "jazz"
+      ],
+      "p_top1": 0.5683171974641641,
+      "p_rock": 0.0025177296397765974,
+      "n_slices": 10,
+      "scores": {
+        "metal": 0.5683171974641641,
+        "classical": 0.37962527145537206,
+        "jazz": 0.04039843436769065,
+        "hiphop": 0.009021672673203052,
+        "rock": 0.0025177296397765974,
+        "blues": 8.226414544586329e-05,
+        "reggae": 2.3725245267288806e-05,
+        "country": 9.134615054023804e-06,
+        "pop": 3.987710750026765e-06,
+        "disco": 5.826832764272882e-07
+      }
+    },
+    "FMA · MERT-L6-12": {
+      "top1": "Experimental",
+      "top3": [
+        "Experimental",
+        "Instrumental",
+        "Rock"
+      ],
+      "p_top1": 0.6450067758560181,
+      "p_rock": 0.10629089176654816,
+      "n_slices": 10,
+      "scores": {
+        "Experimental": 0.6450067758560181,
+        "Instrumental": 0.14101853966712952,
+        "Rock": 0.10629089176654816,
+        "Classical": 0.06004687026143074,
+        "Electronic": 0.02107308991253376,
+        "Folk": 0.012462060898542404,
+        "International": 0.011898545548319817,
+        "Pop": 0.002137425122782588,
+        "Country": 4.6728433517273515e-05,
+        "Hip-Hop": 1.7808419215725735e-05,
+        "Jazz": 6.72226008191501e-07,
+        "Old-Time / Historic": 5.28879638750368e-07,
+        "Blues": 5.446253670271517e-09,
+        "Spoken": 1.024664686433141e-09,
+        "Soul-RnB": 2.479150496004223e-10,
+        "Easy Listening": 4.040985428221955e-12
+      }
+    },
+    "FMA · MERT-L12": {
+      "top1": "Experimental",
+      "top3": [
+        "Experimental",
+        "Rock",
+        "Instrumental"
+      ],
+      "p_top1": 0.4323124885559082,
+      "p_rock": 0.22930815815925598,
+      "n_slices": 10,
+      "scores": {
+        "Experimental": 0.4323124885559082,
+        "Rock": 0.22930815815925598,
+        "Instrumental": 0.14233902096748352,
+        "Electronic": 0.06179056316614151,
+        "Classical": 0.04661091789603233,
+        "Folk": 0.04195244610309601,
+        "Jazz": 0.019802944734692574,
+        "Pop": 0.010447189211845398,
+        "International": 0.008091181516647339,
+        "Hip-Hop": 0.0037153898738324642,
+        "Spoken": 0.003088712226599455,
+        "Country": 0.00036240037297829986,
+        "Blues": 0.00015756084758322686,
+        "Soul-RnB": 1.729991527099628e-05,
+        "Old-Time / Historic": 3.6900321447319584e-06,
+        "Easy Listening": 2.5380149537568286e-08
+      }
+    },
+    "FMA · 手工-SVM": {
+      "top1": "Experimental",
+      "top3": [
+        "Experimental",
+        "Electronic",
+        "Hip-Hop"
+      ],
+      "p_top1": 0.4720814843128721,
+      "p_rock": 0.04586775659459652,
+      "n_slices": 10,
+      "scores": {
+        "Experimental": 0.4720814843128721,
+        "Electronic": 0.2411655074566089,
+        "Hip-Hop": 0.12437158176846727,
+        "Instrumental": 0.05496057733071521,
+        "Pop": 0.05392582465547541,
+        "Rock": 0.04586775659459652,
+        "International": 0.006932974879445717,
+        "Folk": 0.0006942930018188795
+      }
+    },
+    "FMA · 手工-HGB": {
+      "top1": "Experimental",
+      "top3": [
+        "Experimental",
+        "Instrumental",
+        "Rock"
+      ],
+      "p_top1": 0.6665523204726028,
+      "p_rock": 0.09148079003213941,
+      "n_slices": 10,
+      "scores": {
+        "Experimental": 0.6665523204726028,
+        "Instrumental": 0.13449847004959353,
+        "Rock": 0.09148079003213941,
+        "Pop": 0.04440706055403578,
+        "Electronic": 0.03626186322623446,
+        "Hip-Hop": 0.012417558616604,
+        "Folk": 0.009785075358996838,
+        "International": 0.004596861689793149
+      }
+    }
+  },
+  "timing": {
+    "sec_song": 0.522,
+    "sec_feat": 0.432,
+    "by_kind": {
+      "embed_mert95": 0.136,
+      "handcrafted": 0.163,
+      "embed_mert95_L6-12": 0.133
+    }
+  }
+}
