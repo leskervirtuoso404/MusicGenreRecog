@@ -10,7 +10,7 @@
 | FMA medium（16 类，长尾） | 多层 embedding + LogReg | 0.6633 | **0.4836** |
 | GTZAN（10 类，均衡） | 多层 embedding + LogReg | **0.9099** | **0.9095** |
 
-> 相关文档：[期中汇报材料](docs/midterm_report.md) ｜ [摇滚细分领域分析](docs/rock_subgenre_analysis.md) ｜ [v1/v2 采样策略对比（13 首）](toBRecog/v1_vs_v2/report.md) ｜ [自建摇滚测试集 v1 评测](selfmade_testset_eval/rock_testset_eval/v1/report.md) ｜ [自建摇滚测试集 v1/v2 对比](selfmade_testset_eval/rock_testset_eval/v2/report.md)
+> 相关文档：[期中汇报材料](docs/midterm_report.md) ｜ [摇滚细分领域分析](docs/rock_subgenre_analysis.md) ｜ [predict v1 算法](docs/predict_v1_algorithm.md) ｜ [段落切分与 predict v2 算法](docs/segment_structure_and_predict_v2.md) ｜ [v1/v2 采样策略对比（13 首）](toBRecog/v1_vs_v2/report.md) ｜ [自建摇滚测试集 v1 评测](selfmade_testset_eval/rock_testset_eval/v1/report.md) ｜ [自建摇滚测试集 v1/v2 对比](selfmade_testset_eval/rock_testset_eval/v2/report.md)
 
 ---
 
@@ -521,7 +521,9 @@ Music Genre Recog/
 ├── docs/
 │   ├── figures/                统计图（类别分布、模型对比）
 │   ├── midterm_report.md       期中汇报材料
-│   └── rock_subgenre_analysis.md
+│   ├── rock_subgenre_analysis.md
+│   ├── predict_v1_algorithm.md             predict v1 推理算法
+│   └── segment_structure_and_predict_v2.md 段落切分 + predict v2 算法
 ├── audio_toolkit/              音频分析工具（独立于分类主线，可单独使用）
 │   ├── normalize_audio.py      响度归一化
 │   ├── detect_tempo_key.py     BPM 与调式检测
