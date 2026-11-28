@@ -206,10 +206,13 @@ def guess_roles(segments: list[dict], total_seconds: float) -> None:
 
 # ---------------------------------------------------------------- 主流程
 
-def analyze(path: Path, sr: int, hop: int, agg: int, min_segment: float,
+def analyze(path: Path | None, sr: int, hop: int, agg: int, min_segment: float,
             n_clusters: int, kernel_size: int, max_seconds: float,
-            plot_path: str | None = None, merge: bool = False) -> dict:
-    y = load_audio(path, sr, max_seconds)
+            plot_path: str | None = None, merge: bool = False,
+            y: np.ndarray | None = None) -> dict:
+    # y 可由调用方预先解码（同一首歌还要做别的分析时，避免重复整曲解码）
+    if y is None:
+        y = load_audio(path, sr, max_seconds)
     total = len(y) / sr
     if total < 10.0:
         raise ValueError(f"音频过短（{total:.1f}s），结构识别建议至少 30 秒")
