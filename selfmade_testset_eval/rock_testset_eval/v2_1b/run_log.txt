@@ -1,0 +1,45 @@
+﻿[数据] 100 个 mp3，目标类别 = rock（v2.1b 引擎）
+[模型] GTZAN · MERT-L12   类别=10 dim=768
+[模型] GTZAN · 手工-SVM     类别=10 dim=102
+[模型] GTZAN · 手工-HGB     类别=10 dim=102
+[模型] FMA · MERT-L6-12   类别=16 dim=5376
+[模型] FMA · MERT-L12     类别=16 dim=768
+[模型] FMA · 手工-SVM       类别=8 dim=102
+[模型] FMA · 手工-HGB       类别=8 dim=102
+WARNING: feature_extractor_cqt requires the libray 'nnAudio'
+python.exe : 
+所在位置 行:15 字符: 1638
++ ... NG="utf-8"; & '.\.venv\Scripts\python.exe' selfmade_testset_eval\rock ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading weights:   0%|          | 0/211 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 211/211 [00:00<00:00, 55565.90it/s]
+
+Loading weights:   0%|          | 0/211 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 211/211 [00:00<00:00, 60954.48it/s]
+[预热] 结构分析 + embedding 权重就绪 30.2s（不计入计时）
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+[进度] 5/100  26s
+[进度] 10/100  58s
+[进度] 15/100  82s
+[进度] 20/100  106s
+[进度] 25/100  150s
+[进度] 30/100  173s
+[进度] 35/100  212s
+[进度] 40/100  241s
+[进度] 45/100  270s
+[进度] 50/100  306s
+[进度] 55/100  332s
+[进度] 60/100  364s
+[进度] 65/100  402s
+[进度] 70/100  430s
+[进度] 75/100  461s
+[进度] 80/100  497s
+[进度] 85/100  522s
+[进度] 90/100  550s
+[进度] 95/100  578s
+[进度] 100/100  613s
+[完成] 总耗时 612.6s -> D:\Desktop\program\Music Genre Recog\selfmade_testset_eval\rock_testset_eval\v2_1b
+[图] 已生成 4 张 -> D:\Desktop\program\Music Genre Recog\selfmade_testset_eval\rock_testset_eval\v2_1b\figures
