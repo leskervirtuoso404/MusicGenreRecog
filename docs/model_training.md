@@ -431,9 +431,11 @@ python -m src.cli train-baseline --kind embed_mert95_L6-12 --dataset gtzan --mod
 | 路径 | 内容 |
 |---|---|
 | `runs/reports/{prefix}_{dataset}_{model}.json` | 完整指标 + 逐类明细 + `_note` 局限性声明 |
-| `runs/reports/confusion_{dataset}_{prefix}_{model}.png` | 混淆矩阵，按真实类归一化，dpi=140，自动找 CJK 字体 |
+| `runs/reports/confusion_{dataset}_{prefix}_{model}.png` | 混淆矩阵，按真实类归一化，dpi=140，自动找 CJK 字体；本仓库共 **14 张**（12 张训练 + 2 张迁移），已全部嵌入 6.3 节 |
 | `runs/reports/{prefix}_summary.md` | 同一特征来源下所有数据集/模型的两行汇总表 |
 | `runs/models/{kind}_{dataset}_{model}.joblib` | 部署用模型包（见第 7 节） |
+
+> `runs/reports_small/` 下另有 8 张早期 small 子集对照图（FMA / GTZAN 各若干张 + 迁移 2 张），口径与主线不同，按 README 的约定**不入库、不在本文嵌入**，以免与 6.3 节的 14 张混淆。
 
 `prefix` 的规则：`kind == handcrafted` 时是 `baseline`，否则就是 `kind` 本身（如 `embed_mert95_L6-12`）。这就是文件名里既能看到 `baseline_fma_svm.json`、又能看到 `embed_mert95_L6-12_fma_logreg.json` 的原因。
 
@@ -449,6 +451,40 @@ python -m src.cli train-baseline --kind embed_mert95_L6-12 --dataset gtzan --mod
 | **多层 L6-12 + LogReg** | 0.6633 | **0.4836** | 0.8510 |
 | **多层 L6-12 + MLP** | **0.6758** | 0.4677 | — |
 
+**FMA 混淆矩阵（test 集，16 类；图 6-1 ~ 6-6）**
+
+**图 6-1　FMA · 多层 L6-12 + LogReg（acc 0.6633 / 宏 F1 0.4836）**
+
+![FMA L6-12 LogReg 混淆矩阵](../runs/reports/confusion_fma_embed_mert95_L6-12_logreg.png)
+
+**图 6-2　FMA · 多层 L6-12 + MLP（acc 0.6758 / 宏 F1 0.4677）**
+
+![FMA L6-12 MLP 混淆矩阵](../runs/reports/confusion_fma_embed_mert95_L6-12_mlp.png)
+
+**图 6-3　FMA · 单层 + LogReg（含 class_weight，acc 0.6100 / 宏 F1 0.4311）**
+
+![FMA 单层 LogReg 混淆矩阵](../runs/reports/confusion_fma_embed_mert95_logreg.png)
+
+**图 6-4　FMA · 单层 + MLP（acc 0.6507 / 宏 F1 0.4156）**
+
+![FMA 单层 MLP 混淆矩阵](../runs/reports/confusion_fma_embed_mert95_mlp.png)
+
+**图 6-5　FMA · 手工特征 + SVM（早期 8 类 / 786 首 small 子集，acc 0.4669 / 宏 F1 0.4655）**
+
+![FMA 手工 SVM 混淆矩阵](../runs/reports/confusion_fma_baseline_svm.png)
+
+**图 6-6　FMA · 手工特征 + HGB（早期 8 类 / 786 首 small 子集，acc 0.4746 / 宏 F1 0.4734）**
+
+![FMA 手工 HGB 混淆矩阵](../runs/reports/confusion_fma_baseline_hgb.png)
+
+**读图要点**
+
+- **画法**：行为真实类别、列为预测类别；**颜色按真实类行归一化**（每行最深格 = 该行样本最常被判成的类），**格内数字是原始曲目数**，所以每行数字之和恒等于该类的 test 曲目数。判断「错得多不多」看颜色，判断「错了几首」看数字，两者不要混用。
+- **小类的行天然「花」**：test 里 Easy Listening 只有 6 首、Blues 8 首、Country 18 首，整行只有个位数，看起来到处撒，其实是样本不足；它们在 JSON 里的 `per_class` F1 分别是 0 / 0.222 / 0.276，与图上一致，不是特征提取失败。
+- **大类主导**：Rock（703 首）判对 574 首、Electronic（632 首）判对 491 首，两块对角线最宽，F1 0.81–0.82；Old-Time / Historic 的 51 首全对（F1 0.971），单格颜色最深，但它只有 51 首，对总体准确率贡献有限——看这张图时不要被单个最深的格子带偏。对应第 2.3 节「准确率被大类主导」。
+- **LogReg vs MLP 的差别在小类**：Pop 的 F1 是 0.254（LogReg）vs 0.165（MLP），Country 是 0.276 vs 0.087——MLP 更偏向大类，正是第 4.2 节「MLP 不做类别平衡」的可视化后果。
+- 图 6-5 / 6-6 是 **8 类 / 786 首**的早期 small 子集实验，类目与 16 类不同，**只能内部对照，不能与图 6-1 ~ 6-4 横向比**（见 6.4 第 1 条）。
+
 **GTZAN（分层 5 折，999 首 / 10 类）**
 
 | 配置 | 准确率 | 宏平均 F1 |
@@ -461,12 +497,64 @@ python -m src.cli train-baseline --kind embed_mert95_L6-12 --dataset gtzan --mod
 | **多层 L6-12 + LogReg** | **0.9099** | **0.9095** |
 | 多层 L6-12 + MLP | 0.8969 | 0.8961 |
 
+**GTZAN 混淆矩阵（5 折拼接 pooled，10 类；图 6-7 ~ 6-12）**
+
+**图 6-7　GTZAN · 多层 L6-12 + LogReg（5 折均值 0.9099 / 宏 F1 0.9095）**
+
+![GTZAN L6-12 LogReg 混淆矩阵](../runs/reports/confusion_gtzan_embed_mert95_L6-12_logreg.png)
+
+**图 6-8　GTZAN · 多层 L6-12 + MLP（0.8969 / 0.8961）**
+
+![GTZAN L6-12 MLP 混淆矩阵](../runs/reports/confusion_gtzan_embed_mert95_L6-12_mlp.png)
+
+**图 6-9　GTZAN · 单层 + LogReg（0.8709 / 0.8703）**
+
+![GTZAN 单层 LogReg 混淆矩阵](../runs/reports/confusion_gtzan_embed_mert95_logreg.png)
+
+**图 6-10　GTZAN · 单层 + MLP（0.8599 / 0.8606）**
+
+![GTZAN 单层 MLP 混淆矩阵](../runs/reports/confusion_gtzan_embed_mert95_mlp.png)
+
+**图 6-11　GTZAN · 手工特征 + SVM（0.8228 / 0.8209）**
+
+![GTZAN 手工 SVM 混淆矩阵](../runs/reports/confusion_gtzan_baseline_svm.png)
+
+**图 6-12　GTZAN · 手工特征 + HGB（0.8278 / 0.8269）**
+
+![GTZAN 手工 HGB 混淆矩阵](../runs/reports/confusion_gtzan_baseline_hgb.png)
+
+**读图要点**
+
+- 这是 5 折预测**拼在一起**后算的 pooled 混淆矩阵，不是某一折；每折各自的指标在 JSON 的 `folds[]` 里，汇总均值/标准差在 `accuracy_mean` / `macro_f1_mean`。
+- 10 类各 100 首，所以**非对角格的数字就等于「每 100 首错几首」**，可以直接当百分比读。
+- **rock 是所有配置里最弱的一类**：F1 从手工 HGB 的 0.667 到 L6-12 LogReg 的 0.804，始终垫底；错误主要流向 **country 与 disco**——手工 HGB 的 100 首 rock 里有 11 首判 country、8 首判 disco，到 L6-12 只剩 8 首和 1 首。classical 最强（0.96–0.99）。这与自建 7 类评测里「rock 边界最宽、最容易被邻类吸收」是同一现象。
+- **从手工特征换到多层 MERT，图的形态从「整片撒」收敛到对角线**：图 6-11 / 6-12 的 rock、disco 行还明显散向邻类，图 6-7 已基本收拢。这是 0.82 → 0.91 这 9 个百分点在图上长什么样。
+- LogReg 与 MLP 的差距比 FMA 上小（0.9099 vs 0.8969），因为 GTZAN 完全均衡、没有长尾可偏，第 4.2 节「MLP 未做平衡」在这里几乎无害。
+
 **跨数据集迁移（FMA → GTZAN，3 共有类，300 首）**
 
 | 特征 / 模型 | 准确率 | 宏平均 F1 | 随机线 |
 |---|---:|---:|---:|
 | 手工特征 + SVM | 0.5900 | 0.5655 | 0.333 |
 | 预训练表征 + LogReg | **0.6467** | **0.6312** | 0.333 |
+
+**迁移混淆矩阵（目标集 GTZAN，3 类，300 首；图 6-13 ~ 6-14）**
+
+**图 6-13　FMA → GTZAN · 预训练表征 + LogReg（acc 0.6467 / 宏 F1 0.6312）**
+
+![迁移 预训练表征 LogReg 混淆矩阵](../runs/reports/transfer_embed_mert95_logreg_fma2gtzan.png)
+
+**图 6-14　FMA → GTZAN · 手工特征 + SVM（acc 0.5900 / 宏 F1 0.5655）**
+
+![迁移 手工特征 SVM 混淆矩阵](../runs/reports/transfer_handcrafted_svm_fma2gtzan.png)
+
+**读图要点**
+
+- 两张图的口径完全一致（同一目标集、同一 3 类、同一 300 首），差别只在源特征，因此可以直接对照。
+- **5.7 个百分点的差距几乎全部来自 hiphop**：预训练表征的 hiphop 是 94/100，手工特征只有 52/100（48 首判成 pop）；但 pop 上手工反而更强（96 vs 62）。也就是说两条特征在迁移场景里各有强弱，MERT 不是全面更好。
+- **两张图共同的错误都是 rock → pop**（59 首 / 55 首），rock 召回只有 38%（图 6-13）与 29%（图 6-14）。迁移之后 rock 几乎失去独立边界，这与 6.3 内部实验中「rock 始终最弱」一脉相承，也是「跨数据集迁移不只丢录音风格、也丢类别边界」的直接证据。
+- 3 类任务下随机线是 33.3%，所以「对角线明显粗于 1/3」才是「学到了流派」的证据；反过来，非对角格越大，说明越多的判对来自目标集的录音风格而不是流派本身。
+- 这里的 `top3_accuracy` 恒为 1.0（只有 3 个类，Top-3 必然全中），**没有任何信息量**，不要拿它当指标。
 
 ### 6.4 读结果时的四个陷阱
 
