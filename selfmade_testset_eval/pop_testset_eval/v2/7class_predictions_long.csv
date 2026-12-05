@@ -1,0 +1,701 @@
+﻿file,genre,model,family,kind,n_classes,n_slices,top1,pred_canon,p_top1,top3,hit_top1,hit_top3,sec_score,sec_struct,sec_song,fallback,n_segments,agreement
+Aimer - After Rain -Scarlet ver.-.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.427017368376255,pop / jazz / country,True,True,,1.888,3.69,False,20,0.45
+Aimer - After Rain -Scarlet ver.-.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.3451118946951813,pop / disco / metal,True,True,,1.888,3.7,False,20,0.45
+Aimer - After Rain -Scarlet ver.-.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.4384777886987949,metal / blues / pop,False,True,,1.888,3.73,False,20,0.4265496197594036
+Aimer - After Rain -Scarlet ver.-.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.3734815165400505,Rock / Pop / Electronic,False,True,,1.888,3.73,False,20,0.35
+Aimer - After Rain -Scarlet ver.-.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.3491243377327919,Rock / Electronic / Pop,False,True,,1.888,3.73,False,20,0.8
+Aimer - After Rain -Scarlet ver.-.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.5659405143869193,Rock / Pop / Electronic,False,True,,1.888,3.8,False,20,0.8
+Aimer - After Rain -Scarlet ver.-.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.5423171936802664,Rock / Pop / Electronic,False,True,,1.888,3.82,False,20,0.8003274394531092
+Aimer - 花びらたちのマーチ.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.7183626206773104,pop / country / metal,True,True,,1.215,3.02,False,13,0.8222237515944557
+Aimer - 花びらたちのマーチ.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,pop,pop,0.2908478674243945,pop / reggae / country,True,True,,1.215,3.03,False,13,0.45
+Aimer - 花びらたちのマーチ.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.3986057062909165,country / blues / pop,False,True,,1.215,3.05,False,13,0.6560371146542356
+Aimer - 花びらたちのマーチ.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.3683708736672997,Pop / Rock / Folk,True,True,,1.215,3.05,False,13,0.45
+Aimer - 花びらたちのマーチ.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.4175632163882255,Rock / Folk / Pop,False,True,,1.215,3.06,False,13,0.8
+Aimer - 花びらたちのマーチ.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.4199819857865342,Pop / Electronic / Folk,True,True,,1.215,3.14,False,13,0.8
+Aimer - 花びらたちのマーチ.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.4306177912469231,Pop / Folk / Electronic,True,True,,1.215,3.16,False,13,0.8
+Allie X - Sarah Come Home.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.8877038626474696,pop / disco / reggae,True,True,,1.339,2.63,False,12,1.0
+Allie X - Sarah Come Home.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.6468672654188083,pop / hiphop / reggae,True,True,,1.339,2.64,False,12,1.0
+Allie X - Sarah Come Home.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,pop,pop,0.6662200651567605,pop / reggae / hiphop,True,True,,1.339,2.67,False,12,1.0
+Allie X - Sarah Come Home.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.3959558501839637,Pop / Electronic / Hip-Hop,True,True,,1.339,2.67,False,12,0.5499999999999999
+Allie X - Sarah Come Home.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Electronic,其他,0.3992957800626754,Electronic / Hip-Hop / Pop,False,True,,1.339,2.67,False,12,0.45
+Allie X - Sarah Come Home.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Electronic,其他,0.4553143797349925,Electronic / Hip-Hop / Pop,False,True,,1.339,2.75,False,12,0.8
+Allie X - Sarah Come Home.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Electronic,其他,0.4075964441291901,Electronic / Hip-Hop / Pop,False,True,,1.339,2.78,False,12,0.45
+Amber Leigh Irish - 2002 (Acoustic).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.844269849991486,pop / classical / hiphop,True,True,,1.048,1.73,False,9,0.8372190776410493
+Amber Leigh Irish - 2002 (Acoustic).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,pop,pop,0.4988326722229896,pop / country / classical,True,True,,1.048,1.74,False,9,0.8
+Amber Leigh Irish - 2002 (Acoustic).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.3495236481009745,country / pop / disco,False,True,,1.048,1.77,False,9,0.8
+Amber Leigh Irish - 2002 (Acoustic).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Folk,其他,0.3990596380382041,Folk / Pop / International,False,True,,1.048,1.78,False,9,0.3490234524434336
+Amber Leigh Irish - 2002 (Acoustic).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Folk,其他,0.4699477985501289,Folk / Pop / International,False,True,,1.048,1.78,False,9,0.8
+Amber Leigh Irish - 2002 (Acoustic).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.5138062632846973,Pop / Folk / Experimental,True,True,,1.048,1.91,False,9,1.0
+Amber Leigh Irish - 2002 (Acoustic).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.5085324127778797,Pop / International / Folk,True,True,,1.048,1.94,False,9,1.0
+Anthem Lights - Demons.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.4730630785226822,pop / rock / classical,True,True,,1.718,2.71,False,16,0.45
+Anthem Lights - Demons.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,country,country,0.2891899818209649,country / pop / reggae,False,True,,1.718,2.71,False,16,0.45
+Anthem Lights - Demons.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,pop,pop,0.3189779209401973,pop / blues / classical,True,True,,1.718,2.74,False,16,0.3488743846076115
+Anthem Lights - Demons.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Folk,其他,0.1812192928045988,Folk / Pop / International,False,True,,1.718,2.75,False,16,0.0
+Anthem Lights - Demons.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Rock,rock,0.2674694009125232,Rock / Pop / Folk,False,True,,1.718,2.75,False,16,0.45
+Anthem Lights - Demons.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Pop,pop,0.4515301985072172,Pop / International / Rock,True,True,,1.718,2.82,False,16,0.45
+Anthem Lights - Demons.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.3373601623178204,Pop / Electronic / Instrumental,True,True,,1.718,2.84,False,16,0.8
+Anthem Lights - Stay _ Something Just Like This.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,6,country,country,0.287633073768831,country / pop / hiphop,False,True,,1.134,1.74,False,12,0.5625625625625625
+Anthem Lights - Stay _ Something Just Like This.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,6,pop,pop,0.2098627645436364,pop / jazz / country,True,True,,1.134,1.75,False,12,0.5625625625625625
+Anthem Lights - Stay _ Something Just Like This.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,6,country,country,0.348826546087906,country / blues / disco,False,False,,1.134,1.78,False,12,0.5625625625625625
+Anthem Lights - Stay _ Something Just Like This.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,6,Pop,pop,0.2606034040585294,Pop / Folk / Experimental,True,True,,1.134,1.78,False,12,0.5625625625625625
+Anthem Lights - Stay _ Something Just Like This.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,6,Folk,其他,0.30444764362292,Folk / Electronic / Pop,False,True,,1.134,1.78,False,12,0.5625625625625625
+Anthem Lights - Stay _ Something Just Like This.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,6,Pop,pop,0.4642229638088258,Pop / Rock / Experimental,True,True,,1.134,1.83,False,12,1.0
+Anthem Lights - Stay _ Something Just Like This.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,6,Pop,pop,0.4068703770137538,Pop / International / Folk,True,True,,1.134,1.86,False,12,0.5625625625625625
+Bee Gees - Spicks And Specks.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.6429105210168726,rock / classical / blues,False,False,,1.31,2.82,False,10,0.6930522742984145
+Bee Gees - Spicks And Specks.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.3639596252234202,rock / country / disco,False,False,,1.31,2.82,False,10,0.8
+Bee Gees - Spicks And Specks.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.5910226732816966,country / disco / blues,False,False,,1.31,2.86,False,10,1.0
+Bee Gees - Spicks And Specks.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.3098576449568497,Pop / Folk / Experimental,True,True,,1.31,2.86,False,10,0.55355036152746
+Bee Gees - Spicks And Specks.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.3197529464960098,Rock / Folk / Pop,False,True,,1.31,2.86,False,10,0.8
+Bee Gees - Spicks And Specks.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.6119791931428664,Pop / International / Rock,True,True,,1.31,2.96,False,10,1.0
+Bee Gees - Spicks And Specks.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.4021058017180435,Pop / Rock / International,True,True,,1.31,2.99,False,10,0.65
+beignet - Once More.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.5132289498537247,pop / disco / country,True,True,,1.249,1.96,False,11,0.4928119930232355
+beignet - Once More.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,pop,pop,0.4527224480501167,pop / country / classical,True,True,,1.249,1.96,False,11,0.8
+beignet - Once More.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,country,country,0.4082161172157005,country / pop / hiphop,False,True,,1.249,2.01,False,11,0.4186258395936116
+beignet - Once More.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.404731165703961,Pop / Electronic / Soul-RnB,True,True,,1.249,2.01,False,11,0.3656963569873632
+beignet - Once More.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Electronic,其他,0.2619997657835483,Electronic / Soul-RnB / International,False,False,,1.249,2.01,False,11,0.1999999999999999
+beignet - Once More.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Pop,pop,0.4607376619841176,Pop / Electronic / International,True,True,,1.249,2.08,False,11,0.8
+beignet - Once More.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Electronic,其他,0.3442291871122409,Electronic / Pop / International,False,True,,1.249,2.11,False,11,0.65
+Beyond - 冷雨夜.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,rock,rock,0.3814364355057478,rock / country / classical,False,False,,1.927,2.96,False,15,0.45
+Beyond - 冷雨夜.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,country,country,0.3025840727695322,country / disco / classical,False,False,,1.927,2.96,False,15,0.8
+Beyond - 冷雨夜.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,country,country,0.4196256249227201,country / blues / disco,False,False,,1.927,2.99,False,15,0.3709324951915406
+Beyond - 冷雨夜.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.3437649942934513,Pop / International / Rock,True,True,,1.927,2.99,False,15,0.45
+Beyond - 冷雨夜.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Rock,rock,0.3480077937245369,Rock / Pop / Electronic,False,True,,1.927,2.99,False,15,0.8
+Beyond - 冷雨夜.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Pop,pop,0.4658277211785546,Pop / International / Rock,True,True,,1.927,3.08,False,15,0.5499999999999999
+Beyond - 冷雨夜.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.4838502647910758,Pop / International / Folk,True,True,,1.927,3.11,False,15,0.5499999999999999
+Blake Rose - Lost.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.5349081978396412,pop / rock / hiphop,True,True,,1.708,2.54,False,21,0.8002110716507285
+Blake Rose - Lost.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,blues,blues,0.3838203492533606,blues / metal / rock,False,False,,1.708,2.54,False,21,0.5499999999999999
+Blake Rose - Lost.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,metal,其他,0.4767136032410585,metal / blues / country,False,False,,1.708,2.58,False,21,0.4885355693418722
+Blake Rose - Lost.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.5831379306667324,Pop / Folk / Instrumental,True,True,,1.708,2.58,False,21,0.8087074467745827
+Blake Rose - Lost.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Pop,pop,0.3103855058550835,Pop / Rock / Electronic,True,True,,1.708,2.58,False,21,0.8
+Blake Rose - Lost.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Pop,pop,0.3281195610569449,Pop / Rock / International,True,True,,1.708,2.65,False,21,0.35
+Blake Rose - Lost.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.3202531970447039,Pop / Hip-Hop / Rock,True,True,,1.708,2.68,False,21,0.45
+Bodhi Jones - Oh Father.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.6349208695448189,pop / rock / reggae,True,True,,1.663,3.25,False,14,0.6817903242370407
+Bodhi Jones - Oh Father.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,pop,pop,0.3495372948562532,pop / reggae / jazz,True,True,,1.663,3.26,False,14,0.45
+Bodhi Jones - Oh Father.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,blues,blues,0.5377085262976903,blues / pop / reggae,False,True,,1.663,3.3,False,14,0.5691840634931745
+Bodhi Jones - Oh Father.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.4281802279874682,Pop / Rock / Hip-Hop,True,True,,1.663,3.3,False,14,0.8
+Bodhi Jones - Oh Father.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Hip-Hop,hiphop,0.3248118996620178,Hip-Hop / Pop / Rock,False,True,,1.663,3.3,False,14,0.5499999999999999
+Bodhi Jones - Oh Father.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.4582479650283617,Pop / Hip-Hop / Instrumental,True,True,,1.663,3.41,False,14,0.8
+Bodhi Jones - Oh Father.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.5187580740605294,Pop / Hip-Hop / Instrumental,True,True,,1.663,3.5,False,14,0.8
+Bruno Mars - Treasure.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.8578827344617187,pop / disco / reggae,True,True,,1.299,2.02,False,10,1.0
+Bruno Mars - Treasure.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.4499104281999425,pop / disco / hiphop,True,True,,1.299,2.03,False,10,0.8
+Bruno Mars - Treasure.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,pop,pop,0.5059425512473423,pop / disco / hiphop,True,True,,1.299,2.05,False,10,0.8
+Bruno Mars - Treasure.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Soul-RnB,其他,0.8104789048749295,Soul-RnB / Pop / Rock,False,True,,1.299,2.05,False,10,1.0
+Bruno Mars - Treasure.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Pop,pop,0.3262748390436172,Pop / Soul-RnB / Rock,True,True,,1.299,2.05,False,10,0.45
+Bruno Mars - Treasure.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Hip-Hop,hiphop,0.4227511911204028,Hip-Hop / Electronic / Pop,False,True,,1.299,2.13,False,10,0.35
+Bruno Mars - Treasure.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Electronic,其他,0.3740006693889247,Electronic / Hip-Hop / Pop,False,True,,1.299,2.16,False,10,0.65
+Cally Rhodes - Downfalls.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.6853904186031021,pop / reggae / disco,True,True,,1.42,2.36,False,14,0.8173937756805076
+Cally Rhodes - Downfalls.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.5594530374228129,pop / hiphop / reggae,True,True,,1.42,2.37,False,14,0.8
+Cally Rhodes - Downfalls.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,pop,pop,0.5339769718213981,pop / reggae / hiphop,True,True,,1.42,2.4,False,14,0.4712054212942386
+Cally Rhodes - Downfalls.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Electronic,其他,0.3452048763632774,Electronic / Pop / Hip-Hop,False,True,,1.42,2.4,False,14,0.45
+Cally Rhodes - Downfalls.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Electronic,其他,0.3522772133350372,Electronic / Pop / Soul-RnB,False,True,,1.42,2.4,False,14,0.65
+Cally Rhodes - Downfalls.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Electronic,其他,0.361466949845237,Electronic / Pop / Hip-Hop,False,True,,1.42,2.49,False,14,0.8
+Cally Rhodes - Downfalls.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Electronic,其他,0.4222924109950982,Electronic / Hip-Hop / Pop,False,True,,1.42,2.52,False,14,0.45
+Calvin Harris - My Way.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,disco,其他,0.4777719944688615,disco / country / pop,False,True,,1.62,2.74,False,14,0.4281417514211222
+Calvin Harris - My Way.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,pop,pop,0.5543561425439064,pop / reggae / hiphop,True,True,,1.62,2.75,False,14,0.8
+Calvin Harris - My Way.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,pop,pop,0.5493486839997744,pop / blues / hiphop,True,True,,1.62,2.78,False,14,0.7750195200836127
+Calvin Harris - My Way.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Electronic,其他,0.5938694184732696,Electronic / Pop / Folk,False,True,,1.62,2.78,False,14,0.7862956628394611
+Calvin Harris - My Way.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Electronic,其他,0.6169374547898769,Electronic / Pop / Folk,False,True,,1.62,2.78,False,14,0.8
+Calvin Harris - My Way.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.4143758363454643,Pop / Electronic / Hip-Hop,True,True,,1.62,2.89,False,14,0.65
+Calvin Harris - My Way.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Electronic,其他,0.5629063122300451,Electronic / Pop / Hip-Hop,False,True,,1.62,2.91,False,14,0.8
+Carys Selvey - Shallow.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.876571299872339,pop / classical / hiphop,True,True,,1.856,2.67,False,17,0.8396211044366975
+Carys Selvey - Shallow.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,pop,pop,0.5533242451417341,pop / classical / jazz,True,True,,1.856,2.7,False,17,0.8
+Carys Selvey - Shallow.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,pop,pop,0.6306551709988901,pop / classical / blues,True,True,,1.856,2.78,False,17,0.7703360741183559
+Carys Selvey - Shallow.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.389879198622657,Pop / Hip-Hop / Electronic,True,True,,1.856,2.78,False,17,0.8
+Carys Selvey - Shallow.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Hip-Hop,hiphop,0.4540232122235466,Hip-Hop / Electronic / Classical,False,False,,1.856,2.78,False,17,0.8
+Carys Selvey - Shallow.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.3504648455022918,Pop / International / Hip-Hop,True,True,,1.856,2.87,False,17,0.45
+Carys Selvey - Shallow.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,International,其他,0.3077866850954905,International / Hip-Hop / Experimental,False,False,,1.856,2.9,False,17,0.45
+Charlie Puth & Meghan Trainor - Marvin Gaye (feat. Meghan Trainor).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5993587852617339,pop / rock / hiphop,True,True,,1.431,2.43,False,13,0.8090685025680857
+Charlie Puth & Meghan Trainor - Marvin Gaye (feat. Meghan Trainor).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.4426432127331416,pop / hiphop / reggae,True,True,,1.431,2.44,False,13,0.8
+Charlie Puth & Meghan Trainor - Marvin Gaye (feat. Meghan Trainor).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.2375376062110352,pop / blues / hiphop,True,True,,1.431,2.46,False,13,0.0
+Charlie Puth & Meghan Trainor - Marvin Gaye (feat. Meghan Trainor).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4340476976707577,Hip-Hop / Pop / Electronic,False,True,,1.431,2.47,False,13,0.8
+Charlie Puth & Meghan Trainor - Marvin Gaye (feat. Meghan Trainor).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3160781070590019,Hip-Hop / Electronic / Country,False,False,,1.431,2.47,False,13,0.8
+Charlie Puth & Meghan Trainor - Marvin Gaye (feat. Meghan Trainor).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2785698207998455,Pop / Hip-Hop / International,True,True,,1.431,2.53,False,13,0.1999999999999999
+Charlie Puth & Meghan Trainor - Marvin Gaye (feat. Meghan Trainor).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3031139645365904,Pop / International / Hip-Hop,True,True,,1.431,2.56,False,13,0.1999999999999999
+Charlie Puth - Dangerously.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.585197416395852,pop / classical / rock,True,True,,1.44,2.56,False,15,0.8056850572418848
+Charlie Puth - Dangerously.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,disco,其他,0.3053500980023248,disco / jazz / classical,False,False,,1.44,2.57,False,15,0.35
+Charlie Puth - Dangerously.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.253658399694706,classical / blues / pop,False,True,,1.44,2.6,False,15,0.2567563091068597
+Charlie Puth - Dangerously.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4139987584203481,Pop / Hip-Hop / Soul-RnB,True,True,,1.44,2.61,False,15,0.45
+Charlie Puth - Dangerously.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.2696983921341598,Hip-Hop / Rock / Pop,False,True,,1.44,2.61,False,15,0.35
+Charlie Puth - Dangerously.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3348430948652545,International / Pop / Rock,False,True,,1.44,2.69,False,15,0.35
+Charlie Puth - Dangerously.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3731899548632448,International / Pop / Folk,False,True,,1.44,2.71,False,15,0.35
+Childish Gambino - Redbone.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.2981229514608815,rock / hiphop / reggae,False,False,,2.394,3.71,False,21,0.4492177045290393
+Childish Gambino - Redbone.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,pop,pop,0.4966036454273065,pop / blues / hiphop,True,True,,2.394,3.72,False,21,0.8
+Childish Gambino - Redbone.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,blues,blues,0.8415557453096414,blues / pop / jazz,False,True,,2.394,3.77,False,21,1.0
+Childish Gambino - Redbone.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.3240926794707775,Pop / Hip-Hop / Soul-RnB,True,True,,2.394,3.78,False,21,0.45
+Childish Gambino - Redbone.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Hip-Hop,hiphop,0.4677119955420494,Hip-Hop / Pop / Rock,False,True,,2.394,3.78,False,21,1.0
+Childish Gambino - Redbone.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Hip-Hop,hiphop,0.4780759563567147,Hip-Hop / Pop / Electronic,False,True,,2.394,3.88,False,21,1.0
+Childish Gambino - Redbone.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Hip-Hop,hiphop,0.4327292329379325,Hip-Hop / Electronic / Pop,False,True,,2.394,3.93,False,21,0.8
+Craig Duncan - O Susanna_Camptown Races (Country Mountain Melodies Album Version).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,country,country,0.8816645284772541,country / rock / disco,False,False,,1.536,2.28,False,15,0.8443022301424534
+Craig Duncan - O Susanna_Camptown Races (Country Mountain Melodies Album Version).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,country,country,0.5254808119524293,country / rock / classical,False,False,,1.536,2.28,False,15,0.8
+Craig Duncan - O Susanna_Camptown Races (Country Mountain Melodies Album Version).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,country,country,0.9350874477081572,country / rock / classical,False,False,,1.536,2.31,False,15,1.0
+Craig Duncan - O Susanna_Camptown Races (Country Mountain Melodies Album Version).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Country,country,0.443412164952552,Country / Folk / International,False,False,,1.536,2.31,False,15,0.424161777794223
+Craig Duncan - O Susanna_Camptown Races (Country Mountain Melodies Album Version).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Folk,其他,0.3895133584737777,Folk / Country / International,False,False,,1.536,2.31,False,15,1.0
+Craig Duncan - O Susanna_Camptown Races (Country Mountain Melodies Album Version).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,International,其他,0.4917680627337395,International / Instrumental / Folk,False,False,,1.536,2.37,False,15,1.0
+Craig Duncan - O Susanna_Camptown Races (Country Mountain Melodies Album Version).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,International,其他,0.3730572045374222,International / Folk / Instrumental,False,False,,1.536,2.4,False,15,0.65
+Daft Punk - The Game of Love.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5512580284870988,pop / rock / reggae,True,True,,2.282,3.77,False,24,0.6779807229592707
+Daft Punk - The Game of Love.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3094902020387601,blues / pop / reggae,False,True,,2.282,3.78,False,24,0.35
+Daft Punk - The Game of Love.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8466385734255913,blues / pop / jazz,False,True,,2.282,3.83,False,24,1.0
+Daft Punk - The Game of Love.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.3252216926775872,International / Instrumental / Pop,False,True,,2.282,3.83,False,24,0.8
+Daft Punk - The Game of Love.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Pop,pop,0.2018133599311113,Pop / Electronic / Rock,True,True,,2.282,3.83,False,24,0.35
+Daft Punk - The Game of Love.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.2846643071208693,International / Electronic / Pop,False,True,,2.282,3.92,False,24,0.35
+Daft Punk - The Game of Love.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2599008136901047,Pop / International / Hip-Hop,True,True,,2.282,3.96,False,24,0.5499999999999999
+Daniel Powter - Free Loop.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.4545175928992609,pop / rock / country,True,True,,1.679,2.75,False,15,0.2345247945244479
+Daniel Powter - Free Loop.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.3987759595922784,rock / country / disco,False,False,,1.679,2.76,False,15,0.45
+Daniel Powter - Free Loop.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.5111025379114066,country / rock / disco,False,False,,1.679,2.79,False,15,0.5646647916079901
+Daniel Powter - Free Loop.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.6389087765400248,Pop / Folk / International,True,True,,1.679,2.79,False,15,1.0
+Daniel Powter - Free Loop.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.4245936468243599,Rock / Pop / Folk,False,True,,1.679,2.79,False,15,0.8
+Daniel Powter - Free Loop.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.3983642636478826,Rock / Pop / Instrumental,False,True,,1.679,2.89,False,15,0.8
+Daniel Powter - Free Loop.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.3107353581699688,Pop / Rock / Experimental,True,True,,1.679,2.91,False,15,0.1999999999999999
+Dayon - Say You Would.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.425457926673403,rock / country / pop,False,True,,1.607,2.32,False,14,0.456523971941019
+Dayon - Say You Would.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,blues,blues,0.5731470806622762,blues / country / jazz,False,False,,1.607,2.33,False,14,1.0
+Dayon - Say You Would.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,blues,blues,0.6582869925744912,blues / country / rock,False,False,,1.607,2.38,False,14,0.8081987460740114
+Dayon - Say You Would.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Folk,其他,0.271060891124033,Folk / Instrumental / Rock,False,False,,1.607,2.38,False,14,0.3417360154199749
+Dayon - Say You Would.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Folk,其他,0.2862474650144577,Folk / Rock / Electronic,False,False,,1.607,2.38,False,14,0.35
+Dayon - Say You Would.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Electronic,其他,0.3228380910744696,Electronic / Instrumental / Folk,False,False,,1.607,2.48,False,14,0.45
+Dayon - Say You Would.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Folk,其他,0.3311781197222252,Folk / Pop / Instrumental,False,True,,1.607,2.51,False,14,0.8
+Deep Chills & IVIE - Run Free (feat. IVIE).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.998300584270308,pop / reggae / disco,True,True,,1.236,2.15,False,11,1.0
+Deep Chills & IVIE - Run Free (feat. IVIE).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.6268170375372173,pop / reggae / country,True,True,,1.236,2.16,False,11,1.0
+Deep Chills & IVIE - Run Free (feat. IVIE).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,pop,pop,0.4026269035495158,pop / country / reggae,True,True,,1.236,2.19,False,11,0.5499999999999999
+Deep Chills & IVIE - Run Free (feat. IVIE).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Electronic,其他,0.4045963671723924,Electronic / Hip-Hop / Pop,False,True,,1.236,2.19,False,11,0.4531180002630619
+Deep Chills & IVIE - Run Free (feat. IVIE).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Electronic,其他,0.5600783446167042,Electronic / Pop / Folk,False,True,,1.236,2.19,False,11,0.8065927072118684
+Deep Chills & IVIE - Run Free (feat. IVIE).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Electronic,其他,0.3350118432892499,Electronic / International / Pop,False,True,,1.236,2.27,False,11,0.35
+Deep Chills & IVIE - Run Free (feat. IVIE).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,International,其他,0.363130871083645,International / Electronic / Pop,False,True,,1.236,2.3,False,11,0.45
+Delacey - Dream It Possible.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.8373299166728102,pop / country / rock,True,True,,1.426,2.47,False,12,1.0
+Delacey - Dream It Possible.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,pop,pop,0.4927865935859644,pop / jazz / classical,True,True,,1.426,2.48,False,12,1.0
+Delacey - Dream It Possible.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,pop,pop,0.6678552960173536,pop / rock / reggae,True,True,,1.426,2.51,False,12,0.8076284650755783
+Delacey - Dream It Possible.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Folk,其他,0.4522774964570998,Folk / Pop / International,False,True,,1.426,2.51,False,12,1.0
+Delacey - Dream It Possible.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Folk,其他,0.3564958550035953,Folk / Rock / Pop,False,True,,1.426,2.51,False,12,0.5499999999999999
+Delacey - Dream It Possible.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.565321609863389,Pop / Rock / Experimental,True,True,,1.426,2.61,False,12,1.0
+Delacey - Dream It Possible.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.5665120973290736,Pop / Electronic / Experimental,True,True,,1.426,2.64,False,12,1.0
+Eagles - Hotel California.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.3240540564060211,pop / rock / reggae,True,True,,1.759,3.15,False,13,0.35
+Eagles - Hotel California.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,blues,blues,0.2402637274036528,blues / country / pop,False,True,,1.759,3.16,False,13,0.0
+Eagles - Hotel California.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,blues,blues,0.662974769486355,blues / metal / jazz,False,False,,1.759,3.19,False,13,0.6716629892070823
+Eagles - Hotel California.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.2740338310599327,Pop / Folk / International,True,True,,1.759,3.19,False,13,0.8
+Eagles - Hotel California.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Electronic,其他,0.2510579034686088,Electronic / Folk / Pop,False,True,,1.759,3.19,False,13,0.35
+Eagles - Hotel California.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.3531180633379141,Pop / International / Electronic,True,True,,1.759,3.3,False,13,0.45
+Eagles - Hotel California.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Folk,其他,0.2766142810007582,Folk / Pop / International,False,True,,1.759,3.33,False,13,0.1999999999999999
+Eagles - Take It Easy (2013 Remaster).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,country,country,0.8721635661615137,country / rock / pop,False,True,,1.466,2.19,False,15,1.0
+Eagles - Take It Easy (2013 Remaster).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.5208175069847922,country / reggae / rock,False,False,,1.466,2.2,False,15,0.65
+Eagles - Take It Easy (2013 Remaster).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.9503817783893708,country / blues / metal,False,False,,1.466,2.22,False,15,1.0
+Eagles - Take It Easy (2013 Remaster).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.4405121140182018,Pop / Folk / Country,True,True,,1.466,2.23,False,15,0.65
+Eagles - Take It Easy (2013 Remaster).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.5720478028059005,Rock / Folk / Pop,False,True,,1.466,2.23,False,15,0.8
+Eagles - Take It Easy (2013 Remaster).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.4779942796381191,Rock / Pop / Folk,False,True,,1.466,2.3,False,15,0.8
+Eagles - Take It Easy (2013 Remaster).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.3224412563314854,Rock / Pop / International,False,True,,1.466,2.33,False,15,0.8
+Ed Sheeran - Castle on the Hill.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.589503076550703,rock / reggae / country,False,False,,1.889,3.02,False,18,0.8093016935341997
+Ed Sheeran - Castle on the Hill.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,rock,rock,0.2468137167445014,rock / country / reggae,False,False,,1.889,3.03,False,18,0.45
+Ed Sheeran - Castle on the Hill.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.2600405775803081,metal / rock / hiphop,False,False,,1.889,3.06,False,18,0.45
+Ed Sheeran - Castle on the Hill.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.3061028476804495,Rock / Pop / Folk,False,True,,1.889,3.06,False,18,0.45
+Ed Sheeran - Castle on the Hill.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.6396305258324548,Rock / Electronic / Country,False,False,,1.889,3.06,False,18,0.8056340371452269
+Ed Sheeran - Castle on the Hill.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.2814514912442981,Pop / Rock / Hip-Hop,True,True,,1.889,3.15,False,18,0.0
+Ed Sheeran - Castle on the Hill.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.3344513697442521,Rock / Pop / Hip-Hop,False,True,,1.889,3.17,False,18,0.8
+Emily Vaughn & Yuppycult - Over That.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.9907313352412044,pop / disco / hiphop,True,True,,1.501,2.48,False,15,1.0
+Emily Vaughn & Yuppycult - Over That.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.66933892887351,pop / hiphop / reggae,True,True,,1.501,2.49,False,15,1.0
+Emily Vaughn & Yuppycult - Over That.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.5491977756382458,pop / hiphop / reggae,True,True,,1.501,2.52,False,15,0.5499999999999999
+Emily Vaughn & Yuppycult - Over That.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2994217783212662,Pop / Hip-Hop / Electronic,True,True,,1.501,2.52,False,15,0.8
+Emily Vaughn & Yuppycult - Over That.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.3533792726695537,Electronic / Folk / Hip-Hop,False,False,,1.501,2.52,False,15,0.45
+Emily Vaughn & Yuppycult - Over That.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3376854241373284,Pop / Electronic / International,True,True,,1.501,2.6,False,15,0.5499999999999999
+Emily Vaughn & Yuppycult - Over That.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.3801944314153715,Electronic / Pop / Hip-Hop,False,True,,1.501,2.63,False,15,0.45
+Finding Hope - Love.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5187539863036059,pop / rock / classical,True,True,,1.852,2.84,False,18,0.8134638796621487
+Finding Hope - Love.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.2567948141976738,blues / pop / country,False,True,,1.852,2.85,False,18,0.0
+Finding Hope - Love.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.6657534124540245,blues / classical / country,False,False,,1.852,2.88,False,18,0.8089378969271428
+Finding Hope - Love.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.5073954075574875,Pop / Instrumental / Hip-Hop,True,True,,1.852,2.88,False,18,0.8
+Finding Hope - Love.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Pop,pop,0.2133779145777225,Pop / Folk / Hip-Hop,True,True,,1.852,2.88,False,18,0.45
+Finding Hope - Love.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.5005650784304632,Pop / Instrumental / Folk,True,True,,1.852,2.96,False,18,0.8
+Finding Hope - Love.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.5575490562672717,Pop / Instrumental / Electronic,True,True,,1.852,2.99,False,18,0.8
+Finding Hope - More & More.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,rock,rock,0.3645512409508228,rock / pop / reggae,False,True,,1.484,2.24,False,16,0.35
+Finding Hope - More & More.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,blues,blues,0.2855724066838506,blues / country / jazz,False,False,,1.484,2.25,False,16,0.35
+Finding Hope - More & More.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,blues,blues,0.7997991776641932,blues / pop / country,False,True,,1.484,2.28,False,16,1.0
+Finding Hope - More & More.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Folk,其他,0.5272718816995621,Folk / Experimental / Electronic,False,False,,1.484,2.28,False,16,1.0
+Finding Hope - More & More.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,8,Folk,其他,0.386067834496498,Folk / Pop / Rock,False,True,,1.484,2.28,False,16,0.8
+Finding Hope - More & More.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,8,Pop,pop,0.3810120494033704,Pop / Experimental / Folk,True,True,,1.484,2.35,False,16,0.8
+Finding Hope - More & More.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,8,Folk,其他,0.3480036128741863,Folk / Pop / Hip-Hop,False,True,,1.484,2.38,False,16,0.35
+"Grits,tobyMac - my life be like.mp3",pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,pop,pop,0.6851603310815138,pop / rock / disco,True,True,,1.631,2.62,False,15,0.8200036719925949
+"Grits,tobyMac - my life be like.mp3",pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,pop,pop,0.3666559181838907,pop / hiphop / country,True,True,,1.631,2.62,False,15,0.45
+"Grits,tobyMac - my life be like.mp3",pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,hiphop,hiphop,0.5344911567939803,hiphop / disco / pop,False,True,,1.631,2.66,False,15,0.8206661742062508
+"Grits,tobyMac - my life be like.mp3",pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Hip-Hop,hiphop,0.7876113939467964,Hip-Hop / Pop / Experimental,False,True,,1.631,2.66,False,15,0.837495395585426
+"Grits,tobyMac - my life be like.mp3",pop,FMA · MERT-L12,FMA,embed_mert95,16,8,Hip-Hop,hiphop,0.4695344898849726,Hip-Hop / Electronic / Pop,False,True,,1.631,2.66,False,15,0.8
+"Grits,tobyMac - my life be like.mp3",pop,FMA · 手工-SVM,FMA,handcrafted,8,8,Hip-Hop,hiphop,0.5577017020884731,Hip-Hop / Folk / International,False,False,,1.631,2.73,False,15,0.8
+"Grits,tobyMac - my life be like.mp3",pop,FMA · 手工-HGB,FMA,handcrafted,8,8,Hip-Hop,hiphop,0.3561261276104217,Hip-Hop / Pop / International,False,True,,1.631,2.89,False,15,0.8
+H△G - アオイハルカゼ.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.7253403654379037,pop / disco / rock,True,True,,2.053,5.99,False,17,1.0
+H△G - アオイハルカゼ.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.3988055794592985,country / jazz / rock,False,False,,2.053,6.0,False,17,0.35
+H△G - アオイハルカゼ.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.4774635994408174,country / metal / blues,False,False,,2.053,6.03,False,17,0.8
+H△G - アオイハルカゼ.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.5344008833169938,Pop / Rock / Folk,True,True,,2.053,6.03,False,17,0.8
+H△G - アオイハルカゼ.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.4008849799633026,Rock / Pop / Electronic,False,True,,2.053,6.03,False,17,1.0
+H△G - アオイハルカゼ.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.5444997733853587,Rock / Pop / International,False,True,,2.053,6.14,False,17,1.0
+H△G - アオイハルカゼ.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.4384320590660241,Rock / Pop / International,False,True,,2.053,6.16,False,17,1.0
+J.well - 给你的一封信.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,country,country,0.4151932790875435,country / pop / jazz,False,True,,1.226,1.85,False,13,1.0
+J.well - 给你的一封信.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,blues,blues,0.5884522343592054,blues / country / jazz,False,False,,1.226,1.86,False,13,1.0
+J.well - 给你的一封信.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,blues,blues,0.7275454995298609,blues / country / jazz,False,False,,1.226,1.89,False,13,1.0
+J.well - 给你的一封信.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Folk,其他,0.7234712499643134,Folk / Pop / Instrumental,False,True,,1.226,1.89,False,13,1.0
+J.well - 给你的一封信.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,8,Folk,其他,0.7665186155109857,Folk / Rock / Instrumental,False,False,,1.226,1.89,False,13,1.0
+J.well - 给你的一封信.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,8,Folk,其他,0.5337455175833785,Folk / Pop / Experimental,False,True,,1.226,1.95,False,13,1.0
+J.well - 给你的一封信.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,8,Folk,其他,0.477490403313655,Folk / Pop / Experimental,False,True,,1.226,1.98,False,13,1.0
+Jai Nova & Carmen Rose - 2 Am (feat. Carmen Rose).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.7569350822881543,pop / country / disco,True,True,,1.438,6.74,False,11,0.826911048256462
+Jai Nova & Carmen Rose - 2 Am (feat. Carmen Rose).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.4565509092168103,country / pop / disco,False,True,,1.438,6.74,False,11,1.0
+Jai Nova & Carmen Rose - 2 Am (feat. Carmen Rose).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.6231078797037526,country / pop / blues,False,True,,1.438,6.78,False,11,0.5965409778970696
+Jai Nova & Carmen Rose - 2 Am (feat. Carmen Rose).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.6979328284498277,Pop / Electronic / Folk,True,True,,1.438,6.78,False,11,1.0
+Jai Nova & Carmen Rose - 2 Am (feat. Carmen Rose).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Folk,其他,0.2845821565017104,Folk / Electronic / Pop,False,True,,1.438,6.78,False,11,0.5499999999999999
+Jai Nova & Carmen Rose - 2 Am (feat. Carmen Rose).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.4348016851655057,Pop / Folk / International,True,True,,1.438,6.89,False,11,1.0
+Jai Nova & Carmen Rose - 2 Am (feat. Carmen Rose).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.5657603276201114,Pop / Folk / Electronic,True,True,,1.438,6.91,False,11,1.0
+Jai Nova & Luma - Close Enough (feat. Luma).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.9278680307613144,pop / reggae / disco,True,True,,1.22,6.32,False,13,1.0000000000000002
+Jai Nova & Luma - Close Enough (feat. Luma).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.4542360129939944,pop / hiphop / reggae,True,True,,1.22,6.33,False,13,0.65
+Jai Nova & Luma - Close Enough (feat. Luma).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.500348670770628,pop / blues / hiphop,True,True,,1.22,6.36,False,13,0.65
+Jai Nova & Luma - Close Enough (feat. Luma).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4966776490211486,Pop / Electronic / Hip-Hop,True,True,,1.22,6.36,False,13,0.45
+Jai Nova & Luma - Close Enough (feat. Luma).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.5369591698050499,Electronic / Hip-Hop / Pop,False,True,,1.22,6.36,False,13,0.8
+Jai Nova & Luma - Close Enough (feat. Luma).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3605417625941658,Pop / Electronic / Hip-Hop,True,True,,1.22,6.45,False,13,0.65
+Jai Nova & Luma - Close Enough (feat. Luma).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2847516702580559,International / Pop / Electronic,False,True,,1.22,6.48,False,13,0.35
+Jake Miller - LAST TEXT.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.840307214761303,pop / hiphop / rock,True,True,,1.2,3.03,False,11,0.8429749240407531
+Jake Miller - LAST TEXT.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.2606813666535975,pop / reggae / hiphop,True,True,,1.2,3.04,False,11,0.45
+Jake Miller - LAST TEXT.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4731925410827722,hiphop / pop / country,False,True,,1.2,3.07,False,11,0.8
+Jake Miller - LAST TEXT.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.5880927042973915,Hip-Hop / Pop / Folk,False,True,,1.2,3.07,False,11,0.8035665463509947
+Jake Miller - LAST TEXT.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4120429810136556,Hip-Hop / Electronic / Pop,False,True,,1.2,3.07,False,11,0.8
+Jake Miller - LAST TEXT.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.3733259569498125,Electronic / Hip-Hop / Pop,False,True,,1.2,3.13,False,11,1.0
+Jake Miller - LAST TEXT.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5189338008187576,Hip-Hop / Pop / Electronic,False,True,,1.2,3.16,False,11,0.8
+Jane Child - Don't Wanna Fall in Love.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7987355270196714,pop / rock / hiphop,True,True,,1.725,3.1,False,17,1.0
+Jane Child - Don't Wanna Fall in Love.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,disco,其他,0.3920398333021155,disco / jazz / hiphop,False,False,,1.725,3.11,False,17,0.8
+Jane Child - Don't Wanna Fall in Love.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.6132106976226386,metal / disco / jazz,False,False,,1.725,3.14,False,17,0.5980440730489751
+Jane Child - Don't Wanna Fall in Love.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.6515488362787721,Pop / Electronic / Rock,True,True,,1.725,3.14,False,17,1.0
+Jane Child - Don't Wanna Fall in Love.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.3839293025434017,Electronic / Hip-Hop / Pop,False,True,,1.725,3.15,False,17,0.5499999999999999
+Jane Child - Don't Wanna Fall in Love.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.4721156144214976,Electronic / International / Pop,False,True,,1.725,3.21,False,17,0.5499999999999999
+Jane Child - Don't Wanna Fall in Love.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.5146838671649662,Electronic / International / Pop,False,True,,1.725,3.23,False,17,0.5499999999999999
+Joey Stamper - Lover _ Earth Angel.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,country,country,0.3008303545415401,country / pop / jazz,False,True,,0.944,1.85,False,8,0.35
+Joey Stamper - Lover _ Earth Angel.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.3202579540092419,country / blues / classical,False,False,,0.944,1.85,False,8,0.45
+Joey Stamper - Lover _ Earth Angel.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,blues,blues,0.5997458217166722,blues / country / pop,False,True,,0.944,1.88,False,8,0.5572268677833376
+Joey Stamper - Lover _ Earth Angel.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.4615395694971084,Pop / Folk / Jazz,True,True,,0.944,1.88,False,8,0.8
+Joey Stamper - Lover _ Earth Angel.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Folk,其他,0.5084308266639709,Folk / Pop / Rock,False,True,,0.944,1.88,False,8,1.0
+Joey Stamper - Lover _ Earth Angel.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.4685673420230551,Pop / Experimental / Folk,True,True,,0.944,1.98,False,8,0.8
+Joey Stamper - Lover _ Earth Angel.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.352270600818627,Pop / Folk / International,True,True,,0.944,2.0,False,8,0.35
+Justin Bieber - What Do You Mean (Acoustic).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.5277749141815988,disco / country / rock,False,False,,1.382,2.34,False,14,0.7863937642440018
+Justin Bieber - What Do You Mean (Acoustic).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.4858469009414499,pop / reggae / country,True,True,,1.382,2.35,False,14,0.8
+Justin Bieber - What Do You Mean (Acoustic).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.684146925898183,pop / blues / country,True,True,,1.382,2.38,False,14,0.8219937989428658
+Justin Bieber - What Do You Mean (Acoustic).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3987700060009956,Folk / Pop / International,False,True,,1.382,2.38,False,14,0.45
+Justin Bieber - What Do You Mean (Acoustic).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,International,其他,0.3235770290717482,International / Folk / Pop,False,True,,1.382,2.38,False,14,0.8
+Justin Bieber - What Do You Mean (Acoustic).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3433558408997962,Pop / Folk / Hip-Hop,True,True,,1.382,2.5,False,14,0.45
+Justin Bieber - What Do You Mean (Acoustic).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4408150994882256,Pop / Folk / International,True,True,,1.382,2.54,False,14,0.8
+Katy Perry - Roar.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.7834121774350002,pop / jazz / rock,True,True,,1.547,2.43,False,20,1.0
+Katy Perry - Roar.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,pop,pop,0.5372812754958936,pop / disco / country,True,True,,1.547,2.43,False,20,1.0
+Katy Perry - Roar.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,metal,其他,0.5379093871234879,metal / disco / pop,False,True,,1.547,2.46,False,20,0.8
+Katy Perry - Roar.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Hip-Hop,hiphop,0.4490695926898604,Hip-Hop / Pop / Electronic,False,True,,1.547,2.47,False,20,0.5514324190853556
+Katy Perry - Roar.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Rock,rock,0.2907055497169494,Rock / Hip-Hop / Electronic,False,False,,1.547,2.47,False,20,0.45
+Katy Perry - Roar.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Pop,pop,0.4929519658657394,Pop / Hip-Hop / Rock,True,True,,1.547,2.55,False,20,1.0
+Katy Perry - Roar.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.286016113403303,Pop / Rock / Electronic,True,True,,1.547,2.58,False,20,0.35
+Keith Urban & Carrie Underwood - The Fighter.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.4777242898174031,pop / rock / disco,True,True,,1.218,2.32,False,6,0.7599052103968946
+Keith Urban & Carrie Underwood - The Fighter.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,pop,pop,0.3744665117244624,pop / disco / rock,True,True,,1.218,2.32,False,6,0.8
+Keith Urban & Carrie Underwood - The Fighter.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,disco,其他,0.4148848697140282,disco / blues / pop,False,True,,1.218,2.36,False,6,0.5499999999999999
+Keith Urban & Carrie Underwood - The Fighter.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Hip-Hop,hiphop,0.3969598148483783,Hip-Hop / Pop / International,False,True,,1.218,2.36,False,6,0.8
+Keith Urban & Carrie Underwood - The Fighter.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.241196708381176,Rock / Hip-Hop / Pop,False,True,,1.218,2.36,False,6,0.0
+Keith Urban & Carrie Underwood - The Fighter.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.5117907625005689,Pop / Hip-Hop / Electronic,True,True,,1.218,2.46,False,6,1.0
+Keith Urban & Carrie Underwood - The Fighter.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.3715752117837481,Pop / International / Electronic,True,True,,1.218,2.49,False,6,1.0
+Keren Ann - Speak Softly Love.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.4149596780422144,pop / classical / blues,True,True,,1.179,2.32,False,10,0.8
+Keren Ann - Speak Softly Love.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,blues,blues,0.4925754010703636,blues / country / pop,False,True,,1.179,2.33,False,10,1.0
+Keren Ann - Speak Softly Love.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,blues,blues,0.8157741129304502,blues / country / pop,False,True,,1.179,2.36,False,10,1.0
+Keren Ann - Speak Softly Love.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Folk,其他,0.8266180182133557,Folk / Classical / Pop,False,True,,1.179,2.36,False,10,1.0
+Keren Ann - Speak Softly Love.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Folk,其他,0.7569843118981643,Folk / Instrumental / Rock,False,False,,1.179,2.36,False,10,1.0
+Keren Ann - Speak Softly Love.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Folk,其他,0.3903657640720968,Folk / Experimental / Pop,False,True,,1.179,2.46,False,10,0.65
+Keren Ann - Speak Softly Love.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Folk,其他,0.610097364297082,Folk / Pop / Instrumental,False,True,,1.179,2.49,False,10,1.0
+keshi - 2 soon.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,rock,rock,0.4418722843679421,rock / pop / classical,False,True,,1.504,2.28,False,18,0.4773545473307616
+keshi - 2 soon.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,pop,pop,0.4759622034558622,pop / reggae / blues,True,True,,1.504,2.28,False,18,0.8
+keshi - 2 soon.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,reggae,其他,0.3211407772331611,reggae / blues / rock,False,False,,1.504,2.31,False,18,0.45
+keshi - 2 soon.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Pop,pop,0.3603541269898415,Pop / Hip-Hop / Country,True,True,,1.504,2.31,False,18,0.35
+keshi - 2 soon.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,8,Hip-Hop,hiphop,0.3130979375913739,Hip-Hop / Pop / Folk,False,True,,1.504,2.31,False,18,0.45
+keshi - 2 soon.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,8,Hip-Hop,hiphop,0.2999976628397563,Hip-Hop / Pop / Folk,False,True,,1.504,2.44,False,18,0.45
+keshi - 2 soon.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,8,Hip-Hop,hiphop,0.3110764433228177,Hip-Hop / Pop / Folk,False,True,,1.504,2.47,False,18,0.45
+keshi - alright.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.4985328316666966,pop / reggae / hiphop,True,True,,1.295,2.19,False,12,0.8010225583498464
+keshi - alright.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,pop,pop,0.4299330534525519,pop / blues / country,True,True,,1.295,2.2,False,12,0.8
+keshi - alright.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,country,country,0.356717119055187,country / blues / pop,False,True,,1.295,2.24,False,12,0.2628484334776994
+keshi - alright.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.4442336070515633,Pop / Hip-Hop / Folk,True,True,,1.295,2.24,False,12,0.7978544581190725
+keshi - alright.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Hip-Hop,hiphop,0.2355577388153088,Hip-Hop / Folk / Pop,False,True,,1.295,2.24,False,12,0.3432337917558931
+keshi - alright.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Folk,其他,0.4216480080100318,Folk / Pop / International,False,True,,1.295,2.32,False,12,0.5499999999999999
+keshi - alright.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Folk,其他,0.3172198600059942,Folk / Pop / International,False,True,,1.295,2.41,False,12,0.5499999999999999
+Lady Gaga - The Cure.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.9516710577910472,pop / rock / country,True,True,,1.669,2.63,False,12,1.0
+Lady Gaga - The Cure.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.5037586910193682,pop / classical / reggae,True,True,,1.669,2.64,False,12,0.8
+Lady Gaga - The Cure.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.5391777733438606,pop / blues / jazz,True,True,,1.669,2.67,False,12,0.5093906879026794
+Lady Gaga - The Cure.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3420392513275146,Pop / Hip-Hop / Electronic,True,True,,1.669,2.67,False,12,0.8
+Lady Gaga - The Cure.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.3481393992900848,Electronic / Hip-Hop / Pop,False,True,,1.669,2.67,False,12,0.1999999999999999
+Lady Gaga - The Cure.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2616348678957195,Hip-Hop / Pop / Electronic,False,True,,1.669,2.74,False,12,0.45
+Lady Gaga - The Cure.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2269684215727747,Hip-Hop / Electronic / Pop,False,True,,1.669,2.77,False,12,0.35
+Leroy Styles & Anjulie - Golden Youth.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.4998363751532525,pop / reggae / disco,True,True,,1.499,2.7,False,12,0.4269548840708606
+Leroy Styles & Anjulie - Golden Youth.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.2106630743474426,pop / hiphop / country,True,True,,1.499,2.7,False,12,0.0
+Leroy Styles & Anjulie - Golden Youth.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,pop,pop,0.3508204352251096,pop / blues / country,True,True,,1.499,2.74,False,12,0.1999999999999999
+Leroy Styles & Anjulie - Golden Youth.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Electronic,其他,0.4320109290299289,Electronic / Pop / Instrumental,False,True,,1.499,2.74,False,12,0.4509844969166178
+Leroy Styles & Anjulie - Golden Youth.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Electronic,其他,0.5051510056637012,Electronic / Pop / Hip-Hop,False,True,,1.499,2.74,False,12,0.6588201316801768
+Leroy Styles & Anjulie - Golden Youth.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Electronic,其他,0.3930192193230861,Electronic / Pop / Rock,False,True,,1.499,2.84,False,12,0.65
+Leroy Styles & Anjulie - Golden Youth.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Electronic,其他,0.3996870923874596,Electronic / Pop / International,False,True,,1.499,2.9,False,12,0.45
+Liam Payne & Cash Cash - Bedroom Floor (Cash Cash Remix).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.8437863361382973,pop / rock / country,True,True,,1.519,2.71,False,16,0.8442073372156366
+Liam Payne & Cash Cash - Bedroom Floor (Cash Cash Remix).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.5344715347905629,pop / hiphop / disco,True,True,,1.519,2.72,False,16,0.8
+Liam Payne & Cash Cash - Bedroom Floor (Cash Cash Remix).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.5177181845977559,pop / blues / country,True,True,,1.519,2.75,False,16,0.8098494355388584
+Liam Payne & Cash Cash - Bedroom Floor (Cash Cash Remix).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.3941023990511894,Hip-Hop / Pop / Electronic,False,True,,1.519,2.75,False,16,0.35
+Liam Payne & Cash Cash - Bedroom Floor (Cash Cash Remix).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3639237292110919,Hip-Hop / Electronic / Folk,False,False,,1.519,2.75,False,16,0.35
+Liam Payne & Cash Cash - Bedroom Floor (Cash Cash Remix).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3546248676408908,Pop / Hip-Hop / Rock,True,True,,1.519,2.83,False,16,0.5499999999999999
+Liam Payne & Cash Cash - Bedroom Floor (Cash Cash Remix).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.4322613882278456,Electronic / Pop / Hip-Hop,False,True,,1.519,2.93,False,16,0.45
+Madilyn Bailey & Josh Evans - 7 Years.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5650041906930929,pop / country / metal,True,True,,1.167,1.97,False,12,0.6650144435717112
+Madilyn Bailey & Josh Evans - 7 Years.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3372699704288956,pop / country / rock,True,True,,1.167,1.98,False,12,0.1999999999999999
+Madilyn Bailey & Josh Evans - 7 Years.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.91519548404145,country / pop / disco,False,True,,1.167,2.01,False,12,1.0
+Madilyn Bailey & Josh Evans - 7 Years.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3742467448115349,Folk / Pop / International,False,True,,1.167,2.01,False,12,0.35
+Madilyn Bailey & Josh Evans - 7 Years.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4864262953400611,Folk / Rock / Pop,False,True,,1.167,2.01,False,12,1.0
+Madilyn Bailey & Josh Evans - 7 Years.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4064807014188151,Pop / Folk / Rock,True,True,,1.167,2.09,False,12,0.5499999999999999
+Madilyn Bailey & Josh Evans - 7 Years.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4909486252652305,Pop / Folk / International,True,True,,1.167,2.12,False,12,1.0
+Maroon 5 - Animals.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7899151317177227,pop / disco / metal,True,True,,1.789,13.14,False,19,1.0
+Maroon 5 - Animals.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.2541519706287959,country / jazz / hiphop,False,False,,1.789,13.15,False,19,0.45
+Maroon 5 - Animals.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.2536853486293458,metal / blues / country,False,False,,1.789,13.2,False,19,0.45
+Maroon 5 - Animals.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.3452128320932388,International / Hip-Hop / Pop,False,True,,1.789,13.2,False,19,0.8
+Maroon 5 - Animals.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3137666523456573,Rock / Pop / Hip-Hop,False,True,,1.789,13.21,False,19,0.65
+Maroon 5 - Animals.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2930507272555285,Pop / International / Electronic,True,True,,1.789,13.3,False,19,0.45
+Maroon 5 - Animals.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2980091411317109,Pop / Electronic / International,True,True,,1.789,13.33,False,19,0.0
+Maroon 5 - Don't Wanna Know.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.4825667167409618,pop / hiphop / rock,True,True,,1.529,6.36,False,13,0.6500455125864906
+Maroon 5 - Don't Wanna Know.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,reggae,其他,0.3855928990757251,reggae / disco / pop,False,True,,1.529,6.37,False,13,0.8
+Maroon 5 - Don't Wanna Know.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.3266144326312755,country / blues / hiphop,False,False,,1.529,6.4,False,13,0.652448818299493
+Maroon 5 - Don't Wanna Know.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Hip-Hop,hiphop,0.4863355405628681,Hip-Hop / Pop / International,False,True,,1.529,6.4,False,13,0.8
+Maroon 5 - Don't Wanna Know.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Hip-Hop,hiphop,0.3488322995603084,Hip-Hop / Pop / Electronic,False,True,,1.529,6.4,False,13,0.8
+Maroon 5 - Don't Wanna Know.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.5278628541726953,Pop / International / Electronic,True,True,,1.529,6.49,False,13,1.0
+Maroon 5 - Don't Wanna Know.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.3173930124516883,Pop / International / Hip-Hop,True,True,,1.529,6.52,False,13,1.0
+Michael Schulte - Every Little Piece.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.6839450887400538,pop / reggae / classical,True,True,,1.219,11.93,False,14,0.8096290534568655
+Michael Schulte - Every Little Piece.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,pop,pop,0.5097323938631478,pop / hiphop / blues,True,True,,1.219,11.94,False,14,0.8
+Michael Schulte - Every Little Piece.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,blues,blues,0.3051613421879777,blues / metal / pop,False,True,,1.219,11.98,False,14,0.2204622624913399
+Michael Schulte - Every Little Piece.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.4295810833573341,Pop / Electronic / Hip-Hop,True,True,,1.219,11.98,False,14,0.8
+Michael Schulte - Every Little Piece.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Electronic,其他,0.2812055751681327,Electronic / Hip-Hop / Pop,False,True,,1.219,11.98,False,14,0.35
+Michael Schulte - Every Little Piece.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Electronic,其他,0.2834504145515027,Electronic / Hip-Hop / Pop,False,True,,1.219,12.06,False,14,0.35
+Michael Schulte - Every Little Piece.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Electronic,其他,0.4098270258865867,Electronic / Pop / Hip-Hop,False,True,,1.219,12.09,False,14,0.8
+Mike Posner - Cooler Than Me.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.754186800371969,pop / hiphop / disco,True,True,,1.464,11.9,False,15,1.0
+Mike Posner - Cooler Than Me.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4806756127676507,hiphop / pop / disco,False,True,,1.464,11.91,False,15,0.8
+Mike Posner - Cooler Than Me.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6930217899137607,hiphop / disco / pop,False,True,,1.464,11.94,False,15,0.8258783450863749
+Mike Posner - Cooler Than Me.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4909392368662972,Pop / Electronic / International,True,True,,1.464,11.94,False,15,0.8010038016930491
+Mike Posner - Cooler Than Me.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.4452891065323399,Electronic / Hip-Hop / Pop,False,True,,1.464,11.94,False,15,0.398386971201166
+Mike Posner - Cooler Than Me.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3602433435782243,Hip-Hop / Electronic / Pop,False,True,,1.464,12.02,False,15,0.45
+Mike Posner - Cooler Than Me.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.4352985651459866,Electronic / Hip-Hop / Pop,False,True,,1.464,12.05,False,15,0.379780189174145
+Neon Indian - Polish Girl.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,country,country,0.4441398385853972,country / disco / reggae,False,False,,1.618,3.43,False,21,0.8
+Neon Indian - Polish Girl.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,disco,其他,0.346349860034019,disco / pop / reggae,False,True,,1.618,3.44,False,21,0.8
+Neon Indian - Polish Girl.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,disco,其他,0.5579022459376816,disco / pop / blues,False,True,,1.618,3.47,False,21,0.8
+Neon Indian - Polish Girl.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.4845436990261078,Pop / Electronic / Rock,True,True,,1.618,3.47,False,21,0.8
+Neon Indian - Polish Girl.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Electronic,其他,0.3907194316387177,Electronic / Rock / Pop,False,True,,1.618,3.47,False,21,0.5499999999999999
+Neon Indian - Polish Girl.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Electronic,其他,0.3830486381997805,Electronic / Pop / Hip-Hop,False,True,,1.618,3.53,False,21,0.65
+Neon Indian - Polish Girl.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.3500296196514496,Pop / Electronic / International,True,True,,1.618,3.56,False,21,0.65
+Oceans - Cold Ain't For Me.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.6350272656717644,pop / rock / hiphop,True,True,,1.298,2.42,False,13,0.8142318018890202
+Oceans - Cold Ain't For Me.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,pop,pop,0.3622935710863038,pop / hiphop / reggae,True,True,,1.298,2.43,False,13,0.45
+Oceans - Cold Ain't For Me.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,pop,pop,0.3860712786112844,pop / disco / country,True,True,,1.298,2.46,False,13,0.45
+Oceans - Cold Ain't For Me.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,International,其他,0.3039686977863312,International / Pop / Electronic,False,True,,1.298,2.46,False,13,0.35
+Oceans - Cold Ain't For Me.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Electronic,其他,0.3947765558958053,Electronic / Hip-Hop / Pop,False,True,,1.298,2.46,False,13,0.45
+Oceans - Cold Ain't For Me.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Electronic,其他,0.4000585359539238,Electronic / Pop / Hip-Hop,False,True,,1.298,2.53,False,13,0.8
+Oceans - Cold Ain't For Me.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Electronic,其他,0.3629636545708939,Electronic / Hip-Hop / Pop,False,True,,1.298,2.57,False,13,0.45
+Pitbull & Kesha - Timber.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.9174194115143732,pop / disco / hiphop,True,True,,1.456,2.43,False,12,1.0
+Pitbull & Kesha - Timber.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,pop,pop,0.4664205161370385,pop / hiphop / classical,True,True,,1.456,2.43,False,12,0.45
+Pitbull & Kesha - Timber.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,hiphop,hiphop,0.3019094171264261,hiphop / metal / blues,False,False,,1.456,2.46,False,12,0.3567700633518968
+Pitbull & Kesha - Timber.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Hip-Hop,hiphop,0.3924595801166723,Hip-Hop / Blues / Electronic,False,False,,1.456,2.46,False,12,0.3956320387144591
+Pitbull & Kesha - Timber.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Hip-Hop,hiphop,0.3129464444704354,Hip-Hop / Electronic / Pop,False,True,,1.456,2.46,False,12,0.35
+Pitbull & Kesha - Timber.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Hip-Hop,hiphop,0.3581995770159169,Hip-Hop / Pop / Experimental,False,True,,1.456,2.52,False,12,0.8
+Pitbull & Kesha - Timber.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Hip-Hop,hiphop,0.4536685371730708,Hip-Hop / Electronic / Pop,False,True,,1.456,2.55,False,12,0.3849400679718958
+"PØRPEL,Marcus & Martinus - Heartbeat (Nightcore) [PØRPEL Remix].mp3",pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,reggae,其他,0.7457113898512585,reggae / hiphop / jazz,False,False,,1.14,5.07,False,12,1.0
+"PØRPEL,Marcus & Martinus - Heartbeat (Nightcore) [PØRPEL Remix].mp3",pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.4673483245253353,pop / reggae / blues,True,True,,1.14,5.08,False,12,0.8
+"PØRPEL,Marcus & Martinus - Heartbeat (Nightcore) [PØRPEL Remix].mp3",pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,reggae,其他,0.4246769782098137,reggae / blues / hiphop,False,False,,1.14,5.13,False,12,0.8
+"PØRPEL,Marcus & Martinus - Heartbeat (Nightcore) [PØRPEL Remix].mp3",pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Electronic,其他,0.3294465437531471,Electronic / Hip-Hop / Pop,False,True,,1.14,5.13,False,12,0.8
+"PØRPEL,Marcus & Martinus - Heartbeat (Nightcore) [PØRPEL Remix].mp3",pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Electronic,其他,0.4362986922264099,Electronic / Hip-Hop / Jazz,False,False,,1.14,5.13,False,12,1.0
+"PØRPEL,Marcus & Martinus - Heartbeat (Nightcore) [PØRPEL Remix].mp3",pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Electronic,其他,0.5940198165720526,Electronic / Experimental / Pop,False,True,,1.14,5.22,False,12,1.0
+"PØRPEL,Marcus & Martinus - Heartbeat (Nightcore) [PØRPEL Remix].mp3",pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Electronic,其他,0.3414149030707055,Electronic / Pop / International,False,True,,1.14,5.25,False,12,0.65
+"R3HAB,Skytech,Major Lazer - Cold Water (R3hab vs Skytech Remix).mp3",pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.5492758892440768,pop / hiphop / rock,True,True,,1.165,4.68,False,12,0.4141436051161138
+"R3HAB,Skytech,Major Lazer - Cold Water (R3hab vs Skytech Remix).mp3",pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.4100732931033258,pop / hiphop / disco,True,True,,1.165,4.69,False,12,0.5499999999999999
+"R3HAB,Skytech,Major Lazer - Cold Water (R3hab vs Skytech Remix).mp3",pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,hiphop,hiphop,0.3810210911258433,hiphop / pop / country,False,True,,1.165,4.73,False,12,0.45
+"R3HAB,Skytech,Major Lazer - Cold Water (R3hab vs Skytech Remix).mp3",pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Hip-Hop,hiphop,0.4863715054770853,Hip-Hop / International / Pop,False,True,,1.165,4.73,False,12,0.4731768427806135
+"R3HAB,Skytech,Major Lazer - Cold Water (R3hab vs Skytech Remix).mp3",pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Hip-Hop,hiphop,0.4340248182415962,Hip-Hop / Electronic / Pop,False,True,,1.165,4.73,False,12,0.8
+"R3HAB,Skytech,Major Lazer - Cold Water (R3hab vs Skytech Remix).mp3",pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Hip-Hop,hiphop,0.3242591420754476,Hip-Hop / Electronic / International,False,False,,1.165,4.81,False,12,0.8
+"R3HAB,Skytech,Major Lazer - Cold Water (R3hab vs Skytech Remix).mp3",pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Hip-Hop,hiphop,0.3957040772310997,Hip-Hop / Electronic / Pop,False,True,,1.165,4.84,False,12,0.8
+Sabrina Carpenter - Why.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.9948607568020562,pop / hiphop / reggae,True,True,,1.189,4.78,False,12,1.0
+Sabrina Carpenter - Why.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,pop,pop,0.6511966921985706,pop / hiphop / reggae,True,True,,1.189,4.79,False,12,1.0
+Sabrina Carpenter - Why.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,pop,pop,0.6985849151423897,pop / country / hiphop,True,True,,1.189,4.82,False,12,1.0
+Sabrina Carpenter - Why.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Hip-Hop,hiphop,0.6118214218137161,Hip-Hop / International / Pop,False,True,,1.189,4.82,False,12,0.6940299531323523
+Sabrina Carpenter - Why.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Electronic,其他,0.3459658430889248,Electronic / Hip-Hop / Pop,False,True,,1.189,4.82,False,12,0.35
+Sabrina Carpenter - Why.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Electronic,其他,0.5698554799849411,Electronic / Pop / International,False,True,,1.189,4.89,False,12,0.8
+Sabrina Carpenter - Why.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Electronic,其他,0.283361167557334,Electronic / Pop / International,False,True,,1.189,4.92,False,12,0.0
+Seal - I've Been Loving You Too Long.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,country,country,0.3543271489441394,country / pop / jazz,False,True,,1.189,2.23,False,14,0.1999999999999999
+Seal - I've Been Loving You Too Long.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,blues,blues,0.3875139509510014,blues / country / pop,False,True,,1.189,2.24,False,14,0.65
+Seal - I've Been Loving You Too Long.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,blues,blues,0.7796539494789878,blues / country / disco,False,False,,1.189,2.27,False,14,1.0
+Seal - I've Been Loving You Too Long.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Pop,pop,0.5051349222660064,Pop / Rock / Folk,True,True,,1.189,2.27,False,14,0.8
+Seal - I've Been Loving You Too Long.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,8,Rock,rock,0.2613930504769087,Rock / Pop / Folk,False,True,,1.189,2.27,False,14,0.8
+Seal - I've Been Loving You Too Long.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,8,Pop,pop,0.5691598898713013,Pop / International / Folk,True,True,,1.189,2.33,False,14,0.8
+Seal - I've Been Loving You Too Long.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,8,Pop,pop,0.293540476412968,Pop / International / Folk,True,True,,1.189,2.35,False,14,0.45
+Stereophonics - Maybe Tomorrow.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.7007391789384061,pop / rock / country,True,True,,2.038,3.08,False,20,0.8209727159917142
+Stereophonics - Maybe Tomorrow.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,pop,pop,0.5215099778581322,pop / jazz / country,True,True,,2.038,3.09,False,20,0.8
+Stereophonics - Maybe Tomorrow.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.4093823065705411,metal / blues / jazz,False,False,,2.038,3.12,False,20,0.4669045817127637
+Stereophonics - Maybe Tomorrow.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.5133579403162002,Pop / Rock / Electronic,True,True,,2.038,3.12,False,20,1.0
+Stereophonics - Maybe Tomorrow.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.5312048256397247,Rock / Pop / Electronic,False,True,,2.038,3.12,False,20,1.0
+Stereophonics - Maybe Tomorrow.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.5833868275662216,Pop / Rock / International,True,True,,2.038,3.21,False,20,1.0
+Stereophonics - Maybe Tomorrow.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.4799438125857744,Pop / Electronic / Rock,True,True,,2.038,3.23,False,20,0.8
+The Hoosiers - Up To No Good.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4804489731788635,rock / disco / pop,False,True,,2.032,5.66,False,17,0.65
+The Hoosiers - Up To No Good.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,disco,其他,0.4095260966526733,disco / pop / rock,False,True,,2.032,5.67,False,17,0.8
+The Hoosiers - Up To No Good.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.3251647705772412,blues / country / disco,False,False,,2.032,5.71,False,17,0.45
+The Hoosiers - Up To No Good.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4130858957767486,Pop / Rock / Soul-RnB,True,True,,2.032,5.71,False,17,0.5499999999999999
+The Hoosiers - Up To No Good.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.5185658514499664,Rock / Pop / Hip-Hop,False,True,,2.032,5.71,False,17,1.0
+The Hoosiers - Up To No Good.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3423242361058839,International / Rock / Pop,False,True,,2.032,5.79,False,17,0.5499999999999999
+The Hoosiers - Up To No Good.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2904955267785699,Pop / International / Rock,True,True,,2.032,5.82,False,17,0.1999999999999999
+The Wanted & The Chainsmokers - We Own The Night (The Chainsmokers Extended).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.3948070800855341,pop / rock / jazz,True,True,,1.898,5.17,False,15,0.249360747664547
+The Wanted & The Chainsmokers - We Own The Night (The Chainsmokers Extended).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3440160217667983,blues / metal / pop,False,True,,1.898,5.18,False,15,0.65
+The Wanted & The Chainsmokers - We Own The Night (The Chainsmokers Extended).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.6168941601755074,metal / blues / country,False,False,,1.898,5.23,False,15,0.825207460144944
+The Wanted & The Chainsmokers - We Own The Night (The Chainsmokers Extended).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Electronic,其他,0.5500938302024887,Electronic / Pop / Soul-RnB,False,True,,1.898,5.23,False,15,0.637737612086179
+The Wanted & The Chainsmokers - We Own The Night (The Chainsmokers Extended).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.8458659001271964,Electronic / Pop / Soul-RnB,False,True,,1.898,5.23,False,15,1.0
+The Wanted & The Chainsmokers - We Own The Night (The Chainsmokers Extended).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.4149893474428221,Electronic / Pop / Rock,False,True,,1.898,5.31,False,15,0.65
+The Wanted & The Chainsmokers - We Own The Night (The Chainsmokers Extended).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.5498032832983047,Electronic / Pop / Rock,False,True,,1.898,5.35,False,15,0.6670034165552016
+The Weeknd - How Do I Make You Love Me_.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.6889702424866986,disco / pop / hiphop,False,True,,1.643,5.58,False,10,0.820074015815086
+The Weeknd - How Do I Make You Love Me_.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5146481305626107,hiphop / disco / pop,False,True,,1.643,5.59,False,10,1.0
+The Weeknd - How Do I Make You Love Me_.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5162753168372588,hiphop / disco / pop,False,True,,1.643,5.62,False,10,0.5782031830898322
+The Weeknd - How Do I Make You Love Me_.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.286853215098381,Pop / Electronic / International,True,True,,1.643,5.62,False,10,0.35
+The Weeknd - How Do I Make You Love Me_.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.4530151903629303,Electronic / Hip-Hop / Pop,False,True,,1.643,5.62,False,10,0.45
+The Weeknd - How Do I Make You Love Me_.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5360590537795157,Hip-Hop / Electronic / Pop,False,True,,1.643,5.71,False,10,1.0
+The Weeknd - How Do I Make You Love Me_.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.7035948163178753,Hip-Hop / Electronic / Pop,False,True,,1.643,5.74,False,10,1.0
+Troye Sivan - Strawberries & Cigarettes.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.7978804813190647,pop / classical / metal,True,True,,1.279,2.35,False,17,0.7992692046759925
+Troye Sivan - Strawberries & Cigarettes.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,pop,pop,0.2533410419162459,pop / rock / reggae,True,True,,1.279,2.36,False,17,0.45
+Troye Sivan - Strawberries & Cigarettes.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,hiphop,hiphop,0.3054429817791889,hiphop / pop / classical,False,True,,1.279,2.38,False,17,0.3351434554472233
+Troye Sivan - Strawberries & Cigarettes.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.3916092183440923,Pop / Electronic / Hip-Hop,True,True,,1.279,2.38,False,17,0.8
+Troye Sivan - Strawberries & Cigarettes.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Hip-Hop,hiphop,0.3432780049741268,Hip-Hop / Pop / Electronic,False,True,,1.279,2.38,False,17,0.8
+Troye Sivan - Strawberries & Cigarettes.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,International,其他,0.2466739879555276,International / Electronic / Experimental,False,False,,1.279,2.44,False,17,0.0
+Troye Sivan - Strawberries & Cigarettes.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.3023309411382954,Pop / Hip-Hop / Electronic,True,True,,1.279,2.48,False,17,0.45
+Troye Sivan - THE QUIET.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.8142213755693821,pop / rock / disco,True,True,,1.508,2.52,False,15,1.0
+Troye Sivan - THE QUIET.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.2648387935318419,hiphop / pop / country,False,True,,1.508,2.53,False,15,0.35
+Troye Sivan - THE QUIET.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.6217441452421697,metal / hiphop / rock,False,False,,1.508,2.56,False,15,0.8106818213440075
+Troye Sivan - THE QUIET.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.5696260416080781,Hip-Hop / Pop / Electronic,False,True,,1.508,2.56,False,15,0.8001954604699054
+Troye Sivan - THE QUIET.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.4564267098903656,Electronic / Hip-Hop / Pop,False,True,,1.508,2.56,False,15,0.65
+Troye Sivan - THE QUIET.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.5621956409709019,Electronic / Pop / Hip-Hop,False,True,,1.508,2.64,False,15,0.8
+Troye Sivan - THE QUIET.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.678456610173819,Electronic / Hip-Hop / Pop,False,True,,1.508,2.67,False,15,0.8
+TYSM - Normal No More.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.8395023120151851,pop / reggae / hiphop,True,True,,1.279,2.54,False,10,1.0
+TYSM - Normal No More.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.4850387898947833,pop / reggae / jazz,True,True,,1.279,2.55,False,10,0.8
+TYSM - Normal No More.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,pop,pop,0.5883578334257985,pop / blues / jazz,True,True,,1.279,2.59,False,10,0.8016671092935596
+TYSM - Normal No More.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.3011458097025752,Pop / Hip-Hop / Electronic,True,True,,1.279,2.59,False,10,0.45
+TYSM - Normal No More.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Electronic,其他,0.4749564051628113,Electronic / Hip-Hop / International,False,False,,1.279,2.59,False,10,1.0
+TYSM - Normal No More.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.4535531993769692,Pop / Electronic / Experimental,True,True,,1.279,2.7,False,10,0.8
+TYSM - Normal No More.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.4361858163367862,Pop / International / Instrumental,True,True,,1.279,2.73,False,10,0.8
+Vindu - Runaway.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,pop,pop,0.7290940226548961,pop / disco / classical,True,True,,1.845,3.42,False,18,1.0
+Vindu - Runaway.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,pop,pop,0.4015267414390344,pop / jazz / blues,True,True,,1.845,3.43,False,18,0.35
+Vindu - Runaway.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,blues,blues,0.4615188825179177,blues / jazz / pop,False,True,,1.845,3.47,False,18,0.6702420793912227
+Vindu - Runaway.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Electronic,其他,0.4820194274187088,Electronic / Hip-Hop / Instrumental,False,False,,1.845,3.47,False,18,0.8
+Vindu - Runaway.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,8,Electronic,其他,0.5448761343955995,Electronic / Hip-Hop / Folk,False,False,,1.845,3.47,False,18,0.8
+Vindu - Runaway.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,8,Electronic,其他,0.3360972150314893,Electronic / Pop / Rock,False,True,,1.845,3.54,False,18,0.35
+Vindu - Runaway.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,8,Electronic,其他,0.3691878803030483,Electronic / Pop / Folk,False,True,,1.845,3.58,False,18,0.45
+Walk off the Earth - Home We'll Go.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.3442110314965247,pop / rock / jazz,True,True,,1.348,2.79,False,14,0.45
+Walk off the Earth - Home We'll Go.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,pop,pop,0.3713268082372037,pop / classical / hiphop,True,True,,1.348,2.8,False,14,0.45
+Walk off the Earth - Home We'll Go.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.4472945502817773,metal / blues / country,False,False,,1.348,2.84,False,14,0.8
+Walk off the Earth - Home We'll Go.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.3950345084071159,Pop / Jazz / Electronic,True,True,,1.348,2.84,False,14,0.65
+Walk off the Earth - Home We'll Go.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Electronic,其他,0.2895808413624763,Electronic / Rock / Experimental,False,False,,1.348,2.84,False,14,0.8
+Walk off the Earth - Home We'll Go.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Electronic,其他,0.2399009568098011,Electronic / International / Pop,False,True,,1.348,2.95,False,14,0.35
+Walk off the Earth - Home We'll Go.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Electronic,其他,0.3510634532483661,Electronic / Pop / Experimental,False,True,,1.348,2.99,False,14,0.45
+Young Rising Sons - Turnin'.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.481145641207695,pop / rock / disco,True,True,,1.493,2.17,False,16,0.1999999999999999
+Young Rising Sons - Turnin'.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.2680207461284614,rock / country / blues,False,False,,1.493,2.17,False,16,0.45
+Young Rising Sons - Turnin'.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,rock,rock,0.2614564614294716,rock / country / disco,False,False,,1.493,2.21,False,16,0.45
+Young Rising Sons - Turnin'.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4560998618602752,Pop / Hip-Hop / Folk,True,True,,1.493,2.21,False,16,1.0
+Young Rising Sons - Turnin'.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4299947097897529,Hip-Hop / Rock / Pop,False,True,,1.493,2.21,False,16,0.5499999999999999
+Young Rising Sons - Turnin'.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.5851117822114433,Pop / Rock / Hip-Hop,True,True,,1.493,2.28,False,16,1.0
+Young Rising Sons - Turnin'.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4306449970993385,Pop / Rock / Hip-Hop,True,True,,1.493,2.3,False,16,0.5499999999999999
+いきものがかり - SAKURA.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.3688214718524633,pop / rock / metal,True,True,,2.576,10.11,False,18,0.5561141167512644
+いきものがかり - SAKURA.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.372803108932994,country / jazz / pop,False,True,,2.576,10.12,False,18,0.35
+いきものがかり - SAKURA.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.351392637886254,country / blues / pop,False,True,,2.576,10.15,False,18,0.8
+いきものがかり - SAKURA.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.332039451599121,Pop / Rock / Folk,True,True,,2.576,10.15,False,18,0.0
+いきものがかり - SAKURA.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.5800781851231803,Rock / Folk / Pop,False,True,,2.576,10.15,False,18,0.8051591227103952
+いきものがかり - SAKURA.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.3425699900836526,Rock / Pop / Experimental,False,True,,2.576,10.25,False,18,0.45
+いきものがかり - SAKURA.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.3600205208805166,Rock / Pop / Folk,False,True,,2.576,10.28,False,18,0.45
+さんひ - ほろよい.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.8562900533769764,pop / rock / country,True,True,,1.385,6.55,False,12,1.0
+さんひ - ほろよい.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.487600932618673,pop / reggae / disco,True,True,,1.385,6.56,False,12,0.8
+さんひ - ほろよい.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,pop,pop,0.6553212427809814,pop / blues / country,True,True,,1.385,6.61,False,12,0.8241836275879095
+さんひ - ほろよい.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.6002121287331412,Pop / Electronic / Folk,True,True,,1.385,6.61,False,12,0.8027735237482538
+さんひ - ほろよい.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Pop,pop,0.2713493824005126,Pop / Rock / Country,True,True,,1.385,6.61,False,12,0.45
+さんひ - ほろよい.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.6195076768852715,Pop / Rock / Folk,True,True,,1.385,6.73,False,12,1.0
+さんひ - ほろよい.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.5333197315178072,Pop / International / Rock,True,True,,1.385,6.76,False,12,1.0
+中島美嘉 - 僕が死のうと思ったのは.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.4017086231321172,pop / country / reggae,True,True,,2.853,126.33,False,22,0.8
+中島美嘉 - 僕が死のうと思ったのは.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.4877194006839048,country / pop / classical,False,True,,2.853,126.34,False,22,0.8
+中島美嘉 - 僕が死のうと思ったのは.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.5317230659215517,country / blues / pop,False,True,,2.853,126.39,False,22,0.5571231548206279
+中島美嘉 - 僕が死のうと思ったのは.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Instrumental,其他,0.2573233358147263,Instrumental / Pop / International,False,True,,2.853,126.39,False,22,0.1999999999999999
+中島美嘉 - 僕が死のうと思ったのは.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.3819593362510204,Rock / Pop / Instrumental,False,True,,2.853,126.39,False,22,0.45
+中島美嘉 - 僕が死のうと思ったのは.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.4805408190405609,Pop / Rock / Instrumental,True,True,,2.853,126.5,False,22,0.8
+中島美嘉 - 僕が死のうと思ったのは.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.3825492223529577,Pop / Electronic / Rock,True,True,,2.853,126.53,False,22,0.8
+刘文天 - 梦回唐朝(LIve).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.7450878218206392,rock / country / classical,False,False,,1.837,3.01,False,13,0.8193617786799812
+刘文天 - 梦回唐朝(LIve).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,rock,rock,0.3725145808104618,rock / country / disco,False,False,,1.837,3.01,False,13,0.65
+刘文天 - 梦回唐朝(LIve).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.5200759835885889,metal / rock / country,False,False,,1.837,3.04,False,13,0.3677170962571477
+刘文天 - 梦回唐朝(LIve).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.6098324954509735,Rock / Folk / Pop,False,True,,1.837,3.04,False,13,1.0
+刘文天 - 梦回唐朝(LIve).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.8521816956936211,Rock / Folk / Pop,False,True,,1.837,3.04,False,13,1.0
+刘文天 - 梦回唐朝(LIve).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.5022267880150648,Rock / Pop / Experimental,False,True,,1.837,3.11,False,13,1.0
+刘文天 - 梦回唐朝(LIve).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.455577904473925,Rock / Pop / Instrumental,False,True,,1.837,3.14,False,13,0.5499999999999999
+夏小舟 - Love home.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.6191026230254679,pop / classical / jazz,True,True,,0.962,2.24,False,10,0.8218971143441729
+夏小舟 - Love home.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.4332362058375174,jazz / classical / country,False,False,,0.962,2.25,False,10,0.8
+夏小舟 - Love home.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.559851575049257,blues / jazz / pop,False,True,,0.962,2.3,False,10,0.5656396219996831
+夏小舟 - Love home.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Instrumental,其他,0.3732427507638931,Instrumental / Electronic / Pop,False,True,,0.962,2.3,False,10,0.45
+夏小舟 - Love home.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.502878300845623,Electronic / Instrumental / Pop,False,True,,0.962,2.3,False,10,0.8
+夏小舟 - Love home.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.408701394469541,Pop / Electronic / Instrumental,True,True,,0.962,2.4,False,10,0.35
+夏小舟 - Love home.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.2702837349237726,Electronic / Pop / Instrumental,False,True,,0.962,2.43,False,10,0.1999999999999999
+小宇-宋念宇 - Every Time.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,rock,rock,0.4511078801113699,rock / pop / reggae,False,True,,1.81,2.55,False,15,0.8005310053678796
+小宇-宋念宇 - Every Time.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,country,country,0.3642419844383021,country / rock / classical,False,False,,1.81,2.55,False,15,0.45
+小宇-宋念宇 - Every Time.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,disco,其他,0.3920681658760356,disco / blues / country,False,False,,1.81,2.6,False,15,0.8
+小宇-宋念宇 - Every Time.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Hip-Hop,hiphop,0.5764691575849724,Hip-Hop / Pop / Instrumental,False,True,,1.81,2.6,False,15,0.8048876217041518
+小宇-宋念宇 - Every Time.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,8,Hip-Hop,hiphop,0.5140559429361019,Hip-Hop / Electronic / International,False,False,,1.81,2.6,False,15,0.8
+小宇-宋念宇 - Every Time.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,8,Pop,pop,0.5213058032420193,Pop / International / Experimental,True,True,,1.81,2.67,False,15,0.65
+小宇-宋念宇 - Every Time.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,8,Pop,pop,0.4497523316410492,Pop / International / Experimental,True,True,,1.81,2.69,False,15,0.8
+张杰 - 他不懂.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,country,country,0.4090668395161628,country / pop / rock,False,True,,1.618,120.02,False,16,0.1999999999999999
+张杰 - 他不懂.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.4720249766466351,country / pop / classical,False,True,,1.618,120.03,False,16,0.8
+张杰 - 他不懂.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.7815715637427516,country / blues / classical,False,False,,1.618,120.06,False,16,0.8295070972783269
+张杰 - 他不懂.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Folk,其他,0.6177350397018816,Folk / Instrumental / Experimental,False,False,,1.618,120.06,False,16,0.7766782205202136
+张杰 - 他不懂.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Folk,其他,0.6344379730522632,Folk / Instrumental / Pop,False,True,,1.618,120.06,False,16,0.8
+张杰 - 他不懂.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.3411897125172078,Pop / Folk / Instrumental,True,True,,1.618,120.15,False,16,0.45
+张杰 - 他不懂.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Folk,其他,0.5657035295290175,Folk / Pop / Experimental,False,True,,1.618,120.18,False,16,0.8
+徐秉龙 - 心事.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.3682286685128929,pop / country / rock,True,True,,1.571,116.94,False,15,0.45
+徐秉龙 - 心事.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,country,country,0.4504305645528679,country / pop / jazz,False,True,,1.571,116.95,False,15,0.8
+徐秉龙 - 心事.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,country,country,0.8472773733254764,country / jazz / disco,False,False,,1.571,116.98,False,15,1.0
+徐秉龙 - 心事.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.4931936833476788,Pop / Folk / Classical,True,True,,1.571,116.98,False,15,0.4607877777996372
+徐秉龙 - 心事.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Folk,其他,0.385844724625349,Folk / Rock / Pop,False,True,,1.571,116.98,False,15,0.35
+徐秉龙 - 心事.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Pop,pop,0.4428363395537048,Pop / Folk / Electronic,True,True,,1.571,117.07,False,15,0.45
+徐秉龙 - 心事.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.4481466101603196,Pop / Folk / Electronic,True,True,,1.571,117.09,False,15,0.8
+徐良 & 汪苏泷 - 后会无期.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,pop,pop,0.7159077747049407,pop / rock / country,True,True,,1.491,2.27,False,17,0.8080478111400962
+徐良 & 汪苏泷 - 后会无期.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,pop,pop,0.4270885659363501,pop / blues / reggae,True,True,,1.491,2.27,False,17,0.8
+徐良 & 汪苏泷 - 后会无期.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,country,country,0.3661392082877961,country / pop / blues,False,True,,1.491,2.3,False,17,0.2504217127884148
+徐良 & 汪苏泷 - 后会无期.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.4977183282375336,Pop / Hip-Hop / Experimental,True,True,,1.491,2.3,False,17,0.45
+徐良 & 汪苏泷 - 后会无期.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Hip-Hop,hiphop,0.3025995442643761,Hip-Hop / Pop / Electronic,False,True,,1.491,2.3,False,17,0.35
+徐良 & 汪苏泷 - 后会无期.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Pop,pop,0.5675120517447245,Pop / Folk / Rock,True,True,,1.491,2.36,False,17,1.0
+徐良 & 汪苏泷 - 后会无期.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.5324996380141971,Pop / Folk / International,True,True,,1.491,2.39,False,17,1.0
+接个吻，开一枪 & 沈以诚 & 薛明媛 - 失眠飞行.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.4473987966775894,pop / rock / country,True,True,,1.335,2.92,False,16,0.65
+接个吻，开一枪 & 沈以诚 & 薛明媛 - 失眠飞行.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.4802796013385442,country / pop / disco,False,True,,1.335,2.93,False,16,0.8
+接个吻，开一枪 & 沈以诚 & 薛明媛 - 失眠飞行.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.7161744905189062,country / reggae / disco,False,False,,1.335,2.96,False,16,0.8191078472722904
+接个吻，开一枪 & 沈以诚 & 薛明媛 - 失眠飞行.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Folk,其他,0.4154094234108925,Folk / Pop / Hip-Hop,False,True,,1.335,2.96,False,16,0.8
+接个吻，开一枪 & 沈以诚 & 薛明媛 - 失眠飞行.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Folk,其他,0.3472265370190143,Folk / International / Pop,False,True,,1.335,2.96,False,16,0.35
+接个吻，开一枪 & 沈以诚 & 薛明媛 - 失眠飞行.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.4174000034591424,Pop / Folk / International,True,True,,1.335,3.03,False,16,0.45
+接个吻，开一枪 & 沈以诚 & 薛明媛 - 失眠飞行.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.3820075732576091,Pop / Folk / International,True,True,,1.335,3.05,False,16,0.45
+方大同 - BB88.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.64623848151237,pop / classical / rock,True,True,,1.237,3.02,False,14,0.7882849619064096
+方大同 - BB88.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,reggae,其他,0.3064412552575532,reggae / rock / classical,False,False,,1.237,3.02,False,14,0.35
+方大同 - BB88.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,blues,blues,0.3859925518471547,blues / reggae / classical,False,False,,1.237,3.06,False,14,0.4257943667549683
+方大同 - BB88.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.4240298379212617,Pop / Hip-Hop / Instrumental,True,True,,1.237,3.06,False,14,0.8
+方大同 - BB88.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Hip-Hop,hiphop,0.3599708195775747,Hip-Hop / Rock / Pop,False,True,,1.237,3.06,False,14,0.35
+方大同 - BB88.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.2933987497677485,Rock / International / Hip-Hop,False,False,,1.237,3.13,False,14,0.45
+方大同 - BB88.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.2876099045668718,Pop / Hip-Hop / International,True,True,,1.237,3.15,False,14,0.45
+方大同 - 为你写的歌.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,country,country,0.6558684587210133,country / rock / pop,False,True,,1.237,2.79,False,14,1.0
+方大同 - 为你写的歌.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.3736769242244158,country / reggae / pop,False,True,,1.237,2.79,False,14,1.0
+方大同 - 为你写的歌.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.3775586119154167,country / blues / reggae,False,False,,1.237,2.83,False,14,0.5499999999999999
+方大同 - 为你写的歌.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.518040731549263,Pop / Folk / Rock,True,True,,1.237,2.83,False,14,1.0
+方大同 - 为你写的歌.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Folk,其他,0.3438010536134243,Folk / Pop / Hip-Hop,False,True,,1.237,2.83,False,14,0.5499999999999999
+方大同 - 为你写的歌.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.5897139052798008,Pop / International / Rock,True,True,,1.237,2.9,False,14,1.0
+方大同 - 为你写的歌.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.6321638247565111,Pop / International / Folk,True,True,,1.237,2.92,False,14,1.0
+方大同 - 每天每天.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.9401882290170838,pop / rock / hiphop,True,True,,1.518,3.4,False,17,1.0
+方大同 - 每天每天.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,reggae,其他,0.2517404248481271,reggae / blues / pop,False,True,,1.518,3.4,False,17,0.35
+方大同 - 每天每天.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,blues,blues,0.6049231587850087,blues / reggae / country,False,False,,1.518,3.44,False,17,0.5822791723007468
+方大同 - 每天每天.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Hip-Hop,hiphop,0.6040119231921109,Hip-Hop / Pop / International,False,True,,1.518,3.44,False,17,0.8022495930108171
+方大同 - 每天每天.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Hip-Hop,hiphop,0.5430842071771622,Hip-Hop / Pop / Electronic,False,True,,1.518,3.44,False,17,1.0
+方大同 - 每天每天.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.6162061478571935,Pop / International / Folk,True,True,,1.518,3.51,False,17,1.0
+方大同 - 每天每天.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.5220016756045167,Pop / Folk / Instrumental,True,True,,1.518,3.53,False,17,0.8
+方大同 - 特别的人.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.7994532403576959,pop / disco / country,True,True,,1.615,3.3,False,15,1.0000000000000002
+方大同 - 特别的人.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.5676319830160184,country / reggae / pop,False,True,,1.615,3.3,False,15,1.0
+方大同 - 特别的人.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.8721947156817321,country / blues / disco,False,False,,1.615,3.33,False,15,1.0
+方大同 - 特别的人.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.4085027329623699,Pop / Hip-Hop / Folk,True,True,,1.615,3.33,False,15,0.5499999999999999
+方大同 - 特别的人.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Hip-Hop,hiphop,0.2521327145397663,Hip-Hop / Pop / Folk,False,True,,1.615,3.33,False,15,0.35
+方大同 - 特别的人.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.6460239584658404,Pop / Folk / Rock,True,True,,1.615,3.41,False,15,1.0
+方大同 - 特别的人.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.5591826023296199,Pop / Folk / International,True,True,,1.615,3.44,False,15,1.0
+昨夜派对（L.N Party） - The Season Of Us.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.3571912337181829,pop / rock / country,True,True,,1.643,3.51,False,19,0.3425096611773049
+昨夜派对（L.N Party） - The Season Of Us.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.4143616191232036,metal / classical / country,False,False,,1.643,3.52,False,19,0.8
+昨夜派对（L.N Party） - The Season Of Us.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.5096114812566652,metal / classical / disco,False,False,,1.643,3.55,False,19,0.7405697286874483
+昨夜派对（L.N Party） - The Season Of Us.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.5930926601658458,Rock / Instrumental / Pop,False,True,,1.643,3.55,False,19,0.8068423309683825
+昨夜派对（L.N Party） - The Season Of Us.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.6679514375852852,Rock / Instrumental / Pop,False,True,,1.643,3.55,False,19,0.8046058583016806
+昨夜派对（L.N Party） - The Season Of Us.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.4965250553351167,Rock / Pop / Instrumental,False,True,,1.643,3.62,False,19,0.8
+昨夜派对（L.N Party） - The Season Of Us.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.6322167872148742,Rock / Instrumental / Pop,False,True,,1.643,3.65,False,19,0.8
+林俊杰 & 蔡卓妍 - 小酒窝.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.8290240234431416,pop / classical / jazz,True,True,,1.374,2.98,False,14,0.8412273754372904
+林俊杰 & 蔡卓妍 - 小酒窝.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.5340258267978648,pop / classical / country,True,True,,1.374,2.99,False,14,0.8
+林俊杰 & 蔡卓妍 - 小酒窝.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,pop,pop,0.4795843772104152,pop / blues / country,True,True,,1.374,3.02,False,14,0.3762070576551679
+林俊杰 & 蔡卓妍 - 小酒窝.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,International,其他,0.3778628539101846,International / Folk / Hip-Hop,False,False,,1.374,3.02,False,14,0.4335261182308821
+林俊杰 & 蔡卓妍 - 小酒窝.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Folk,其他,0.2836171470582485,Folk / Hip-Hop / Pop,False,True,,1.374,3.02,False,14,0.35
+林俊杰 & 蔡卓妍 - 小酒窝.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.4950572507048746,Pop / International / Folk,True,True,,1.374,3.1,False,14,1.0
+林俊杰 & 蔡卓妍 - 小酒窝.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.4553828549612452,Pop / Folk / International,True,True,,1.374,3.13,False,14,0.8
+梁博 - 日落大道 (Live).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.38173418619569,pop / country / rock,True,True,,1.709,3.64,False,20,0.25242404144397
+梁博 - 日落大道 (Live).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.4171505867990591,country / blues / rock,False,False,,1.709,3.65,False,20,0.8
+梁博 - 日落大道 (Live).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.6258718956295599,country / blues / pop,False,True,,1.709,3.68,False,20,0.7645479070565305
+梁博 - 日落大道 (Live).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Instrumental,其他,0.3838567124896426,Instrumental / Electronic / Pop,False,True,,1.709,3.68,False,20,0.3512866968402032
+梁博 - 日落大道 (Live).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Electronic,其他,0.3244710110127926,Electronic / Instrumental / Pop,False,True,,1.709,3.68,False,20,1.0
+梁博 - 日落大道 (Live).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Folk,其他,0.5018601855507993,Folk / Instrumental / Pop,False,True,,1.709,3.75,False,20,0.8
+梁博 - 日落大道 (Live).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Folk,其他,0.4496531599032058,Folk / Pop / Instrumental,False,True,,1.709,3.77,False,20,0.8
+毛亦周 & WYAN王毓千 - 一定要在黎明前看到光.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4309167799074202,rock / pop / classical,False,True,,0.934,2.3,False,11,0.8
+毛亦周 & WYAN王毓千 - 一定要在黎明前看到光.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3309271576127224,country / classical / rock,False,False,,0.934,2.31,False,11,0.45
+毛亦周 & WYAN王毓千 - 一定要在黎明前看到光.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6641953391340593,country / blues / jazz,False,False,,0.934,2.33,False,11,0.8322153479219222
+毛亦周 & WYAN王毓千 - 一定要在黎明前看到光.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2831283714622259,Pop / Instrumental / Folk,True,True,,0.934,2.33,False,11,0.45
+毛亦周 & WYAN王毓千 - 一定要在黎明前看到光.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.322576745878905,Folk / Instrumental / Pop,False,True,,0.934,2.33,False,11,0.45
+毛亦周 & WYAN王毓千 - 一定要在黎明前看到光.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4275500553111244,Pop / Instrumental / Experimental,True,True,,0.934,2.39,False,11,0.45
+毛亦周 & WYAN王毓千 - 一定要在黎明前看到光.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4158928909667169,Pop / Instrumental / Experimental,True,True,,0.934,2.41,False,11,0.45
+永彬Ryan.B & AY楊佬叁 - 再也没有.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,rock,rock,0.459917864575982,rock / reggae / country,False,False,,1.306,3.01,False,18,0.8
+永彬Ryan.B & AY楊佬叁 - 再也没有.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,pop,pop,0.3425914597120598,pop / reggae / blues,True,True,,1.306,3.01,False,18,0.45
+永彬Ryan.B & AY楊佬叁 - 再也没有.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,pop,pop,0.3583185531909237,pop / blues / country,True,True,,1.306,3.04,False,18,0.8
+永彬Ryan.B & AY楊佬叁 - 再也没有.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Pop,pop,0.3775729842483997,Pop / Hip-Hop / Rock,True,True,,1.306,3.04,False,18,0.35
+永彬Ryan.B & AY楊佬叁 - 再也没有.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,8,Pop,pop,0.1701087128371,Pop / Electronic / Rock,True,True,,1.306,3.04,False,18,0.35
+永彬Ryan.B & AY楊佬叁 - 再也没有.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,8,Pop,pop,0.5086180779968756,Pop / Instrumental / International,True,True,,1.306,3.09,False,18,0.8
+永彬Ryan.B & AY楊佬叁 - 再也没有.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,8,Pop,pop,0.3887627484922887,Pop / Hip-Hop / International,True,True,,1.306,3.11,False,18,0.8
+瀬名航 & 鎖那 - ひとり旅 (feat. 鎖那).mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,pop,pop,0.5429585747107908,pop / rock / blues,True,True,,1.772,3.51,False,18,0.6775563820397611
+瀬名航 & 鎖那 - ひとり旅 (feat. 鎖那).mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,pop,pop,0.3792294465256252,pop / reggae / rock,True,True,,1.772,3.52,False,18,0.5499999999999999
+瀬名航 & 鎖那 - ひとり旅 (feat. 鎖那).mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,pop,pop,0.5305138873209978,pop / blues / rock,True,True,,1.772,3.55,False,18,1.0
+瀬名航 & 鎖那 - ひとり旅 (feat. 鎖那).mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.5953296214342118,Pop / Spoken / Folk,True,True,,1.772,3.55,False,18,1.0
+瀬名航 & 鎖那 - ひとり旅 (feat. 鎖那).mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,International,其他,0.3160137236118316,International / Rock / Electronic,False,False,,1.772,3.55,False,18,0.35
+瀬名航 & 鎖那 - ひとり旅 (feat. 鎖那).mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,International,其他,0.3062193872620905,International / Pop / Electronic,False,True,,1.772,3.63,False,18,0.45
+瀬名航 & 鎖那 - ひとり旅 (feat. 鎖那).mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.3206026278123405,Pop / International / Electronic,True,True,,1.772,3.65,False,18,0.45
+王云 Cloud Wang & DP龙猪 - WANT IT.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6153880788608808,hiphop / reggae / pop,False,True,,1.346,3.1,False,18,1.0
+王云 Cloud Wang & DP龙猪 - WANT IT.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3808749135135244,pop / hiphop / reggae,True,True,,1.346,3.11,False,18,0.45
+王云 Cloud Wang & DP龙猪 - WANT IT.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5271057257019687,hiphop / reggae / country,False,False,,1.346,3.14,False,18,0.5681442085810041
+王云 Cloud Wang & DP龙猪 - WANT IT.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.595024657935294,Hip-Hop / Electronic / International,False,False,,1.346,3.14,False,18,0.804525194167456
+王云 Cloud Wang & DP龙猪 - WANT IT.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4989637267150532,Hip-Hop / Electronic / International,False,False,,1.346,3.14,False,18,0.8010645066185743
+王云 Cloud Wang & DP龙猪 - WANT IT.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3699376337563737,Hip-Hop / Electronic / International,False,False,,1.346,3.21,False,18,0.35
+王云 Cloud Wang & DP龙猪 - WANT IT.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4876485503934616,Hip-Hop / Electronic / Pop,False,True,,1.346,3.24,False,18,1.0
+王力宏 - Kiss Goodbye.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,country,country,0.5284068745190496,country / pop / jazz,False,True,,1.533,3.08,False,17,0.7740856988148255
+王力宏 - Kiss Goodbye.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,country,country,0.4624711532839389,country / pop / classical,False,True,,1.533,3.08,False,17,0.8
+王力宏 - Kiss Goodbye.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,country,country,0.7410427592542035,country / classical / blues,False,False,,1.533,3.11,False,17,0.7826355275956018
+王力宏 - Kiss Goodbye.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Folk,其他,0.2892147351056337,Folk / Pop / Instrumental,False,True,,1.533,3.11,False,17,0.35
+王力宏 - Kiss Goodbye.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Folk,其他,0.2961260296404361,Folk / Rock / Classical,False,False,,1.533,3.11,False,17,0.35
+王力宏 - Kiss Goodbye.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,International,其他,0.3312251219874935,International / Folk / Pop,False,True,,1.533,3.17,False,17,0.45
+王力宏 - Kiss Goodbye.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.3356863748351559,Pop / Folk / International,True,True,,1.533,3.2,False,17,0.45
+米白 - StarCrew（Cover miku）.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.6239227528473673,pop / classical / blues,True,True,,0.762,2.35,False,7,0.8072444802362411
+米白 - StarCrew（Cover miku）.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3625540216323522,blues / jazz / pop,False,True,,0.762,2.36,False,7,0.5499999999999999
+米白 - StarCrew（Cover miku）.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.605928898954051,blues / country / reggae,False,False,,0.762,2.39,False,7,1.0
+米白 - StarCrew（Cover miku）.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.413940691947937,Folk / Pop / International,False,True,,0.762,2.39,False,7,0.8
+米白 - StarCrew（Cover miku）.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.5450588703155518,Folk / Instrumental / Pop,False,True,,0.762,2.39,False,7,0.8
+米白 - StarCrew（Cover miku）.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3336653814807137,Pop / Folk / Experimental,True,True,,0.762,2.46,False,7,0.8
+米白 - StarCrew（Cover miku）.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4873428000471559,Folk / Pop / Instrumental,False,True,,0.762,2.48,False,7,1.0
+胡彦斌 - 月光.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.8491908045488292,pop / classical / rock,True,True,,1.675,3.39,False,10,1.0
+胡彦斌 - 月光.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,jazz,jazz,0.2108617983482384,jazz / pop / country,False,True,,1.675,3.4,False,10,0.45
+胡彦斌 - 月光.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.3313170157635474,country / blues / metal,False,False,,1.675,3.43,False,10,0.65
+胡彦斌 - 月光.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.4867621064186096,Pop / Hip-Hop / Electronic,True,True,,1.675,3.43,False,10,0.8
+胡彦斌 - 月光.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Electronic,其他,0.3475502580404281,Electronic / Hip-Hop / Pop,False,True,,1.675,3.43,False,10,1.0
+胡彦斌 - 月光.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.4066057872730187,Pop / Hip-Hop / Rock,True,True,,1.675,3.52,False,10,0.65
+胡彦斌 - 月光.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.4180305579805066,Pop / Electronic / Rock,True,True,,1.675,3.54,False,10,1.0
+蔡依林 & 周杰伦 - 布拉格广场.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,pop,pop,0.7597835111076019,pop / rock / reggae,True,True,,1.821,3.62,False,13,0.8312712775565043
+蔡依林 & 周杰伦 - 布拉格广场.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,pop,pop,0.5280157670136749,pop / reggae / classical,True,True,,1.821,3.62,False,13,0.8
+蔡依林 & 周杰伦 - 布拉格广场.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,blues,blues,0.4447559202522437,blues / pop / metal,False,True,,1.821,3.65,False,13,0.8
+蔡依林 & 周杰伦 - 布拉格广场.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Pop,pop,0.337650308931858,Pop / Hip-Hop / Electronic,True,True,,1.821,3.65,False,13,0.3475430761793405
+蔡依林 & 周杰伦 - 布拉格广场.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,8,Electronic,其他,0.3843160152435302,Electronic / Hip-Hop / Pop,False,True,,1.821,3.65,False,13,0.5499999999999999
+蔡依林 & 周杰伦 - 布拉格广场.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,8,Pop,pop,0.3663013160293542,Pop / Hip-Hop / International,True,True,,1.821,3.71,False,13,0.35
+蔡依林 & 周杰伦 - 布拉格广场.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,8,Pop,pop,0.3645277222257659,Pop / International / Hip-Hop,True,True,,1.821,3.73,False,13,0.5499999999999999
+蔡健雅 - 达尔文.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.7835188067945508,pop / reggae / country,True,True,,1.604,3.31,False,13,0.8302842917149263
+蔡健雅 - 达尔文.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,blues,blues,0.2828777696185743,blues / pop / country,False,True,,1.604,3.32,False,13,0.1999999999999999
+蔡健雅 - 达尔文.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,blues,blues,0.4529877479370175,blues / country / pop,False,True,,1.604,3.35,False,13,0.439757697095826
+蔡健雅 - 达尔文.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Folk,其他,0.7948654741599958,Folk / Pop / Hip-Hop,False,True,,1.604,3.35,False,13,1.0
+蔡健雅 - 达尔文.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Folk,其他,0.7094963967800141,Folk / Pop / Rock,False,True,,1.604,3.35,False,13,1.0
+蔡健雅 - 达尔文.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Folk,其他,0.382528654000744,Folk / Pop / Experimental,False,True,,1.604,3.43,False,13,0.35
+蔡健雅 - 达尔文.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Folk,其他,0.6216598363570615,Folk / Pop / Instrumental,False,True,,1.604,3.46,False,13,1.0
+贾廷一 & 谢帝 - KEEP DOING.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.4114864021539687,rock / pop / hiphop,False,True,,1.077,2.81,False,10,0.35
+贾廷一 & 谢帝 - KEEP DOING.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,hiphop,hiphop,0.249079734620696,hiphop / country / pop,False,True,,1.077,2.81,False,10,0.35
+贾廷一 & 谢帝 - KEEP DOING.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,reggae,其他,0.2948927439230524,reggae / hiphop / country,False,False,,1.077,2.84,False,10,0.35
+贾廷一 & 谢帝 - KEEP DOING.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Hip-Hop,hiphop,0.8522243954124892,Hip-Hop / Pop / Jazz,False,True,,1.077,2.85,False,10,1.0
+贾廷一 & 谢帝 - KEEP DOING.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Hip-Hop,hiphop,0.8449885822208353,Hip-Hop / Pop / Folk,False,True,,1.077,2.85,False,10,1.0
+贾廷一 & 谢帝 - KEEP DOING.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Hip-Hop,hiphop,0.2986360136354635,Hip-Hop / Electronic / Pop,False,True,,1.077,2.91,False,10,0.35
+贾廷一 & 谢帝 - KEEP DOING.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Hip-Hop,hiphop,0.3817090268351025,Hip-Hop / Pop / Electronic,False,True,,1.077,2.93,False,10,0.5499999999999999
+陈奕迅 - Sleep Alone.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,country,country,0.7642304738200416,country / rock / reggae,False,False,,0.912,2.35,False,9,1.0
+陈奕迅 - Sleep Alone.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.3730211411281576,country / rock / pop,False,True,,0.912,2.36,False,9,0.8
+陈奕迅 - Sleep Alone.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.6763180717404947,country / blues / classical,False,False,,0.912,2.39,False,9,1.0
+陈奕迅 - Sleep Alone.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,International,其他,0.3101733576506376,International / Pop / Folk,False,True,,0.912,2.39,False,9,0.65
+陈奕迅 - Sleep Alone.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,11,Folk,其他,0.2132145591080188,Folk / Rock / Pop,False,True,,0.912,2.4,False,9,0.5499999999999999
+陈奕迅 - Sleep Alone.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.4745549825154244,Pop / Rock / Folk,True,True,,0.912,2.46,False,9,1.0
+陈奕迅 - Sleep Alone.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.6019899441373152,Pop / Folk / International,True,True,,0.912,2.49,False,9,0.8
+陶喆 - Melody.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.3559862501008641,pop / country / classical,True,True,,1.634,3.48,False,15,0.3481672442926158
+陶喆 - Melody.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.5464588960343904,country / blues / classical,False,False,,1.634,3.49,False,15,0.8
+陶喆 - Melody.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4927854402669867,country / blues / jazz,False,False,,1.634,3.52,False,15,0.3639417878090827
+陶喆 - Melody.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3546813187132792,Pop / Folk / Instrumental,True,True,,1.634,3.52,False,15,0.4494627569377871
+陶喆 - Melody.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2833221822977065,Folk / Rock / Pop,False,True,,1.634,3.52,False,15,0.8
+陶喆 - Melody.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3285491320542572,Folk / Pop / Experimental,False,True,,1.634,3.58,False,15,0.35
+陶喆 - Melody.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2992549347072891,Pop / Folk / Instrumental,True,True,,1.634,3.6,False,15,0.45
+陶喆 - 王八蛋.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,disco,其他,0.4749329672613386,disco / pop / rock,False,True,,1.577,3.26,False,15,0.504221141805273
+陶喆 - 王八蛋.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,disco,其他,0.3420594271411819,disco / hiphop / country,False,False,,1.577,3.27,False,15,0.45
+陶喆 - 王八蛋.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,disco,其他,0.4969937807189311,disco / hiphop / rock,False,False,,1.577,3.3,False,15,0.8
+陶喆 - 王八蛋.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Hip-Hop,hiphop,0.2784660819917917,Hip-Hop / Pop / International,False,True,,1.577,3.3,False,15,0.45
+陶喆 - 王八蛋.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,12,Hip-Hop,hiphop,0.3642378697171807,Hip-Hop / Rock / Pop,False,True,,1.577,3.3,False,15,0.8
+陶喆 - 王八蛋.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.4923088311229047,Pop / International / Hip-Hop,True,True,,1.577,3.37,False,15,1.0
+陶喆 - 王八蛋.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.3673630826589608,Pop / International / Hip-Hop,True,True,,1.577,3.4,False,15,0.65
+陶薏点 - 玫瑰往事.mp3,pop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,classical,classical,0.4208243161439896,classical / pop / jazz,False,True,,1.32,3.01,False,18,0.8
+陶薏点 - 玫瑰往事.mp3,pop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,jazz,jazz,0.3742724335685601,jazz / classical / blues,False,False,,1.32,3.02,False,18,0.8
+陶薏点 - 玫瑰往事.mp3,pop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,blues,blues,0.8085554892668838,blues / country / jazz,False,False,,1.32,3.05,False,18,1.0
+陶薏点 - 玫瑰往事.mp3,pop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Folk,其他,0.6692889998869058,Folk / Experimental / Pop,False,True,,1.32,3.05,False,18,1.0000000000000002
+陶薏点 - 玫瑰往事.mp3,pop,FMA · MERT-L12,FMA,embed_mert95,16,9,Folk,其他,0.3541679129004478,Folk / Rock / Pop,False,True,,1.32,3.05,False,18,0.8
+陶薏点 - 玫瑰往事.mp3,pop,FMA · 手工-SVM,FMA,handcrafted,8,9,Folk,其他,0.2908611124204273,Folk / Instrumental / Pop,False,True,,1.32,3.11,False,18,0.45
+陶薏点 - 玫瑰往事.mp3,pop,FMA · 手工-HGB,FMA,handcrafted,8,9,Folk,其他,0.5046176077186995,Folk / Instrumental / Pop,False,True,,1.32,3.14,False,18,1.0

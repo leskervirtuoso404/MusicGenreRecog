@@ -1,0 +1,496 @@
+{
+  "dataset": {
+    "genre": "rock",
+    "root": "D:\\Desktop\\program\\ncmWS\\genre_testset\\dataset\\rock",
+    "n_songs": 100,
+    "n_models": 7
+  },
+  "protocol": "v2：结构分析 -> 高能量 15s/5片(0.45) + 中能量 12s/4片(0.35) + 首段 9s/3片(0.20) -> 段内均值 -> 置信度修正 -> 归一化权重 -> 融合",
+  "engine": "predict_v2_fast（与 predict_v2 逐项一致，复用整曲解码与特征）",
+  "models": {
+    "GTZAN · MERT-L12": {
+      "n_songs": 100,
+      "n_classes": 10,
+      "class_coverage": [
+        "blues",
+        "classical",
+        "country",
+        "hiphop",
+        "jazz",
+        "pop",
+        "rock"
+      ],
+      "top1_acc": 0.52,
+      "top3_rate": 0.88,
+      "macro_recall_7": 0.0743,
+      "macro_precision_7": 0.1429,
+      "macro_f1_7": 0.0977,
+      "macro_f1_covered": 0.0977,
+      "random_baseline": 0.1429,
+      "lift_vs_random": 3.64,
+      "per_genre_recall": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.52
+      },
+      "per_genre_precision": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 1.0
+      },
+      "per_genre_f1": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.6842
+      },
+      "confusion": {
+        "rock": {
+          "blues": 0,
+          "classical": 3,
+          "country": 12,
+          "hiphop": 1,
+          "jazz": 2,
+          "pop": 3,
+          "rock": 52,
+          "其他": 27
+        }
+      },
+      "pred_dist": {
+        "classical": 3,
+        "其他": 27,
+        "rock": 52,
+        "country": 12,
+        "jazz": 2,
+        "pop": 3,
+        "hiphop": 1
+      },
+      "mean_slices": 10.64,
+      "mean_sec_score": null
+    },
+    "GTZAN · 手工-SVM": {
+      "n_songs": 100,
+      "n_classes": 10,
+      "class_coverage": [
+        "blues",
+        "classical",
+        "country",
+        "hiphop",
+        "jazz",
+        "pop",
+        "rock"
+      ],
+      "top1_acc": 0.3,
+      "top3_rate": 0.81,
+      "macro_recall_7": 0.0429,
+      "macro_precision_7": 0.1429,
+      "macro_f1_7": 0.0659,
+      "macro_f1_covered": 0.0659,
+      "random_baseline": 0.1429,
+      "lift_vs_random": 2.1,
+      "per_genre_recall": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.3
+      },
+      "per_genre_precision": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 1.0
+      },
+      "per_genre_f1": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.4615
+      },
+      "confusion": {
+        "rock": {
+          "blues": 1,
+          "classical": 4,
+          "country": 21,
+          "hiphop": 3,
+          "jazz": 5,
+          "pop": 0,
+          "rock": 30,
+          "其他": 36
+        }
+      },
+      "pred_dist": {
+        "classical": 4,
+        "其他": 36,
+        "country": 21,
+        "rock": 30,
+        "jazz": 5,
+        "blues": 1,
+        "hiphop": 3
+      },
+      "mean_slices": 10.64,
+      "mean_sec_score": null
+    },
+    "GTZAN · 手工-HGB": {
+      "n_songs": 100,
+      "n_classes": 10,
+      "class_coverage": [
+        "blues",
+        "classical",
+        "country",
+        "hiphop",
+        "jazz",
+        "pop",
+        "rock"
+      ],
+      "top1_acc": 0.06,
+      "top3_rate": 0.53,
+      "macro_recall_7": 0.0086,
+      "macro_precision_7": 0.1429,
+      "macro_f1_7": 0.0162,
+      "macro_f1_covered": 0.0162,
+      "random_baseline": 0.1429,
+      "lift_vs_random": 0.42,
+      "per_genre_recall": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.06
+      },
+      "per_genre_precision": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 1.0
+      },
+      "per_genre_f1": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.1132
+      },
+      "confusion": {
+        "rock": {
+          "blues": 9,
+          "classical": 1,
+          "country": 24,
+          "hiphop": 2,
+          "jazz": 0,
+          "pop": 0,
+          "rock": 6,
+          "其他": 58
+        }
+      },
+      "pred_dist": {
+        "其他": 58,
+        "blues": 9,
+        "country": 24,
+        "rock": 6,
+        "classical": 1,
+        "hiphop": 2
+      },
+      "mean_slices": 10.64,
+      "mean_sec_score": null
+    },
+    "FMA · MERT-L6-12": {
+      "n_songs": 100,
+      "n_classes": 16,
+      "class_coverage": [
+        "blues",
+        "classical",
+        "country",
+        "hiphop",
+        "jazz",
+        "pop",
+        "rock"
+      ],
+      "top1_acc": 0.58,
+      "top3_rate": 0.81,
+      "macro_recall_7": 0.0829,
+      "macro_precision_7": 0.1429,
+      "macro_f1_7": 0.1049,
+      "macro_f1_covered": 0.1049,
+      "random_baseline": 0.1429,
+      "lift_vs_random": 4.06,
+      "per_genre_recall": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.58
+      },
+      "per_genre_precision": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 1.0
+      },
+      "per_genre_f1": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.7342
+      },
+      "confusion": {
+        "rock": {
+          "blues": 0,
+          "classical": 2,
+          "country": 2,
+          "hiphop": 0,
+          "jazz": 2,
+          "pop": 21,
+          "rock": 58,
+          "其他": 15
+        }
+      },
+      "pred_dist": {
+        "rock": 58,
+        "其他": 15,
+        "pop": 21,
+        "country": 2,
+        "jazz": 2,
+        "classical": 2
+      },
+      "mean_slices": 10.64,
+      "mean_sec_score": null
+    },
+    "FMA · MERT-L12": {
+      "n_songs": 100,
+      "n_classes": 16,
+      "class_coverage": [
+        "blues",
+        "classical",
+        "country",
+        "hiphop",
+        "jazz",
+        "pop",
+        "rock"
+      ],
+      "top1_acc": 0.91,
+      "top3_rate": 0.99,
+      "macro_recall_7": 0.13,
+      "macro_precision_7": 0.1429,
+      "macro_f1_7": 0.1361,
+      "macro_f1_covered": 0.1361,
+      "random_baseline": 0.1429,
+      "lift_vs_random": 6.37,
+      "per_genre_recall": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.91
+      },
+      "per_genre_precision": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 1.0
+      },
+      "per_genre_f1": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.9529
+      },
+      "confusion": {
+        "rock": {
+          "blues": 0,
+          "classical": 0,
+          "country": 0,
+          "hiphop": 0,
+          "jazz": 0,
+          "pop": 1,
+          "rock": 91,
+          "其他": 8
+        }
+      },
+      "pred_dist": {
+        "rock": 91,
+        "其他": 8,
+        "pop": 1
+      },
+      "mean_slices": 10.64,
+      "mean_sec_score": null
+    },
+    "FMA · 手工-SVM": {
+      "n_songs": 100,
+      "n_classes": 8,
+      "class_coverage": [
+        "hiphop",
+        "pop",
+        "rock"
+      ],
+      "top1_acc": 0.56,
+      "top3_rate": 0.83,
+      "macro_recall_7": 0.08,
+      "macro_precision_7": 0.1429,
+      "macro_f1_7": 0.1026,
+      "macro_f1_covered": 0.2393,
+      "random_baseline": 0.1429,
+      "lift_vs_random": 3.92,
+      "per_genre_recall": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.56
+      },
+      "per_genre_precision": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 1.0
+      },
+      "per_genre_f1": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.7179
+      },
+      "confusion": {
+        "rock": {
+          "blues": 0,
+          "classical": 0,
+          "country": 0,
+          "hiphop": 2,
+          "jazz": 0,
+          "pop": 26,
+          "rock": 56,
+          "其他": 16
+        }
+      },
+      "pred_dist": {
+        "其他": 16,
+        "rock": 56,
+        "pop": 26,
+        "hiphop": 2
+      },
+      "mean_slices": 10.64,
+      "mean_sec_score": null
+    },
+    "FMA · 手工-HGB": {
+      "n_songs": 100,
+      "n_classes": 8,
+      "class_coverage": [
+        "hiphop",
+        "pop",
+        "rock"
+      ],
+      "top1_acc": 0.56,
+      "top3_rate": 0.86,
+      "macro_recall_7": 0.08,
+      "macro_precision_7": 0.1429,
+      "macro_f1_7": 0.1026,
+      "macro_f1_covered": 0.2393,
+      "random_baseline": 0.1429,
+      "lift_vs_random": 3.92,
+      "per_genre_recall": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.56
+      },
+      "per_genre_precision": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 1.0
+      },
+      "per_genre_f1": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 0.0,
+        "jazz": 0.0,
+        "pop": 0.0,
+        "rock": 0.7179
+      },
+      "confusion": {
+        "rock": {
+          "blues": 0,
+          "classical": 0,
+          "country": 0,
+          "hiphop": 0,
+          "jazz": 0,
+          "pop": 27,
+          "rock": 56,
+          "其他": 17
+        }
+      },
+      "pred_dist": {
+        "rock": 56,
+        "pop": 27,
+        "其他": 17
+      },
+      "mean_slices": 10.64,
+      "mean_sec_score": null
+    }
+  },
+  "timing": {
+    "total_sec": 1212.1,
+    "song_sec_mean": 6.678,
+    "struct_sec_mean": 1.827,
+    "workers": 4
+  },
+  "global_report": "D:\\Desktop\\program\\Music Genre Recog\\selfmade_testset_eval\\all_genres_testset_eval\\v2\\summary.json",
+  "note": "本文件是该流派（真实类别）在全类口径下的明细；完整 7×7 混淆矩阵见 global_report。"
+}

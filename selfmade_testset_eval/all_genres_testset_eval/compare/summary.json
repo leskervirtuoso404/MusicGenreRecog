@@ -1,0 +1,168 @@
+{
+  "v1_protocol": "v1：前 30 秒 -> 10 个不重叠 3 秒切片 -> 切片概率按曲目算术平均 -> argmax",
+  "v2_protocol": "v2：结构分析 -> 高能量 15s/5片(0.45) + 中能量 12s/4片(0.35) + 首段 9s/3片(0.20) -> 段内均值 -> 置信度修正 -> 归一化权重 -> 融合",
+  "v1_timing": {
+    "total_sec": 402.4,
+    "song_sec_mean": 0.575,
+    "feat_sec_per_kind": {
+      "embed_mert95": 0.139,
+      "handcrafted": 0.19,
+      "embed_mert95_L6-12": 0.14
+    }
+  },
+  "v2_timing": {
+    "total_sec": 1212.1,
+    "song_sec_mean": 6.678,
+    "struct_sec_mean": 1.827,
+    "workers": 4
+  },
+  "models": {
+    "GTZAN · MERT-L12": {
+      "family": 10,
+      "acc_v1": 0.4743,
+      "acc_v2": 0.5,
+      "delta_acc_pt": 2.6,
+      "top3_v1": 0.7429,
+      "top3_v2": 0.78,
+      "delta_top3_pt": 3.7,
+      "mf1_v1": 0.4779,
+      "mf1_v2": 0.496,
+      "delta_mf1_pt": 1.8,
+      "recall_delta_pt": {
+        "blues": -4.0,
+        "classical": 1.0,
+        "country": -10.0,
+        "hiphop": 13.0,
+        "jazz": -5.0,
+        "pop": 15.0,
+        "rock": 8.0
+      }
+    },
+    "GTZAN · 手工-SVM": {
+      "family": 10,
+      "acc_v1": 0.4029,
+      "acc_v2": 0.4857,
+      "delta_acc_pt": 8.3,
+      "top3_v1": 0.6986,
+      "top3_v2": 0.7657,
+      "delta_top3_pt": 6.7,
+      "mf1_v1": 0.4057,
+      "mf1_v2": 0.5054,
+      "delta_mf1_pt": 10.0,
+      "recall_delta_pt": {
+        "blues": 6.0,
+        "classical": 1.0,
+        "country": 9.0,
+        "hiphop": 12.0,
+        "jazz": 1.0,
+        "pop": 21.0,
+        "rock": 8.0
+      }
+    },
+    "GTZAN · 手工-HGB": {
+      "family": 10,
+      "acc_v1": 0.4086,
+      "acc_v2": 0.39,
+      "delta_acc_pt": -1.9,
+      "top3_v1": 0.6329,
+      "top3_v2": 0.6757,
+      "delta_top3_pt": 4.3,
+      "mf1_v1": 0.3766,
+      "mf1_v2": 0.3872,
+      "delta_mf1_pt": 1.1,
+      "recall_delta_pt": {
+        "blues": -8.0,
+        "classical": 0.0,
+        "country": -18.0,
+        "hiphop": 10.0,
+        "jazz": -1.0,
+        "pop": 10.0,
+        "rock": -6.0
+      }
+    },
+    "FMA · MERT-L6-12": {
+      "family": 16,
+      "acc_v1": 0.3871,
+      "acc_v2": 0.4586,
+      "delta_acc_pt": 7.2,
+      "top3_v1": 0.5714,
+      "top3_v2": 0.6457,
+      "delta_top3_pt": 7.4,
+      "mf1_v1": 0.4019,
+      "mf1_v2": 0.4493,
+      "delta_mf1_pt": 4.7,
+      "recall_delta_pt": {
+        "blues": 2.0,
+        "classical": 1.0,
+        "country": -1.0,
+        "hiphop": 7.0,
+        "jazz": 1.0,
+        "pop": 16.0,
+        "rock": 24.0
+      }
+    },
+    "FMA · MERT-L12": {
+      "family": 16,
+      "acc_v1": 0.3814,
+      "acc_v2": 0.4286,
+      "delta_acc_pt": 4.7,
+      "top3_v1": 0.5243,
+      "top3_v2": 0.6014,
+      "delta_top3_pt": 7.7,
+      "mf1_v1": 0.3647,
+      "mf1_v2": 0.3757,
+      "delta_mf1_pt": 1.1,
+      "recall_delta_pt": {
+        "blues": 0.0,
+        "classical": 2.0,
+        "country": 1.0,
+        "hiphop": 7.0,
+        "jazz": -5.0,
+        "pop": 1.0,
+        "rock": 27.0
+      }
+    },
+    "FMA · 手工-SVM": {
+      "family": 8,
+      "acc_v1": 0.1986,
+      "acc_v2": 0.2643,
+      "delta_acc_pt": 6.6,
+      "top3_v1": 0.3157,
+      "top3_v2": 0.3886,
+      "delta_top3_pt": 7.3,
+      "mf1_v1": 0.1995,
+      "mf1_v2": 0.2392,
+      "delta_mf1_pt": 4.0,
+      "recall_delta_pt": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 3.0,
+        "jazz": 0.0,
+        "pop": 14.0,
+        "rock": 29.0
+      }
+    },
+    "FMA · 手工-HGB": {
+      "family": 8,
+      "acc_v1": 0.2,
+      "acc_v2": 0.2729,
+      "delta_acc_pt": 7.3,
+      "top3_v1": 0.32,
+      "top3_v2": 0.4029,
+      "delta_top3_pt": 8.3,
+      "mf1_v1": 0.2005,
+      "mf1_v2": 0.2505,
+      "delta_mf1_pt": 5.0,
+      "recall_delta_pt": {
+        "blues": 0.0,
+        "classical": 0.0,
+        "country": 0.0,
+        "hiphop": 6.0,
+        "jazz": 0.0,
+        "pop": 15.0,
+        "rock": 30.0
+      }
+    }
+  }
+}

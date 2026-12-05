@@ -1,0 +1,701 @@
+﻿file,genre,model,family,kind,n_classes,n_slices,top1,pred_canon,p_top1,top3,hit_top1,hit_top3,sec_score,sec_struct,sec_song,fallback,n_segments,agreement
+13th Floor Elevators - Kingdom of Heaven.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,classical,classical,0.373075581380654,classical / hiphop / blues,False,False,,1.133,2.64,False,12,0.3981525467594429
+13th Floor Elevators - Kingdom of Heaven.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,classical,classical,0.5073017537734674,classical / rock / jazz,False,True,,1.133,2.65,False,12,1.0
+13th Floor Elevators - Kingdom of Heaven.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.4718435722391201,metal / rock / classical,False,True,,1.133,2.68,False,12,0.8
+13th Floor Elevators - Kingdom of Heaven.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.4481967717409134,Rock / Experimental / Folk,True,True,,1.133,2.68,False,12,0.65
+13th Floor Elevators - Kingdom of Heaven.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.4210891142487526,Rock / Experimental / Folk,True,True,,1.133,2.68,False,12,1.0
+13th Floor Elevators - Kingdom of Heaven.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Experimental,其他,0.480922103394024,Experimental / Rock / Pop,False,True,,1.133,2.75,False,12,0.8
+13th Floor Elevators - Kingdom of Heaven.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.3745963762074533,Rock / Experimental / Pop,True,True,,1.133,2.78,False,12,0.8
+AC_DC - Back In Black.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,metal,其他,0.8178940029782207,metal / rock / jazz,False,True,,1.588,3.39,False,18,0.8426975638036363
+AC_DC - Back In Black.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,metal,其他,0.3229369236102797,metal / pop / hiphop,False,False,,1.588,3.4,False,18,0.35
+AC_DC - Back In Black.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,metal,其他,0.9279069349650308,metal / jazz / disco,False,False,,1.588,3.43,False,18,1.0
+AC_DC - Back In Black.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Rock,rock,0.8675145161287301,Rock / Pop / Spoken,True,True,,1.588,3.43,False,18,1.0
+AC_DC - Back In Black.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,9,Rock,rock,0.8458314608885971,Rock / Pop / Spoken,True,True,,1.588,3.43,False,18,1.0
+AC_DC - Back In Black.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,9,Rock,rock,0.5687127686330192,Rock / Pop / Electronic,True,True,,1.588,3.5,False,18,0.8
+AC_DC - Back In Black.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,9,Rock,rock,0.660668807356027,Rock / Pop / Experimental,True,True,,1.588,3.52,False,18,0.8009442055618248
+AC_DC - Highway to Hell.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,classical,classical,0.3763480952278769,classical / metal / country,False,False,,1.338,2.97,False,12,0.5499999999999999
+AC_DC - Highway to Hell.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.2444277594606646,country / classical / rock,False,True,,1.338,2.97,False,12,0.35
+AC_DC - Highway to Hell.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.518418774419068,metal / reggae / country,False,False,,1.338,3.0,False,12,0.5178105129922225
+AC_DC - Highway to Hell.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.3550983816385269,Rock / Pop / International,True,True,,1.338,3.0,False,12,0.65
+AC_DC - Highway to Hell.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.5648649610579013,Rock / International / Experimental,True,True,,1.338,3.0,False,12,0.65
+AC_DC - Highway to Hell.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.4051779625063405,Rock / Pop / Experimental,True,True,,1.338,3.07,False,12,0.45
+AC_DC - Highway to Hell.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.3854736286171835,Pop / Rock / International,False,True,,1.338,3.09,False,12,0.35
+AC_DC - Rock N Roll Train.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.637621495127678,rock / metal / disco,True,True,,1.668,3.58,False,12,1.0
+AC_DC - Rock N Roll Train.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,disco,其他,0.2949878314330311,disco / metal / rock,False,True,,1.668,3.59,False,12,0.1999999999999999
+AC_DC - Rock N Roll Train.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.9755634960876864,metal / rock / disco,False,True,,1.668,3.62,False,12,1.0
+AC_DC - Rock N Roll Train.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.8133436497704334,Rock / Pop / Folk,True,True,,1.668,3.62,False,12,1.0
+AC_DC - Rock N Roll Train.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.948005377189851,Rock / Pop / Soul-RnB,True,True,,1.668,3.62,False,12,1.0
+AC_DC - Rock N Roll Train.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.6293034434802212,Rock / Pop / Electronic,True,True,,1.668,3.7,False,12,1.0
+AC_DC - Rock N Roll Train.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.7268669137305949,Rock / Pop / Electronic,True,True,,1.668,3.72,False,12,1.0
+AC_DC - Thunderstruck.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.4990570497109829,rock / metal / pop,True,True,,1.857,3.6,False,16,0.3497668192392263
+AC_DC - Thunderstruck.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,metal,其他,0.4450088379838563,metal / rock / hiphop,False,True,,1.857,3.61,False,16,0.8
+AC_DC - Thunderstruck.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.6332196715608314,metal / rock / disco,False,True,,1.857,3.64,False,16,0.7730975533350006
+AC_DC - Thunderstruck.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.660951889101075,Rock / Pop / Experimental,True,True,,1.857,3.64,False,16,0.8128138357467041
+AC_DC - Thunderstruck.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.8362772930393123,Rock / Electronic / Pop,True,True,,1.857,3.64,False,16,1.0
+AC_DC - Thunderstruck.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.4969238259175261,Rock / Pop / Experimental,True,True,,1.857,3.72,False,16,0.8
+AC_DC - Thunderstruck.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.4986557673784313,Rock / Pop / Experimental,True,True,,1.857,3.74,False,16,0.8
+Aerosmith - Dream On.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.3436288231651992,rock / classical / metal,True,True,,1.68,3.56,False,14,0.7963437705474774
+Aerosmith - Dream On.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,classical,classical,0.2438200165825225,classical / rock / blues,False,True,,1.68,3.57,False,14,0.5499999999999999
+Aerosmith - Dream On.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,blues,blues,0.5665864036699576,blues / classical / country,False,False,,1.68,3.6,False,14,0.4961632273049443
+Aerosmith - Dream On.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.2985408982262015,Rock / Pop / Folk,True,True,,1.68,3.6,False,14,0.8
+Aerosmith - Dream On.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.5444428578561579,Rock / Classical / Folk,True,True,,1.68,3.6,False,14,0.8013415420131982
+Aerosmith - Dream On.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.4410952393016465,Rock / Pop / Instrumental,True,True,,1.68,3.68,False,14,0.8
+Aerosmith - Dream On.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.3204146394710531,Pop / Rock / Instrumental,False,True,,1.68,3.7,False,14,0.0
+Aerosmith - Sweet Emotion.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,metal,其他,0.5970117607677382,metal / rock / pop,False,True,,1.724,3.3,False,20,0.7780630129843547
+Aerosmith - Sweet Emotion.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.4635590582672836,rock / metal / country,True,True,,1.724,3.3,False,20,0.8
+Aerosmith - Sweet Emotion.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.8067613915376347,metal / rock / country,False,True,,1.724,3.33,False,20,0.8397015246449141
+Aerosmith - Sweet Emotion.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.8467752896222599,Rock / Experimental / Folk,True,True,,1.724,3.33,False,20,0.8380300763783997
+Aerosmith - Sweet Emotion.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.8214247471034819,Rock / Electronic / Pop,True,True,,1.724,3.33,False,20,0.8305289678972549
+Aerosmith - Sweet Emotion.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.6184947177473528,Rock / Pop / Experimental,True,True,,1.724,3.39,False,20,0.8
+Aerosmith - Sweet Emotion.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.6480353490291394,Rock / Pop / Experimental,True,True,,1.724,3.42,False,20,0.8
+Bob Dylan - Like a Rolling Stone.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.391407684981823,country / rock / classical,False,True,,2.441,4.35,False,24,0.65
+Bob Dylan - Like a Rolling Stone.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.4844986939606936,rock / country / disco,True,True,,2.441,4.35,False,24,1.0
+Bob Dylan - Like a Rolling Stone.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.409809830481697,country / rock / disco,False,True,,2.441,4.38,False,24,0.5527687840894586
+Bob Dylan - Like a Rolling Stone.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.317845855653286,Folk / Pop / International,False,False,,2.441,4.38,False,24,0.35
+Bob Dylan - Like a Rolling Stone.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2644360661506653,Folk / Rock / Electronic,False,True,,2.441,4.38,False,24,1.0
+Bob Dylan - Like a Rolling Stone.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.2793141535552322,Experimental / Pop / Rock,False,True,,2.441,4.45,False,24,0.45
+Bob Dylan - Like a Rolling Stone.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.308403371074162,Pop / Rock / International,False,True,,2.441,4.47,False,24,0.45
+Bob Dylan - Tangled Up in Blue.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.957417439532423,rock / pop / country,True,True,,2.097,4.16,False,22,1.0000000000000002
+Bob Dylan - Tangled Up in Blue.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.4742275969830702,country / rock / metal,False,True,,2.097,4.17,False,22,0.5499999999999999
+Bob Dylan - Tangled Up in Blue.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.6507810515631552,country / rock / metal,False,True,,2.097,4.2,False,22,0.631239463634991
+Bob Dylan - Tangled Up in Blue.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Folk,其他,0.4986996024847031,Folk / Country / Pop,False,False,,2.097,4.2,False,22,0.8
+Bob Dylan - Tangled Up in Blue.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.4532060474157333,Rock / Folk / Country,True,True,,2.097,4.2,False,22,0.8
+Bob Dylan - Tangled Up in Blue.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.4039332377663296,Rock / Pop / Folk,True,True,,2.097,4.27,False,22,0.8
+Bob Dylan - Tangled Up in Blue.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.3595665576466044,Rock / Folk / Pop,True,True,,2.097,4.3,False,22,0.45
+Bon Jovi - Livin' On A Prayer.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.6919347971617976,rock / metal / classical,True,True,,1.576,3.25,False,15,0.818284721539112
+Bon Jovi - Livin' On A Prayer.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,metal,其他,0.4721241883527273,metal / rock / disco,False,True,,1.576,3.26,False,15,0.8
+Bon Jovi - Livin' On A Prayer.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.6826085288615932,metal / classical / disco,False,False,,1.576,3.29,False,15,0.7786314589661476
+Bon Jovi - Livin' On A Prayer.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.3077807337045669,Rock / Pop / Electronic,True,True,,1.576,3.29,False,15,0.35
+Bon Jovi - Livin' On A Prayer.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.6172073483467102,Rock / Electronic / Instrumental,True,True,,1.576,3.29,False,15,0.8
+Bon Jovi - Livin' On A Prayer.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.4034735359986493,Rock / Experimental / Instrumental,True,True,,1.576,3.36,False,15,0.8
+Bon Jovi - Livin' On A Prayer.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.3823886677438638,Rock / Pop / Instrumental,True,True,,1.576,3.39,False,15,0.8
+Boston - More Than a Feeling.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,metal,其他,0.3659345503372719,metal / rock / country,False,True,,2.011,3.93,False,16,0.35
+Boston - More Than a Feeling.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.5461656150968819,country / disco / rock,False,True,,2.011,3.94,False,16,1.0
+Boston - More Than a Feeling.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.6052605197499902,country / metal / disco,False,False,,2.011,3.97,False,16,1.0
+Boston - More Than a Feeling.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.4092287212610244,Pop / Rock / Folk,False,True,,2.011,3.97,False,16,0.8
+Boston - More Than a Feeling.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.6182276219129562,Rock / Folk / Pop,True,True,,2.011,3.97,False,16,0.8
+Boston - More Than a Feeling.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.2785533557705107,Rock / Pop / Experimental,True,True,,2.011,4.04,False,16,0.35
+Boston - More Than a Feeling.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.2976830991621583,Pop / Rock / International,False,True,,2.011,4.06,False,16,0.45
+Bruce Springsteen - Born to Run.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,6,rock,rock,0.4672436732737118,rock / metal / pop,True,True,,1.677,2.89,False,18,0.56598948625279
+Bruce Springsteen - Born to Run.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,6,metal,其他,0.4821353194893051,metal / country / rock,False,True,,1.677,2.9,False,18,1.0
+Bruce Springsteen - Born to Run.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,6,metal,其他,0.9405837887485996,metal / disco / country,False,False,,1.677,2.93,False,18,1.0
+Bruce Springsteen - Born to Run.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,6,Pop,pop,0.5227048995452431,Pop / Rock / Instrumental,False,True,,1.677,2.93,False,18,0.4396778973467034
+Bruce Springsteen - Born to Run.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,6,Rock,rock,0.9334165401293042,Rock / Pop / Electronic,True,True,,1.677,2.93,False,18,1.0
+Bruce Springsteen - Born to Run.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,6,Rock,rock,0.5760522518891946,Rock / Pop / Electronic,True,True,,1.677,2.97,False,18,1.0
+Bruce Springsteen - Born to Run.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,6,Rock,rock,0.7212993964943744,Rock / Pop / Electronic,True,True,,1.677,2.99,False,18,1.0
+Buddy Holly - That'll Be The Day.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,reggae,其他,0.354939217120409,reggae / jazz / country,False,False,,1.11,1.79,False,8,0.45
+Buddy Holly - That'll Be The Day.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,reggae,其他,0.463649264297817,reggae / rock / jazz,False,True,,1.11,1.8,False,8,1.0
+Buddy Holly - That'll Be The Day.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,rock,rock,0.3525680606702615,rock / disco / blues,True,True,,1.11,1.83,False,8,0.35
+Buddy Holly - That'll Be The Day.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,International,其他,0.3137940756420756,International / Country / Pop,False,False,,1.11,1.83,False,8,0.2017800798674562
+Buddy Holly - That'll Be The Day.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,International,其他,0.4081477925181389,International / Rock / Pop,False,True,,1.11,1.83,False,8,1.0
+Buddy Holly - That'll Be The Day.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,International,其他,0.5858284421897981,International / Pop / Hip-Hop,False,False,,1.11,1.95,False,8,1.0
+Buddy Holly - That'll Be The Day.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,International,其他,0.4590335837418837,International / Pop / Experimental,False,False,,1.11,1.98,False,8,1.0
+Chuck Berry - Johnny B. Goode.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,jazz,jazz,0.4377276158671833,jazz / rock / disco,False,True,,1.162,2.07,False,13,0.3604125249747381
+Chuck Berry - Johnny B. Goode.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,classical,classical,0.3134825346428193,classical / jazz / disco,False,False,,1.162,2.08,False,13,0.5499999999999999
+Chuck Berry - Johnny B. Goode.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,blues,blues,0.3377857299009235,blues / disco / jazz,False,False,,1.162,2.12,False,13,0.3243783571282965
+Chuck Berry - Johnny B. Goode.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Country,country,0.520175258825293,Country / Rock / International,False,True,,1.162,2.12,False,13,0.8
+Chuck Berry - Johnny B. Goode.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,9,Rock,rock,0.2807417949661612,Rock / International / Jazz,True,True,,1.162,2.12,False,13,0.65
+Chuck Berry - Johnny B. Goode.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,9,Rock,rock,0.4472932977949785,Rock / International / Experimental,True,True,,1.162,2.2,False,13,0.8
+Chuck Berry - Johnny B. Goode.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,9,Rock,rock,0.2398991331522026,Rock / Pop / International,True,True,,1.162,2.32,False,13,0.35
+Cream - Sunshine Of Your Love.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.5005866557359695,rock / country / classical,True,True,,1.913,3.05,False,14,0.8
+Cream - Sunshine Of Your Love.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,jazz,jazz,0.4060633147632687,jazz / metal / rock,False,True,,1.913,3.05,False,14,0.65
+Cream - Sunshine Of Your Love.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.4961958071263985,metal / blues / rock,False,True,,1.913,3.08,False,14,0.35
+Cream - Sunshine Of Your Love.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.8153202362162602,Rock / Folk / Pop,True,True,,1.913,3.08,False,14,1.0
+Cream - Sunshine Of Your Love.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.7149805841384711,Rock / International / Folk,True,True,,1.913,3.08,False,14,1.0
+Cream - Sunshine Of Your Love.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.4749190140948517,Rock / Experimental / International,True,True,,1.913,3.19,False,14,0.5499999999999999
+Cream - Sunshine Of Your Love.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.6490579768537491,Rock / International / Experimental,True,True,,1.913,3.21,False,14,1.0
+Creedence Clearwater Revival - Fortunate Son.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.935596160063397,rock / reggae / country,True,True,,1.049,2.08,False,10,1.0
+Creedence Clearwater Revival - Fortunate Son.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.3519422839759101,metal / rock / jazz,False,True,,1.049,2.09,False,10,0.45
+Creedence Clearwater Revival - Fortunate Son.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.6437710680114608,metal / disco / blues,False,False,,1.049,2.12,False,10,0.4961150975413772
+Creedence Clearwater Revival - Fortunate Son.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.6512652260517655,Rock / Blues / Pop,True,True,,1.049,2.12,False,10,1.0
+Creedence Clearwater Revival - Fortunate Son.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.826724817654803,Rock / Pop / Folk,True,True,,1.049,2.12,False,10,1.0
+Creedence Clearwater Revival - Fortunate Son.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.4930243595726086,Rock / Experimental / International,True,True,,1.049,2.21,False,10,0.8
+Creedence Clearwater Revival - Fortunate Son.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.450903163109745,Rock / Pop / Experimental,True,True,,1.049,2.24,False,10,0.8
+Creedence Clearwater Revival - Have You Ever Seen the Rain_.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,rock,rock,0.335022585093975,rock / reggae / disco,True,True,,1.171,2.01,False,12,0.1999999999999999
+Creedence Clearwater Revival - Have You Ever Seen the Rain_.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,rock,rock,0.5509692190541313,rock / disco / country,True,True,,1.171,2.01,False,12,1.0
+Creedence Clearwater Revival - Have You Ever Seen the Rain_.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,disco,其他,0.30985181596869,disco / blues / rock,False,True,,1.171,2.05,False,12,0.5499999999999999
+Creedence Clearwater Revival - Have You Ever Seen the Rain_.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.592083391547203,Pop / Folk / Rock,False,True,,1.171,2.05,False,12,1.0
+Creedence Clearwater Revival - Have You Ever Seen the Rain_.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,9,Rock,rock,0.5349962592124938,Rock / Pop / Folk,True,True,,1.171,2.05,False,12,0.8
+Creedence Clearwater Revival - Have You Ever Seen the Rain_.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,9,Pop,pop,0.564798669256256,Pop / International / Electronic,False,False,,1.171,2.11,False,12,1.0
+Creedence Clearwater Revival - Have You Ever Seen the Rain_.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.4462160518470008,Pop / Rock / International,False,True,,1.171,2.14,False,12,1.0
+David Bowie - Space Oddity.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.8321401572367262,rock / country / metal,True,True,,2.363,3.73,False,22,1.0
+David Bowie - Space Oddity.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.3825383045061225,rock / country / metal,True,True,,2.363,3.74,False,22,1.0
+David Bowie - Space Oddity.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.6492350400085902,metal / rock / country,False,True,,2.363,3.77,False,22,1.0
+David Bowie - Space Oddity.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.269936403632164,Pop / Rock / Folk,False,True,,2.363,3.77,False,22,0.45
+David Bowie - Space Oddity.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.6035012900829315,Rock / Pop / Electronic,True,True,,2.363,3.77,False,22,1.0
+David Bowie - Space Oddity.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.4114209549263883,Rock / Experimental / Pop,True,True,,2.363,3.95,False,22,0.8
+David Bowie - Space Oddity.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.3716036297390943,Rock / Pop / Experimental,True,True,,2.363,3.97,False,22,0.8
+Deep Purple - Smoke on the Water.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.7892297576184533,rock / classical / jazz,True,True,,2.436,25.78,False,20,0.8332727234132729
+Deep Purple - Smoke on the Water.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.5016628230253587,rock / jazz / classical,True,True,,2.436,25.79,False,20,0.8
+Deep Purple - Smoke on the Water.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,rock,rock,0.779140819303342,rock / classical / jazz,True,True,,2.436,25.82,False,20,0.8309062749957398
+Deep Purple - Smoke on the Water.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.2371014291420579,Rock / Country / Jazz,True,True,,2.436,25.82,False,20,0.5499999999999999
+Deep Purple - Smoke on the Water.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.6776430956710566,Rock / Pop / Experimental,True,True,,2.436,25.82,False,20,1.0
+Deep Purple - Smoke on the Water.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.4271678973021765,Pop / Rock / International,False,True,,2.436,25.93,False,20,0.8
+Deep Purple - Smoke on the Water.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.3420549973893476,Pop / Rock / Electronic,False,True,,2.436,25.96,False,20,0.8
+Deep Purple - Soldier Of Fortune.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.4366377040743827,rock / country / pop,True,True,,1.321,2.15,False,14,0.8
+Deep Purple - Soldier Of Fortune.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.4492674998533655,country / reggae / disco,False,False,,1.321,2.15,False,14,0.8
+Deep Purple - Soldier Of Fortune.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.5682824661143319,country / blues / disco,False,False,,1.321,2.18,False,14,0.6532306840281548
+Deep Purple - Soldier Of Fortune.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Folk,其他,0.3176266010850668,Folk / Country / Pop,False,False,,1.321,2.19,False,14,0.1999999999999999
+Deep Purple - Soldier Of Fortune.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.4331548264250159,Rock / Folk / Pop,True,True,,1.321,2.19,False,14,0.8
+Deep Purple - Soldier Of Fortune.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.3636179705670638,Pop / Rock / Folk,False,True,,1.321,2.29,False,14,0.5499999999999999
+Deep Purple - Soldier Of Fortune.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.3061028506652463,Pop / Folk / Rock,False,True,,1.321,2.32,False,14,0.45
+Def Leppard - Pour Some Sugar On Me.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,metal,其他,0.797508608980727,metal / disco / rock,False,True,,2.258,6.71,False,21,1.0
+Def Leppard - Pour Some Sugar On Me.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.391561053217705,metal / hiphop / rock,False,True,,2.258,6.71,False,21,0.45
+Def Leppard - Pour Some Sugar On Me.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.988046412953238,metal / hiphop / rock,False,True,,2.258,6.74,False,21,1.0
+Def Leppard - Pour Some Sugar On Me.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.6137155146652906,Rock / Pop / Hip-Hop,True,True,,2.258,6.75,False,21,0.8031913552163654
+Def Leppard - Pour Some Sugar On Me.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.751264748611208,Rock / Pop / International,True,True,,2.258,6.75,False,21,1.0
+Def Leppard - Pour Some Sugar On Me.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.3768298230318638,Rock / Electronic / Pop,True,True,,2.258,6.82,False,21,0.65
+Def Leppard - Pour Some Sugar On Me.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.4034813611964717,Rock / Electronic / Pop,True,True,,2.258,6.85,False,21,0.65
+Derek and the Dominos - Layla.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,country,country,0.3643339976668358,country / rock / metal,False,True,,2.993,22.1,False,23,0.35
+Derek and the Dominos - Layla.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,classical,classical,0.3674427911264608,classical / country / rock,False,True,,2.993,22.11,False,23,0.1999999999999999
+Derek and the Dominos - Layla.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.3627970838616117,metal / country / classical,False,False,,2.993,22.16,False,23,0.4451060344432165
+Derek and the Dominos - Layla.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.3812169104814529,Rock / Pop / Folk,True,True,,2.993,22.16,False,23,0.1999999999999999
+Derek and the Dominos - Layla.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.4506640627980232,Rock / Pop / Folk,True,True,,2.993,22.16,False,23,1.0
+Derek and the Dominos - Layla.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.350407374806282,Rock / Experimental / International,True,True,,2.993,22.28,False,23,0.45
+Derek and the Dominos - Layla.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.3440248190893077,Rock / International / Pop,True,True,,2.993,22.31,False,23,0.8
+Dire Straits - Sultans Of Swing.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5504440265726692,country / rock / blues,False,True,,2.355,21.83,False,24,0.7558061982020556
+Dire Straits - Sultans Of Swing.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.3541821170792365,jazz / disco / country,False,False,,2.355,21.84,False,24,0.65
+Dire Straits - Sultans Of Swing.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.4680315005858916,disco / blues / jazz,False,False,,2.355,21.89,False,24,0.5499999999999999
+Dire Straits - Sultans Of Swing.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Jazz,jazz,0.416185051202774,Jazz / Pop / Rock,False,True,,2.355,21.89,False,24,1.0
+Dire Straits - Sultans Of Swing.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.5327777117490768,Rock / Electronic / Pop,True,True,,2.355,21.89,False,24,0.5499999999999999
+Dire Straits - Sultans Of Swing.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3520001929633931,International / Pop / Rock,False,True,,2.355,21.97,False,24,0.65
+Dire Straits - Sultans Of Swing.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.4600698232666842,International / Pop / Rock,False,True,,2.355,22.0,False,24,0.65
+Dream Theater - Scene Six_ Home.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,metal,其他,0.7266328952115422,metal / classical / rock,False,True,,5.247,7.96,False,53,0.7877875834660613
+Dream Theater - Scene Six_ Home.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.402531044077329,metal / country / rock,False,True,,5.247,7.96,False,53,0.45
+Dream Theater - Scene Six_ Home.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.7309523844954974,metal / classical / hiphop,False,False,,5.247,8.0,False,53,0.7900005890532504
+Dream Theater - Scene Six_ Home.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.6566522746936271,Rock / Instrumental / Pop,True,True,,5.247,8.0,False,53,0.8067903486055058
+Dream Theater - Scene Six_ Home.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.8290266711464165,Rock / Electronic / Pop,True,True,,5.247,8.0,False,53,1.0
+Dream Theater - Scene Six_ Home.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.5739447149533201,Rock / Pop / Electronic,True,True,,5.247,8.06,False,53,0.8
+Dream Theater - Scene Six_ Home.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.6840225716013316,Rock / Pop / Folk,True,True,,5.247,8.09,False,53,0.8084916264680876
+Eagles - Hotel California (2013 Remaster).mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.3672145567834377,rock / country / disco,True,True,,2.591,4.53,False,27,0.45
+Eagles - Hotel California (2013 Remaster).mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.5068666690418208,country / rock / reggae,False,True,,2.591,4.54,False,27,1.0
+Eagles - Hotel California (2013 Remaster).mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.6829220615698621,country / disco / blues,False,False,,2.591,4.57,False,27,0.6727812351182119
+Eagles - Hotel California (2013 Remaster).mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.4990876639781905,Rock / Soul-RnB / Pop,True,True,,2.591,4.57,False,27,0.6605917190592551
+Eagles - Hotel California (2013 Remaster).mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.612500696794226,Rock / International / Pop,True,True,,2.591,4.57,False,27,0.8103482045335023
+Eagles - Hotel California (2013 Remaster).mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.3312453270028372,Pop / International / Folk,False,False,,2.591,4.65,False,27,0.1999999999999999
+Eagles - Hotel California (2013 Remaster).mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.3673834607129032,Rock / International / Pop,True,True,,2.591,4.68,False,27,0.45
+Elvis Presley - Hound Dog.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,7,rock,rock,0.3968578099633927,rock / country / hiphop,True,True,,0.952,2.04,False,8,0.5625625625625625
+Elvis Presley - Hound Dog.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,7,rock,rock,0.3485103785832001,rock / country / disco,True,True,,0.952,2.04,False,8,0.4374374374374373
+Elvis Presley - Hound Dog.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,7,blues,blues,0.4571500722100691,blues / rock / disco,False,True,,0.952,2.07,False,8,0.5625625625625625
+Elvis Presley - Hound Dog.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,7,Rock,rock,0.25741702989415,Rock / Country / Pop,True,True,,0.952,2.07,False,8,0.4374374374374373
+Elvis Presley - Hound Dog.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,7,Rock,rock,0.2659297837569071,Rock / International / Pop,True,True,,0.952,2.08,False,8,0.4374374374374373
+Elvis Presley - Hound Dog.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,7,Experimental,其他,0.3282194112382114,Experimental / Rock / Pop,False,True,,0.952,2.12,False,8,0.5625625625625625
+Elvis Presley - Hound Dog.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,7,International,其他,0.2455509566686863,International / Pop / Rock,False,True,,0.952,2.15,False,8,0.5625625625625625
+Elvis Presley - Jailhouse Rock.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,country,country,0.3762641715955033,country / rock / hiphop,False,True,,0.992,2.13,False,11,0.4462800892968863
+Elvis Presley - Jailhouse Rock.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,disco,其他,0.461461689919709,disco / reggae / country,False,False,,0.992,2.14,False,11,1.0
+Elvis Presley - Jailhouse Rock.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,disco,其他,0.8263624037050752,disco / hiphop / reggae,False,False,,0.992,2.17,False,11,1.0
+Elvis Presley - Jailhouse Rock.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.4642791092395782,Rock / Country / Pop,True,True,,0.992,2.17,False,11,0.8
+Elvis Presley - Jailhouse Rock.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.4451378583908081,Rock / International / Pop,True,True,,0.992,2.17,False,11,1.0
+Elvis Presley - Jailhouse Rock.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.4496789441878313,Pop / Hip-Hop / International,False,False,,0.992,2.25,False,11,1.0
+Elvis Presley - Jailhouse Rock.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.324628211849392,Pop / International / Hip-Hop,False,False,,0.992,2.29,False,11,0.5499999999999999
+Europe - The Final Countdown.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.5870024530801958,rock / metal / pop,True,True,,2.282,3.61,False,17,0.8000323994245173
+Europe - The Final Countdown.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,rock,rock,0.3965337700152892,rock / metal / country,True,True,,2.282,3.62,False,17,0.8
+Europe - The Final Countdown.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.5332861920586017,metal / country / rock,False,True,,2.282,3.66,False,17,0.7677234801838677
+Europe - The Final Countdown.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.4895504206418991,Rock / Pop / Instrumental,True,True,,2.282,3.66,False,17,0.8
+Europe - The Final Countdown.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.701047375515284,Rock / Electronic / Pop,True,True,,2.282,3.66,False,17,0.8107090828389343
+Europe - The Final Countdown.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.4412787801874749,Rock / Instrumental / Pop,True,True,,2.282,3.74,False,17,0.8
+Europe - The Final Countdown.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.4280688052373015,Rock / Pop / Instrumental,True,True,,2.282,3.77,False,17,0.8
+Fleetwood Mac - Dreams.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.530294598878758,disco / rock / reggae,False,True,,1.92,9.51,False,14,1.0
+Fleetwood Mac - Dreams.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.2605734548368433,rock / blues / pop,True,True,,1.92,9.52,False,14,0.5499999999999999
+Fleetwood Mac - Dreams.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4682011198006509,blues / disco / reggae,False,False,,1.92,9.56,False,14,0.5499999999999999
+Fleetwood Mac - Dreams.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.8159967796691762,Pop / Rock / Instrumental,False,True,,1.92,9.56,False,14,1.0
+Fleetwood Mac - Dreams.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4312252357602119,Rock / Pop / Hip-Hop,True,True,,1.92,9.56,False,14,1.0
+Fleetwood Mac - Dreams.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3986689247314746,Pop / International / Hip-Hop,False,False,,1.92,9.66,False,14,0.45
+Fleetwood Mac - Dreams.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4037510748598242,Pop / Electronic / Hip-Hop,False,False,,1.92,9.68,False,14,0.45
+Freddie Mercury - Love Me Like There's No Tomorrow.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.4883897826075553,rock / country / disco,True,True,,1.71,9.52,False,15,0.65
+Freddie Mercury - Love Me Like There's No Tomorrow.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.5178956589941641,country / disco / rock,False,True,,1.71,9.53,False,15,1.0
+Freddie Mercury - Love Me Like There's No Tomorrow.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.7545511703844072,country / disco / rock,False,True,,1.71,9.58,False,15,1.0
+Freddie Mercury - Love Me Like There's No Tomorrow.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.4542046919465065,Pop / Rock / International,False,True,,1.71,9.58,False,15,1.0
+Freddie Mercury - Love Me Like There's No Tomorrow.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.5350886970758438,Rock / Pop / Folk,True,True,,1.71,9.58,False,15,1.0
+Freddie Mercury - Love Me Like There's No Tomorrow.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.3066106654527459,Pop / Rock / Electronic,False,True,,1.71,9.67,False,15,0.5499999999999999
+Freddie Mercury - Love Me Like There's No Tomorrow.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.3821634588626433,Pop / International / Experimental,False,False,,1.71,9.7,False,15,0.5499999999999999
+Guns N' Roses - Don't Cry (Original).mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.7373635102815952,rock / metal / country,True,True,,2.1,8.68,False,14,0.8191120526104704
+Guns N' Roses - Don't Cry (Original).mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,metal,其他,0.3709479455247668,metal / disco / country,False,False,,2.1,8.69,False,14,0.45
+Guns N' Roses - Don't Cry (Original).mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.736001304978849,metal / classical / country,False,False,,2.1,8.74,False,14,0.8316625207721013
+Guns N' Roses - Don't Cry (Original).mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.4437945817670238,Rock / Pop / Folk,True,True,,2.1,8.74,False,14,0.6537306112334861
+Guns N' Roses - Don't Cry (Original).mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.6573152984777573,Rock / Pop / Folk,True,True,,2.1,8.74,False,14,1.0
+Guns N' Roses - Don't Cry (Original).mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.5217943943085559,Rock / Experimental / Pop,True,True,,2.1,8.85,False,14,0.8
+Guns N' Roses - Don't Cry (Original).mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.4744921633440427,Rock / Pop / Experimental,True,True,,2.1,8.88,False,14,0.8
+Guns N' Roses - Estranged.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.2909405132988467,pop / metal / rock,False,True,,3.732,5.52,False,38,0.5499999999999999
+Guns N' Roses - Estranged.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.3345758068233611,rock / metal / country,True,True,,3.732,5.52,False,38,0.35
+Guns N' Roses - Estranged.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.6131068863352662,metal / country / rock,False,True,,3.732,5.55,False,38,0.5345533866385398
+Guns N' Roses - Estranged.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.6045843205906334,Rock / Folk / Soul-RnB,True,True,,3.732,5.55,False,38,0.8013269594014725
+Guns N' Roses - Estranged.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.68416765720517,Rock / Folk / Pop,True,True,,3.732,5.55,False,38,0.8076467817010009
+Guns N' Roses - Estranged.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.4676774999636345,Rock / Pop / Instrumental,True,True,,3.732,5.63,False,38,0.8
+Guns N' Roses - Estranged.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.4210018624663525,Rock / Pop / International,True,True,,3.732,5.65,False,38,0.45
+Guns N' Roses - November Rain.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.6606581896295901,rock / classical / country,True,True,,3.68,5.48,False,36,0.8256419405101281
+Guns N' Roses - November Rain.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,rock,rock,0.3518414162352633,rock / metal / country,True,True,,3.68,5.48,False,36,0.8
+Guns N' Roses - November Rain.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.733406608312697,metal / classical / country,False,False,,3.68,5.52,False,36,0.7804573616570457
+Guns N' Roses - November Rain.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.3259939309209585,Rock / Pop / Classical,True,True,,3.68,5.52,False,36,0.45
+Guns N' Roses - November Rain.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.7054615165994197,Rock / Pop / Electronic,True,True,,3.68,5.52,False,36,1.0
+Guns N' Roses - November Rain.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.45747274638269,Rock / Pop / Experimental,True,True,,3.68,5.59,False,36,0.8
+Guns N' Roses - November Rain.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.4912091244491557,Rock / Pop / Instrumental,True,True,,3.68,5.62,False,36,0.8
+Guns N' Roses - Sweet Child O' Mine.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,metal,其他,0.4564466174691916,metal / rock / disco,False,True,,2.435,6.08,False,21,0.65
+Guns N' Roses - Sweet Child O' Mine.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,metal,其他,0.2421346276674781,metal / country / rock,False,True,,2.435,6.09,False,21,0.45
+Guns N' Roses - Sweet Child O' Mine.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.6898642538088867,metal / classical / blues,False,False,,2.435,6.12,False,21,0.8095744295787994
+Guns N' Roses - Sweet Child O' Mine.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.6740486986769771,Rock / Pop / Instrumental,True,True,,2.435,6.12,False,21,1.0
+Guns N' Roses - Sweet Child O' Mine.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.7088190488121847,Rock / Pop / Electronic,True,True,,2.435,6.12,False,21,1.0
+Guns N' Roses - Sweet Child O' Mine.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.5011841514177844,Rock / Pop / Experimental,True,True,,2.435,6.22,False,21,0.8
+Guns N' Roses - Sweet Child O' Mine.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.6655421701890482,Rock / International / Pop,True,True,,2.435,6.25,False,21,0.8104946139356729
+Heart - Alone.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.3681184514891356,rock / classical / pop,True,True,,1.532,2.61,False,11,0.45
+Heart - Alone.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.3044606202648124,rock / country / jazz,True,True,,1.532,2.62,False,11,0.8
+Heart - Alone.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.3613552749844801,metal / classical / country,False,False,,1.532,2.65,False,11,0.4451887663506002
+Heart - Alone.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.268059992045164,Pop / Rock / Folk,False,True,,1.532,2.65,False,11,0.35
+Heart - Alone.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.3966650955379009,Rock / Pop / Folk,True,True,,1.532,2.65,False,11,0.45
+Heart - Alone.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.3160542552857198,Pop / Rock / Instrumental,False,True,,1.532,2.75,False,11,0.35
+Heart - Alone.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.3265325388997528,Pop / Rock / Instrumental,False,True,,1.532,2.77,False,11,0.8
+Iron Maiden - Hallowed Be Thy Name.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,metal,其他,0.3779426204185172,metal / classical / country,False,False,,2.996,5.17,False,28,0.3910498785644191
+Iron Maiden - Hallowed Be Thy Name.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,metal,其他,0.5247074400527799,metal / rock / classical,False,True,,2.996,5.18,False,28,1.0
+Iron Maiden - Hallowed Be Thy Name.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.8470236421007117,metal / rock / classical,False,True,,2.996,5.21,False,28,0.8366572954305154
+Iron Maiden - Hallowed Be Thy Name.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.5876247387667182,Rock / Experimental / Hip-Hop,True,True,,2.996,5.21,False,28,0.8224938808903076
+Iron Maiden - Hallowed Be Thy Name.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.6899224574057348,Rock / Experimental / Folk,True,True,,2.996,5.21,False,28,0.8193090427426956
+Iron Maiden - Hallowed Be Thy Name.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.4443875191898837,Rock / Experimental / Pop,True,True,,2.996,5.31,False,28,0.35
+Iron Maiden - Hallowed Be Thy Name.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.4596060763867717,Rock / Experimental / Pop,True,True,,2.996,5.34,False,28,0.5499999999999999
+Jimi Hendrix - All Along the Watchtower.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5328442009636132,rock / metal / classical,True,True,,1.721,2.79,False,18,0.5852873778011477
+Jimi Hendrix - All Along the Watchtower.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.3551375734288848,rock / disco / reggae,True,True,,1.721,2.8,False,18,0.65
+Jimi Hendrix - All Along the Watchtower.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.5225061371076093,metal / disco / rock,False,True,,1.721,2.86,False,18,0.6537594730767661
+Jimi Hendrix - All Along the Watchtower.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Experimental,其他,0.2651636034250259,Experimental / International / Rock,False,True,,1.721,2.86,False,18,0.35
+Jimi Hendrix - All Along the Watchtower.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.5359402388334273,Rock / Experimental / International,True,True,,1.721,2.86,False,18,1.0
+Jimi Hendrix - All Along the Watchtower.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.4235552598626755,Rock / Experimental / Pop,True,True,,1.721,2.95,False,18,0.35
+Jimi Hendrix - All Along the Watchtower.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.4059924578085502,Rock / Pop / Experimental,True,True,,1.721,2.98,False,18,0.45
+Jimi Hendrix - Purple Haze.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,rock,rock,0.8457578753078004,rock / country / metal,True,True,,1.522,2.28,False,14,1.0
+Jimi Hendrix - Purple Haze.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,metal,其他,0.6546503452706974,metal / rock / country,False,True,,1.522,2.29,False,14,1.0
+Jimi Hendrix - Purple Haze.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,metal,其他,0.866409687172788,metal / blues / rock,False,True,,1.522,2.32,False,14,0.848882770615077
+Jimi Hendrix - Purple Haze.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Rock,rock,0.6307599360209708,Rock / Pop / Jazz,True,True,,1.522,2.32,False,14,1.0
+Jimi Hendrix - Purple Haze.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,9,Rock,rock,0.8299973712754812,Rock / Pop / Electronic,True,True,,1.522,2.32,False,14,1.0
+Jimi Hendrix - Purple Haze.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,9,Rock,rock,0.6631610884342429,Rock / Instrumental / Pop,True,True,,1.522,2.38,False,14,1.0
+Jimi Hendrix - Purple Haze.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,9,Rock,rock,0.9061385222122426,Rock / Pop / International,True,True,,1.522,2.4,False,14,1.0
+John Lennon - A Day in the Life.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,classical,classical,0.5220976608782948,classical / country / rock,False,True,,2.248,3.51,False,19,0.4995227830926418
+John Lennon - A Day in the Life.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,rock,rock,0.2307083635460226,rock / classical / metal,True,True,,2.248,3.51,False,19,0.1999999999999999
+John Lennon - A Day in the Life.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,metal,其他,0.29290666168921,metal / country / rock,False,True,,2.248,3.55,False,19,0.45
+John Lennon - A Day in the Life.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.4322065949440002,Pop / Folk / Experimental,False,False,,2.248,3.55,False,19,0.8
+John Lennon - A Day in the Life.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,9,Rock,rock,0.4360412329435348,Rock / Folk / Pop,True,True,,2.248,3.55,False,19,0.8
+John Lennon - A Day in the Life.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,9,Pop,pop,0.3707195818724434,Pop / Rock / Instrumental,False,True,,2.248,3.62,False,19,0.5499999999999999
+John Lennon - A Day in the Life.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.2230850694705896,Pop / Rock / Experimental,False,True,,2.248,3.74,False,19,0.0
+John Lennon - Imagine.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,country,country,0.4111883026426437,country / classical / pop,False,False,,1.298,2.97,False,9,0.7678880843875774
+John Lennon - Imagine.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,blues,blues,0.3322895032072605,blues / jazz / country,False,False,,1.298,2.98,False,9,0.45
+John Lennon - Imagine.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,blues,blues,0.4853245719321435,blues / country / jazz,False,False,,1.298,3.01,False,9,0.65
+John Lennon - Imagine.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Classical,classical,0.25306505575233,Classical / Folk / Pop,False,False,,1.298,3.01,False,9,0.2461467456044003
+John Lennon - Imagine.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Instrumental,其他,0.2017270065844059,Instrumental / Pop / Rock,False,True,,1.298,3.01,False,9,0.35
+John Lennon - Imagine.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Folk,其他,0.3883985052009558,Folk / Instrumental / Pop,False,False,,1.298,3.13,False,9,0.8
+John Lennon - Imagine.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Instrumental,其他,0.3274652616451829,Instrumental / Pop / Folk,False,False,,1.298,3.15,False,9,0.5499999999999999
+John Lennon - Oh My Love.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.401919374987483,country / reggae / blues,False,False,,1.23,3.46,False,11,0.35
+John Lennon - Oh My Love.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3709083885963919,country / classical / blues,False,False,,1.23,3.47,False,11,0.8
+John Lennon - Oh My Love.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.7092612338559612,country / blues / jazz,False,False,,1.23,3.5,False,11,0.7825562227802642
+John Lennon - Oh My Love.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5968209068193601,Folk / Pop / Rock,False,True,,1.23,3.51,False,11,0.5020413125242624
+John Lennon - Oh My Love.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4926784932613373,Folk / Instrumental / Rock,False,True,,1.23,3.51,False,11,0.8
+John Lennon - Oh My Love.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3027360661653579,Pop / Experimental / Instrumental,False,False,,1.23,3.59,False,11,0.8
+John Lennon - Oh My Love.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.3699463638701397,Instrumental / Folk / Pop,False,False,,1.23,3.61,False,11,0.2093703236147772
+Joy Division - Love Will Tear Us Apart.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,metal,其他,0.4566635815230933,metal / rock / country,False,True,,1.493,2.16,False,14,0.4374374374374373
+Joy Division - Love Will Tear Us Apart.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,metal,其他,0.5790082320719554,metal / rock / country,False,True,,1.493,2.17,False,14,1.0
+Joy Division - Love Will Tear Us Apart.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,metal,其他,0.7669314815667099,metal / rock / country,False,True,,1.493,2.2,False,14,1.0
+Joy Division - Love Will Tear Us Apart.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Rock,rock,0.8380170909581378,Rock / Pop / Folk,True,True,,1.493,2.2,False,14,1.0
+Joy Division - Love Will Tear Us Apart.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,8,Rock,rock,0.9315386624752636,Rock / Pop / Soul-RnB,True,True,,1.493,2.2,False,14,1.0
+Joy Division - Love Will Tear Us Apart.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,8,Rock,rock,0.6159789968819529,Rock / Pop / Instrumental,True,True,,1.493,2.26,False,14,1.0
+Joy Division - Love Will Tear Us Apart.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,8,Rock,rock,0.8747319292748219,Rock / Pop / International,True,True,,1.493,2.29,False,14,1.0
+Kansas - Carry On Wayward Son.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.6808068107983777,rock / pop / reggae,True,True,,2.467,3.72,False,16,0.8189680455238754
+Kansas - Carry On Wayward Son.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,rock,rock,0.292485571472382,rock / disco / country,True,True,,2.467,3.72,False,16,0.45
+Kansas - Carry On Wayward Son.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.471322774411777,metal / disco / rock,False,True,,2.467,3.76,False,16,0.8
+Kansas - Carry On Wayward Son.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.5212866738658736,Rock / Pop / International,True,True,,2.467,3.76,False,16,0.7762246740544267
+Kansas - Carry On Wayward Son.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.7453692457466611,Rock / International / Pop,True,True,,2.467,3.76,False,16,0.8222618361600537
+Kansas - Carry On Wayward Son.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.4371563616586731,Pop / Rock / International,False,True,,2.467,3.86,False,16,0.5499999999999999
+Kansas - Carry On Wayward Son.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.4135990274248878,Pop / Rock / International,False,True,,2.467,3.89,False,16,0.35
+Kansas - Dust In The Wind.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,country,country,0.4667281055775665,country / rock / classical,False,True,,1.323,2.28,False,13,0.6658791058453684
+Kansas - Dust In The Wind.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.5285301019240471,country / rock / classical,False,True,,1.323,2.29,False,13,1.0
+Kansas - Dust In The Wind.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.8867143920989821,country / rock / blues,False,True,,1.323,2.32,False,13,1.0
+Kansas - Dust In The Wind.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Folk,其他,0.4372945174574852,Folk / International / Pop,False,False,,1.323,2.32,False,13,0.65
+Kansas - Dust In The Wind.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Folk,其他,0.4128111638128757,Folk / International / Rock,False,True,,1.323,2.32,False,13,0.65
+Kansas - Dust In The Wind.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Folk,其他,0.4142082894306665,Folk / International / Pop,False,False,,1.323,2.42,False,13,0.8
+Kansas - Dust In The Wind.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Folk,其他,0.3639270130811747,Folk / International / Pop,False,False,,1.323,2.45,False,13,0.65
+King Crimson - 21st Century Schizoid Man (2009 Stereo Mix).mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5199611360607459,rock / classical / metal,True,True,,3.401,7.66,False,23,0.7428164824032946
+King Crimson - 21st Century Schizoid Man (2009 Stereo Mix).mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.53773871707418,metal / classical / disco,False,False,,3.401,7.67,False,23,1.0
+King Crimson - 21st Century Schizoid Man (2009 Stereo Mix).mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.8749736127941861,metal / pop / disco,False,False,,3.401,7.7,False,23,1.0
+King Crimson - 21st Century Schizoid Man (2009 Stereo Mix).mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Experimental,其他,0.4674550157363012,Experimental / Rock / Pop,False,True,,3.401,7.7,False,23,0.6529931023559915
+King Crimson - 21st Century Schizoid Man (2009 Stereo Mix).mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.504468766444758,Rock / Experimental / Hip-Hop,True,True,,3.401,7.7,False,23,0.802797058687589
+King Crimson - 21st Century Schizoid Man (2009 Stereo Mix).mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.4492822604196199,Experimental / Electronic / Rock,False,True,,3.401,7.79,False,23,0.65
+King Crimson - 21st Century Schizoid Man (2009 Stereo Mix).mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Experimental,其他,0.4870479006976267,Experimental / Rock / Electronic,False,True,,3.401,7.81,False,23,0.65
+Led Zeppelin - Immigrant Song (Remaster).mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,metal,其他,0.5534074909635451,metal / rock / hiphop,False,True,,0.98,1.77,False,11,0.5527198550595721
+Led Zeppelin - Immigrant Song (Remaster).mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,metal,其他,0.4549832111807252,metal / rock / hiphop,False,True,,0.98,1.78,False,11,0.5499999999999999
+Led Zeppelin - Immigrant Song (Remaster).mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.7886093472876252,metal / disco / rock,False,True,,0.98,1.84,False,11,1.0
+Led Zeppelin - Immigrant Song (Remaster).mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.6454856572672175,Rock / Pop / Classical,True,True,,0.98,1.84,False,11,1.0
+Led Zeppelin - Immigrant Song (Remaster).mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.8317765005318566,Rock / Pop / Electronic,True,True,,0.98,1.84,False,11,1.0
+Led Zeppelin - Immigrant Song (Remaster).mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.4098634475092249,Rock / Experimental / Electronic,True,True,,0.98,1.93,False,11,0.45
+Led Zeppelin - Immigrant Song (Remaster).mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.4075019702441029,Rock / Experimental / Electronic,True,True,,0.98,1.95,False,11,1.0
+Led Zeppelin - Stairway to Heaven (Remaster).mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5439911910343417,rock / country / reggae,True,True,,3.432,5.11,False,30,0.5266614109528607
+Led Zeppelin - Stairway to Heaven (Remaster).mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3560248892626045,country / rock / classical,False,True,,3.432,5.11,False,30,0.5499999999999999
+Led Zeppelin - Stairway to Heaven (Remaster).mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5539645958581128,country / rock / classical,False,True,,3.432,5.15,False,30,0.6085372852999761
+Led Zeppelin - Stairway to Heaven (Remaster).mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4111240852038398,Folk / Rock / Pop,False,True,,3.432,5.15,False,30,0.570502496105475
+Led Zeppelin - Stairway to Heaven (Remaster).mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3918054242425308,Rock / Folk / Country,True,True,,3.432,5.15,False,30,0.4559414854610307
+Led Zeppelin - Stairway to Heaven (Remaster).mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2102241670578018,Pop / International / Rock,False,True,,3.432,5.25,False,30,0.0
+Led Zeppelin - Stairway to Heaven (Remaster).mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3433140986126204,Folk / Rock / Pop,False,True,,3.432,5.27,False,30,0.5561216813920911
+Led Zeppelin - Whole Lotta Love.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,rock,rock,0.4042444806378166,rock / jazz / reggae,True,True,,2.422,3.69,False,12,0.5625625625625625
+Led Zeppelin - Whole Lotta Love.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,hiphop,hiphop,0.3805437557461373,hiphop / reggae / metal,False,False,,2.422,3.7,False,12,0.5625625625625625
+Led Zeppelin - Whole Lotta Love.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,metal,其他,0.8560434334346935,metal / disco / blues,False,False,,2.422,3.73,False,12,1.0
+Led Zeppelin - Whole Lotta Love.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Rock,rock,0.5474494279803217,Rock / Soul-RnB / Pop,True,True,,2.422,3.73,False,12,1.0
+Led Zeppelin - Whole Lotta Love.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,9,Rock,rock,0.6906890364380569,Rock / Country / Pop,True,True,,2.422,3.73,False,12,1.0
+Led Zeppelin - Whole Lotta Love.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,9,Pop,pop,0.3803014884058063,Pop / Rock / Electronic,False,True,,2.422,3.8,False,12,0.4374374374374373
+Led Zeppelin - Whole Lotta Love.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,9,Rock,rock,0.3098145207053542,Rock / Pop / Hip-Hop,True,True,,2.422,3.82,False,12,1.0
+Little Richard - Long Tall Sally.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,jazz,jazz,0.3928313769400119,jazz / rock / reggae,False,True,,0.97,3.79,False,7,0.35
+Little Richard - Long Tall Sally.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.3338295565681531,rock / reggae / disco,True,True,,0.97,3.8,False,7,0.5499999999999999
+Little Richard - Long Tall Sally.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,disco,其他,0.3464670105697386,disco / blues / metal,False,False,,0.97,3.83,False,7,0.45
+Little Richard - Long Tall Sally.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Jazz,jazz,0.3067565571041115,Jazz / Rock / International,False,True,,0.97,3.83,False,7,0.3734245548389799
+Little Richard - Long Tall Sally.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.4359719455242157,Rock / International / Hip-Hop,True,True,,0.97,3.83,False,7,0.65
+Little Richard - Long Tall Sally.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.3241914688554331,Pop / International / Experimental,False,False,,0.97,3.94,False,7,0.65
+Little Richard - Long Tall Sally.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,International,其他,0.4540618639894532,International / Pop / Rock,False,True,,0.97,3.97,False,7,0.65
+Lynyrd Skynyrd - Free Bird.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.3249214023351669,pop / metal / rock,False,True,,3.899,6.54,False,35,0.35
+Lynyrd Skynyrd - Free Bird.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.2978827995542817,country / rock / metal,False,True,,3.899,6.55,False,35,0.35
+Lynyrd Skynyrd - Free Bird.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.3946440989821397,country / metal / rock,False,True,,3.899,6.58,False,35,0.5588663978321943
+Lynyrd Skynyrd - Free Bird.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.5010394617915154,Rock / Country / Instrumental,True,True,,3.899,6.58,False,35,0.8
+Lynyrd Skynyrd - Free Bird.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.777334622905761,Rock / Instrumental / Country,True,True,,3.899,6.59,False,35,0.8225016610051183
+Lynyrd Skynyrd - Free Bird.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.4615820744204865,Rock / Experimental / International,True,True,,3.899,6.67,False,35,0.8
+Lynyrd Skynyrd - Free Bird.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.6339489894971551,Rock / Pop / Folk,True,True,,3.899,6.7,False,35,0.8
+Lynyrd Skynyrd - Sweet Home Alabama.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,rock,rock,0.5797558888434116,rock / country / classical,True,True,,2.053,61.8,False,24,0.5666749588182964
+Lynyrd Skynyrd - Sweet Home Alabama.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,country,country,0.33989195688063,country / rock / metal,False,True,,2.053,61.8,False,24,0.45
+Lynyrd Skynyrd - Sweet Home Alabama.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,country,country,0.4361097185783205,country / metal / disco,False,False,,2.053,61.86,False,24,0.65
+Lynyrd Skynyrd - Sweet Home Alabama.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Rock,rock,0.3098122522234917,Rock / Pop / Folk,True,True,,2.053,61.86,False,24,0.45
+Lynyrd Skynyrd - Sweet Home Alabama.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,9,Rock,rock,0.6275283753871918,Rock / Pop / Folk,True,True,,2.053,61.86,False,24,1.0
+Lynyrd Skynyrd - Sweet Home Alabama.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,9,Rock,rock,0.4390778003312127,Rock / Pop / Experimental,True,True,,2.053,61.94,False,24,0.45
+Lynyrd Skynyrd - Sweet Home Alabama.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,9,Rock,rock,0.3508486021504701,Rock / Pop / Experimental,True,True,,2.053,61.99,False,24,0.8
+"Michael Monroe - Dead, Jail or Rock & Roll.mp3",rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,metal,其他,0.872705430978239,metal / rock / country,False,True,,1.934,64.37,False,20,1.0
+"Michael Monroe - Dead, Jail or Rock & Roll.mp3",rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.504030569962002,metal / country / rock,False,True,,1.934,64.38,False,20,1.0
+"Michael Monroe - Dead, Jail or Rock & Roll.mp3",rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.9609247662637254,metal / rock / country,False,True,,1.934,64.41,False,20,1.0
+"Michael Monroe - Dead, Jail or Rock & Roll.mp3",rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.9648497603303008,Rock / Pop / Country,True,True,,1.934,64.41,False,20,1.0
+"Michael Monroe - Dead, Jail or Rock & Roll.mp3",rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.9611710252469116,Rock / Pop / Country,True,True,,1.934,64.41,False,20,1.0
+"Michael Monroe - Dead, Jail or Rock & Roll.mp3",rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.6977133829143233,Rock / Pop / Experimental,True,True,,1.934,64.5,False,20,1.0
+"Michael Monroe - Dead, Jail or Rock & Roll.mp3",rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.9230057131647964,Rock / Pop / Experimental,True,True,,1.934,64.53,False,20,1.0
+Motörhead - Ace of Spades.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,metal,其他,0.9917484469111388,metal / country / pop,False,False,,1.341,65.33,False,10,1.0
+Motörhead - Ace of Spades.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,metal,其他,0.6461404058587562,metal / hiphop / rock,False,True,,1.341,65.34,False,10,1.0
+Motörhead - Ace of Spades.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.9999027646854484,metal / hiphop / rock,False,True,,1.341,65.37,False,10,1.0
+Motörhead - Ace of Spades.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.8826742850845886,Rock / Jazz / Pop,True,True,,1.341,65.37,False,10,1.0
+Motörhead - Ace of Spades.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.9773186292100896,Rock / Electronic / Pop,True,True,,1.341,65.37,False,10,1.0000000000000002
+Motörhead - Ace of Spades.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.6315530964905554,Rock / Pop / Experimental,True,True,,1.341,65.48,False,10,1.0
+Motörhead - Ace of Spades.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.9438328973023392,Rock / Pop / Experimental,True,True,,1.341,65.5,False,10,1.0
+Mötley Crüe - Home Sweet Home.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,metal,其他,0.4116521522300203,metal / rock / jazz,False,True,,1.52,2.85,False,17,0.8
+Mötley Crüe - Home Sweet Home.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,rock,rock,0.2924422401231889,rock / classical / metal,True,True,,1.52,2.86,False,17,0.35
+Mötley Crüe - Home Sweet Home.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,rock,rock,0.2806073693247163,rock / metal / classical,True,True,,1.52,2.89,False,17,0.3497449666291687
+Mötley Crüe - Home Sweet Home.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.5093614533543587,Rock / Pop / Folk,True,True,,1.52,2.89,False,17,0.8
+Mötley Crüe - Home Sweet Home.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.64804308116436,Rock / Pop / Instrumental,True,True,,1.52,2.89,False,17,1.0
+Mötley Crüe - Home Sweet Home.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.4134791633244584,Rock / Pop / Instrumental,True,True,,1.52,2.96,False,17,0.8
+Mötley Crüe - Home Sweet Home.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.41908760741249,Rock / Pop / Instrumental,True,True,,1.52,2.99,False,17,0.8
+Nirvana - Come As You Are.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,metal,其他,0.7729989901263615,metal / classical / blues,False,False,,1.395,3.18,False,13,0.8342124627706504
+Nirvana - Come As You Are.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.4971602861707014,metal / rock / country,False,True,,1.395,3.18,False,13,0.8
+Nirvana - Come As You Are.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.7854341005414697,metal / country / rock,False,True,,1.395,3.22,False,13,0.7955515646924505
+Nirvana - Come As You Are.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.8954961371428479,Rock / Experimental / Instrumental,True,True,,1.395,3.22,False,13,1.0
+Nirvana - Come As You Are.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.8915771764889269,Rock / Experimental / Instrumental,True,True,,1.395,3.22,False,13,1.0
+Nirvana - Come As You Are.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.5477219263218498,Rock / Pop / Instrumental,True,True,,1.395,3.28,False,13,0.8
+Nirvana - Come As You Are.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.746899504169875,Rock / Pop / Instrumental,True,True,,1.395,3.31,False,13,0.8259258567840326
+Nirvana - Love Buzz.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,metal,其他,0.7493072084889211,metal / jazz / rock,False,True,,1.366,2.94,False,15,0.8313514656440698
+Nirvana - Love Buzz.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.5690449160576466,metal / hiphop / blues,False,False,,1.366,2.95,False,15,0.8
+Nirvana - Love Buzz.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.8406858127314089,metal / blues / hiphop,False,False,,1.366,2.98,False,15,0.8457144160493363
+Nirvana - Love Buzz.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.8563022436814947,Rock / Pop / Experimental,True,True,,1.366,2.98,False,15,0.8458057709999729
+Nirvana - Love Buzz.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.9106560370745392,Rock / Pop / Jazz,True,True,,1.366,2.98,False,15,1.0
+Nirvana - Love Buzz.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.5684136489745326,Rock / Electronic / Pop,True,True,,1.366,3.04,False,15,0.8
+Nirvana - Love Buzz.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.803750888890716,Rock / Pop / Hip-Hop,True,True,,1.366,3.06,False,15,1.0
+Nirvana - Smells Like Teen Spirit.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,metal,其他,0.78273086401956,metal / rock / jazz,False,True,,1.897,3.9,False,9,0.8269781169981849
+Nirvana - Smells Like Teen Spirit.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,metal,其他,0.4624537280371364,metal / rock / hiphop,False,True,,1.897,3.91,False,9,0.8
+Nirvana - Smells Like Teen Spirit.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.8271745774959094,metal / disco / blues,False,False,,1.897,3.94,False,9,1.0
+Nirvana - Smells Like Teen Spirit.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.8935540605464659,Rock / Pop / Experimental,True,True,,1.897,3.94,False,9,1.0
+Nirvana - Smells Like Teen Spirit.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.8776694557513046,Rock / Pop / Experimental,True,True,,1.897,3.94,False,9,1.0
+Nirvana - Smells Like Teen Spirit.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.5689433423185258,Rock / Pop / Experimental,True,True,,1.897,4.02,False,9,1.0
+Nirvana - Smells Like Teen Spirit.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.6770249395650044,Rock / Pop / Experimental,True,True,,1.897,4.04,False,9,0.8183382640088169
+Oasis - Wonderwall.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.5326531808871279,rock / country / pop,True,True,,1.643,3.3,False,12,0.5726257499844019
+Oasis - Wonderwall.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.5237092738049154,country / rock / metal,False,True,,1.643,3.31,False,12,0.5499999999999999
+Oasis - Wonderwall.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.5698319002087505,country / metal / rock,False,True,,1.643,3.34,False,12,0.8
+Oasis - Wonderwall.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.2827366687357425,Pop / Country / Rock,False,True,,1.643,3.34,False,12,0.0
+Oasis - Wonderwall.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.4449308454990386,Rock / Pop / Folk,True,True,,1.643,3.34,False,12,0.8
+Oasis - Wonderwall.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.4019256801922533,Rock / Pop / Instrumental,True,True,,1.643,3.41,False,12,0.8
+Oasis - Wonderwall.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.4781547233665918,Pop / Rock / International,False,True,,1.643,3.44,False,12,0.5499999999999999
+Patti Smith - Smells Like Teen Spirit.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,country,country,0.5474489365355907,country / reggae / jazz,False,False,,2.497,4.44,False,28,0.8
+Patti Smith - Smells Like Teen Spirit.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,reggae,其他,0.2339428118576385,reggae / disco / pop,False,False,,2.497,4.45,False,28,0.35
+Patti Smith - Smells Like Teen Spirit.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,disco,其他,0.3836355612619799,disco / blues / jazz,False,False,,2.497,4.48,False,28,0.3531344427197138
+Patti Smith - Smells Like Teen Spirit.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,International,其他,0.3032681211899558,International / Pop / Folk,False,False,,2.497,4.48,False,28,0.450063476092067
+Patti Smith - Smells Like Teen Spirit.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,9,International,其他,0.2709256947040557,International / Hip-Hop / Pop,False,False,,2.497,4.48,False,28,0.45
+Patti Smith - Smells Like Teen Spirit.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,9,Hip-Hop,hiphop,0.4365849528743534,Hip-Hop / Pop / Experimental,False,False,,2.497,4.54,False,28,0.8
+Patti Smith - Smells Like Teen Spirit.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,9,Pop,pop,0.2180185134922579,Pop / Hip-Hop / International,False,False,,2.497,4.56,False,28,0.45
+Pearl Jam - Alive.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,metal,其他,0.4933058135006366,metal / rock / jazz,False,True,,2.049,4.11,False,25,0.8001042304825259
+Pearl Jam - Alive.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,metal,其他,0.3407387229696391,metal / rock / jazz,False,True,,2.049,4.12,False,25,0.35
+Pearl Jam - Alive.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.573646713922427,metal / rock / country,False,True,,2.049,4.15,False,25,0.8051198790241716
+Pearl Jam - Alive.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.8050966860034854,Rock / Pop / Instrumental,True,True,,2.049,4.15,False,25,1.0
+Pearl Jam - Alive.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.8101741857341286,Rock / Electronic / Instrumental,True,True,,2.049,4.15,False,25,1.0
+Pearl Jam - Alive.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.538193391282353,Rock / Instrumental / Pop,True,True,,2.049,4.22,False,25,0.8
+Pearl Jam - Alive.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.6486043126253112,Rock / Pop / Experimental,True,True,,2.049,4.25,False,25,1.0
+Pearl Jam - Black.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.4929173558950424,rock / reggae / jazz,True,True,,2.115,3.96,False,23,1.0
+Pearl Jam - Black.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.3499773083802511,rock / classical / country,True,True,,2.115,3.97,False,23,0.8
+Pearl Jam - Black.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,classical,classical,0.4041755032887413,classical / rock / metal,False,True,,2.115,4.0,False,23,0.2628796266820952
+Pearl Jam - Black.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.3166809035115875,Rock / Folk / Pop,True,True,,2.115,4.0,False,23,0.45
+Pearl Jam - Black.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.7282033146385212,Rock / Old-Time / Historic / Experimental,True,True,,2.115,4.0,False,23,0.8145721667265547
+Pearl Jam - Black.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.4496091468828289,Rock / Experimental / Instrumental,True,True,,2.115,4.08,False,23,0.8
+Pearl Jam - Black.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.3350161428981035,Rock / Pop / Experimental,True,True,,2.115,4.11,False,23,0.8
+Pink Floyd - Comfortably Numb.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.7199212506119494,rock / country / pop,True,True,,2.436,4.43,False,26,0.8237680991318257
+Pink Floyd - Comfortably Numb.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.3021787088611883,country / metal / rock,False,True,,2.436,4.44,False,26,0.35
+Pink Floyd - Comfortably Numb.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.4684187160291265,country / metal / rock,False,True,,2.436,4.46,False,26,0.4171815371000189
+Pink Floyd - Comfortably Numb.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.5155636280512417,Rock / Instrumental / Pop,True,True,,2.436,4.46,False,26,0.8007563872979158
+Pink Floyd - Comfortably Numb.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.736614099149627,Rock / Folk / Pop,True,True,,2.436,4.46,False,26,1.0
+Pink Floyd - Comfortably Numb.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Instrumental,其他,0.317472892878167,Instrumental / Rock / Pop,False,True,,2.436,4.54,False,26,0.1999999999999999
+Pink Floyd - Comfortably Numb.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.4231961269604677,Rock / Instrumental / Pop,True,True,,2.436,4.57,False,26,0.45
+Pink Floyd - Mother.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4663425041667349,rock / country / reggae,True,True,,2.077,4.03,False,23,0.4430084766185544
+Pink Floyd - Mother.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.3975139067589197,jazz / country / rock,False,True,,2.077,4.03,False,23,0.45
+Pink Floyd - Mother.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.3907405801071549,country / blues / jazz,False,False,,2.077,4.06,False,23,0.5499999999999999
+Pink Floyd - Mother.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3886631585657596,Pop / Folk / Instrumental,False,False,,2.077,4.06,False,23,0.45
+Pink Floyd - Mother.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4491521134972572,Rock / Folk / Instrumental,True,True,,2.077,4.06,False,23,0.8
+Pink Floyd - Mother.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3676139249713234,Pop / Rock / Experimental,False,True,,2.077,4.13,False,23,0.8
+Pink Floyd - Mother.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2405913084627382,Pop / Instrumental / Rock,False,True,,2.077,4.15,False,23,0.45
+Pink Floyd - Time.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,9,rock,rock,0.586375551258192,rock / pop / metal,True,True,,2.578,4.23,False,27,0.5844951445444575
+Pink Floyd - Time.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,9,rock,rock,0.2905037917717888,rock / metal / country,True,True,,2.578,4.24,False,27,0.8
+Pink Floyd - Time.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,9,blues,blues,0.384992599891303,blues / metal / hiphop,False,False,,2.578,4.26,False,27,0.35
+Pink Floyd - Time.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,9,Pop,pop,0.265226200222969,Pop / Experimental / Instrumental,False,False,,2.578,4.26,False,27,0.45
+Pink Floyd - Time.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,9,Rock,rock,0.4557769156992435,Rock / Experimental / Electronic,True,True,,2.578,4.26,False,27,0.8
+Pink Floyd - Time.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,9,Rock,rock,0.3756908095798122,Rock / Experimental / Instrumental,True,True,,2.578,4.32,False,27,0.8
+Pink Floyd - Time.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,9,Experimental,其他,0.3594169846374054,Experimental / Rock / Pop,False,True,,2.578,4.34,False,27,0.5645810473720008
+Pink Floyd - Wish You Were Here.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.4753301808368798,rock / country / jazz,True,True,,2.055,4.06,False,19,0.3623118618965169
+Pink Floyd - Wish You Were Here.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.5501973702416593,country / rock / metal,False,True,,2.055,4.07,False,19,0.8
+Pink Floyd - Wish You Were Here.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.595375908339883,country / metal / blues,False,False,,2.055,4.1,False,19,0.8046207111304176
+Pink Floyd - Wish You Were Here.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.4905196045544199,Rock / Spoken / Pop,True,True,,2.055,4.1,False,19,0.7917702410233258
+Pink Floyd - Wish You Were Here.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.6939969236946977,Rock / Experimental / Folk,True,True,,2.055,4.1,False,19,0.8123143617206076
+Pink Floyd - Wish You Were Here.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.253109900474156,Rock / Pop / Experimental,True,True,,2.055,4.17,False,19,0.45
+Pink Floyd - Wish You Were Here.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Folk,其他,0.2356696048119874,Folk / Rock / Pop,False,True,,2.055,4.2,False,19,0.35
+Queen - Bohemian Rhapsody.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,metal,其他,0.223779441249695,metal / reggae / rock,False,True,,2.203,3.74,False,24,0.4417650231989108
+Queen - Bohemian Rhapsody.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,metal,其他,0.3188743082907643,metal / hiphop / disco,False,False,,2.203,3.75,False,24,0.45
+Queen - Bohemian Rhapsody.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.5794152147875024,metal / hiphop / disco,False,False,,2.203,3.78,False,24,0.5212862149510202
+Queen - Bohemian Rhapsody.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.5267034595679803,Rock / International / Folk,True,True,,2.203,3.78,False,24,0.5018031355470925
+Queen - Bohemian Rhapsody.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.5942686019076159,Rock / Hip-Hop / International,True,True,,2.203,3.78,False,24,0.820877729594004
+Queen - Bohemian Rhapsody.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.4233043646005537,Pop / Rock / Experimental,False,True,,2.203,3.86,False,24,0.5499999999999999
+Queen - Bohemian Rhapsody.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.3945647656126933,Rock / Pop / International,True,True,,2.203,3.88,False,24,0.45
+Queen - Don't Stop Me Now.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,country,country,0.4129806816577911,country / metal / rock,False,True,,1.333,3.11,False,14,0.5499999999999999
+Queen - Don't Stop Me Now.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,disco,其他,0.4447042693768227,disco / country / rock,False,True,,1.333,3.11,False,14,0.8
+Queen - Don't Stop Me Now.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,disco,其他,0.4477037576513469,disco / country / metal,False,False,,1.333,3.14,False,14,0.4044727946830417
+Queen - Don't Stop Me Now.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.6141664270403724,Rock / Folk / Pop,True,True,,1.333,3.14,False,14,0.8145039422906177
+Queen - Don't Stop Me Now.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.7172791676046012,Rock / Folk / Pop,True,True,,1.333,3.14,False,14,0.8164810239143632
+Queen - Don't Stop Me Now.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.4123719140377075,Rock / Pop / Hip-Hop,True,True,,1.333,3.21,False,14,0.45
+Queen - Don't Stop Me Now.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.3383996088440827,Pop / Rock / International,False,True,,1.333,3.23,False,14,0.1999999999999999
+Queen - We Will Rock You.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,hiphop,hiphop,0.4540859543430098,hiphop / classical / country,False,False,,0.784,1.92,False,8,0.5640301400612971
+Queen - We Will Rock You.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,hiphop,hiphop,0.3547103474799122,hiphop / country / rock,False,True,,0.784,1.93,False,8,0.5499999999999999
+Queen - We Will Rock You.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,hiphop,hiphop,0.4332595752555266,hiphop / country / metal,False,False,,0.784,1.96,False,8,0.5448169247137882
+Queen - We Will Rock You.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Classical,classical,0.2588606502367156,Classical / Experimental / Rock,False,True,,0.784,1.96,False,8,0.5499999999999999
+Queen - We Will Rock You.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.3787929534912109,Rock / Experimental / Hip-Hop,True,True,,0.784,1.96,False,8,0.8
+Queen - We Will Rock You.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,International,其他,0.2626932728482115,International / Electronic / Pop,False,False,,0.784,2.05,False,8,0.45
+Queen - We Will Rock You.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Electronic,其他,0.2189198984112008,Electronic / Pop / Rock,False,True,,0.784,2.09,False,8,0.1999999999999999
+R.E.M. - Losing My Religion.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.8757113371216271,rock / country / reggae,True,True,,1.966,2.77,False,17,1.0
+R.E.M. - Losing My Religion.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.5136657046989037,rock / country / disco,True,True,,1.966,2.78,False,17,0.65
+R.E.M. - Losing My Religion.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,rock,rock,0.533178138513997,rock / country / blues,True,True,,1.966,2.83,False,17,1.0
+R.E.M. - Losing My Religion.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.3721211478114128,Pop / Folk / Rock,False,True,,1.966,2.83,False,17,0.65
+R.E.M. - Losing My Religion.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.5550671130418777,Rock / Pop / Folk,True,True,,1.966,2.83,False,17,1.0
+R.E.M. - Losing My Religion.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.51436381561813,Pop / Rock / International,False,True,,1.966,2.92,False,17,1.0
+R.E.M. - Losing My Religion.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.4580211216272658,Pop / Rock / Folk,False,True,,1.966,2.96,False,17,0.8
+Radiohead - Karma Police.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.5213229402899742,rock / country / classical,True,True,,1.892,3.0,False,16,0.8
+Radiohead - Karma Police.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.5317664330219336,rock / country / pop,True,True,,1.892,3.01,False,16,1.0
+Radiohead - Karma Police.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.5071673926689592,country / metal / rock,False,True,,1.892,3.04,False,16,0.5842810844409447
+Radiohead - Karma Police.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.2843112893402576,Pop / Rock / Folk,False,True,,1.892,3.04,False,16,0.35
+Radiohead - Karma Police.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.6457024425268173,Rock / Folk / Pop,True,True,,1.892,3.04,False,16,1.0
+Radiohead - Karma Police.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.370564019625806,Rock / Pop / Experimental,True,True,,1.892,3.14,False,16,0.8
+Radiohead - Karma Police.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.3781519683560064,Rock / Pop / Electronic,True,True,,1.892,3.16,False,16,0.45
+Radiohead - No Surprises.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,country,country,0.707052129413903,country / reggae / rock,False,True,,1.632,10.6,False,14,0.8063051527607987
+Radiohead - No Surprises.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.5416613723154612,country / jazz / classical,False,False,,1.632,10.6,False,14,0.8
+Radiohead - No Surprises.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.8606210472789934,country / jazz / blues,False,False,,1.632,10.64,False,14,0.8396955722982218
+Radiohead - No Surprises.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.666911014154317,Pop / Rock / Folk,False,True,,1.632,10.64,False,14,0.8154587040373649
+Radiohead - No Surprises.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Pop,pop,0.3616026476025581,Pop / Rock / Folk,False,True,,1.632,10.64,False,14,0.8
+Radiohead - No Surprises.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.5501387425866264,Pop / Rock / Instrumental,False,True,,1.632,10.74,False,14,0.8
+Radiohead - No Surprises.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.504633623861465,Pop / Instrumental / Electronic,False,False,,1.632,10.77,False,14,0.8
+Radiohead - Paranoid Android.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,rock,rock,0.2966062208928633,rock / metal / disco,True,True,,2.662,3.99,False,23,0.0
+Radiohead - Paranoid Android.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,rock,rock,0.3104138854330544,rock / country / pop,True,True,,2.662,3.99,False,23,0.45
+Radiohead - Paranoid Android.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,metal,其他,0.5076806098478219,metal / country / jazz,False,False,,2.662,4.03,False,23,0.5200316060196297
+Radiohead - Paranoid Android.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Rock,rock,0.4405405040852019,Rock / Pop / Folk,True,True,,2.662,4.03,False,23,0.4654032128704606
+Radiohead - Paranoid Android.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,8,Rock,rock,0.6306594168446906,Rock / International / Pop,True,True,,2.662,4.03,False,23,0.8224330780542994
+Radiohead - Paranoid Android.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,8,Rock,rock,0.3853450083227562,Rock / Pop / International,True,True,,2.662,4.08,False,23,0.45
+Radiohead - Paranoid Android.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,8,Rock,rock,0.5252647629430861,Rock / Pop / Electronic,True,True,,2.662,4.11,False,23,0.8027677012845993
+Rush - Tears.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,pop,pop,0.8157142573348938,pop / country / rock,False,True,,1.465,14.64,False,13,1.0
+Rush - Tears.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,country,country,0.4196744548994944,country / classical / jazz,False,False,,1.465,14.64,False,13,0.45
+Rush - Tears.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,country,country,0.5112783194568191,country / classical / disco,False,False,,1.465,14.67,False,13,0.4828673933530784
+Rush - Tears.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Folk,其他,0.3872615158557891,Folk / Pop / Instrumental,False,False,,1.465,14.67,False,13,0.8
+Rush - Tears.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Folk,其他,0.3740572057664394,Folk / Rock / Pop,False,True,,1.465,14.67,False,13,0.5499999999999999
+Rush - Tears.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Folk,其他,0.3955904134031033,Folk / Instrumental / Pop,False,False,,1.465,14.77,False,13,0.45
+Rush - Tears.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Folk,其他,0.4722152793966024,Folk / Pop / Instrumental,False,False,,1.465,14.8,False,13,1.0
+Rush - The Spirit Of Radio.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,metal,其他,0.7812420100774051,metal / rock / pop,False,True,,2.007,5.9,False,13,1.0
+Rush - The Spirit Of Radio.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,metal,其他,0.3255688518938606,metal / disco / rock,False,True,,2.007,5.91,False,13,0.35
+Rush - The Spirit Of Radio.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.7724433374339325,metal / rock / disco,False,True,,2.007,5.96,False,13,1.0
+Rush - The Spirit Of Radio.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.7048344687474069,Rock / Pop / Instrumental,True,True,,2.007,5.96,False,13,0.8097823596023344
+Rush - The Spirit Of Radio.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.9079398132393744,Rock / Pop / Electronic,True,True,,2.007,5.96,False,13,1.0
+Rush - The Spirit Of Radio.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.5575186117290614,Rock / Pop / Instrumental,True,True,,2.007,6.05,False,13,1.0
+Rush - The Spirit Of Radio.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.4517584281759595,Rock / Pop / Experimental,True,True,,2.007,6.07,False,13,0.35
+Rush - Tom Sawyer.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4402185752987861,rock / metal / disco,True,True,,1.706,2.97,False,20,0.1999999999999999
+Rush - Tom Sawyer.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.4860599917237909,metal / disco / rock,False,True,,1.706,2.98,False,20,0.8
+Rush - Tom Sawyer.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.8123518074176762,metal / country / reggae,False,False,,1.706,3.01,False,20,0.8424402106908944
+Rush - Tom Sawyer.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.7326099933675141,Rock / Electronic / Hip-Hop,True,True,,1.706,3.01,False,20,0.8122294605211634
+Rush - Tom Sawyer.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.7527047214907856,Rock / Hip-Hop / Pop,True,True,,1.706,3.01,False,20,0.8206530205937177
+Rush - Tom Sawyer.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.5313477138173335,Rock / Experimental / Pop,True,True,,1.706,3.08,False,20,0.8
+Rush - Tom Sawyer.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.5451628934829059,Rock / Pop / Hip-Hop,True,True,,1.706,3.1,False,20,0.8
+Scorpions - You and I.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.7854961703525232,rock / metal / classical,True,True,,2.567,3.78,False,20,1.0
+Scorpions - You and I.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,metal,其他,0.4378683076955314,metal / country / rock,False,True,,2.567,3.79,False,20,0.65
+Scorpions - You and I.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.6216346734668483,metal / country / rock,False,True,,2.567,3.82,False,20,0.65
+Scorpions - You and I.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.4598816022276878,Rock / Pop / Folk,True,True,,2.567,3.82,False,20,0.1999999999999999
+Scorpions - You and I.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.7717768394577793,Rock / Pop / Electronic,True,True,,2.567,3.82,False,20,1.0
+Scorpions - You and I.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.6216860312767701,Rock / Pop / International,True,True,,2.567,3.92,False,20,1.0
+Scorpions - You and I.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.7504498411646461,Rock / Pop / International,True,True,,2.567,3.95,False,20,1.0
+Soundgarden - Black Hole Sun.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,metal,其他,0.6293241620063782,metal / country / rock,False,True,,2.192,7.74,False,17,0.8
+Soundgarden - Black Hole Sun.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,metal,其他,0.4806380289846854,metal / disco / rock,False,True,,2.192,7.75,False,17,0.8
+Soundgarden - Black Hole Sun.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.8519446724874703,metal / classical / country,False,False,,2.192,7.78,False,17,0.850749706681238
+Soundgarden - Black Hole Sun.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.6149332558472056,Rock / Pop / Instrumental,True,True,,2.192,7.78,False,17,0.808682011019646
+Soundgarden - Black Hole Sun.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.7787368571399456,Rock / Experimental / Folk,True,True,,2.192,7.78,False,17,0.8203622157590842
+Soundgarden - Black Hole Sun.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.5140951261552278,Rock / Pop / Experimental,True,True,,2.192,7.87,False,17,0.8
+Soundgarden - Black Hole Sun.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.6810404653929472,Rock / Pop / Folk,True,True,,2.192,7.9,False,17,0.8164162731569795
+Steely Dan - Peg.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.9047386056715688,disco / reggae / rock,False,True,,1.658,5.0,False,15,1.0
+Steely Dan - Peg.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,disco,其他,0.5288008297464188,disco / country / reggae,False,False,,1.658,5.01,False,15,0.8
+Steely Dan - Peg.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.7516570908067653,disco / country / reggae,False,False,,1.658,5.04,False,15,0.7849520200557367
+Steely Dan - Peg.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Soul-RnB,其他,0.4347471701764005,Soul-RnB / Pop / Country,False,False,,1.658,5.04,False,15,0.4594038128549466
+Steely Dan - Peg.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Soul-RnB,其他,0.286336512863636,Soul-RnB / Rock / Electronic,False,True,,1.658,5.04,False,15,0.8
+Steely Dan - Peg.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3393224455705368,Pop / International / Rock,False,True,,1.658,5.13,False,15,0.65
+Steely Dan - Peg.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3112613516856002,Pop / International / Hip-Hop,False,False,,1.658,5.15,False,15,0.8
+Survivor - Eye of the Tiger.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.3746484450995921,disco / rock / country,False,True,,1.613,3.36,False,16,0.5499999999999999
+Survivor - Eye of the Tiger.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.4294581300411496,jazz / disco / rock,False,True,,1.613,3.37,False,16,0.45
+Survivor - Eye of the Tiger.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.537975912857699,disco / jazz / rock,False,True,,1.613,3.4,False,16,0.8070744372852492
+Survivor - Eye of the Tiger.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.4059119323374109,Rock / Blues / Pop,True,True,,1.613,3.4,False,16,0.5452410826675547
+Survivor - Eye of the Tiger.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3886555537581443,Rock / Soul-RnB / Pop,True,True,,1.613,3.4,False,16,0.65
+Survivor - Eye of the Tiger.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3942067116266396,Pop / International / Electronic,False,False,,1.613,3.47,False,16,0.45
+Survivor - Eye of the Tiger.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.4010818132325002,International / Pop / Rock,False,True,,1.613,3.49,False,16,0.8
+Tesla - Love Song (Live At The Trocadero _ 1990).mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.8061325104569039,rock / metal / country,True,True,,4.031,6.03,False,33,1.0
+Tesla - Love Song (Live At The Trocadero _ 1990).mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.3877843784597636,rock / metal / country,True,True,,4.031,6.04,False,33,0.1999999999999999
+Tesla - Love Song (Live At The Trocadero _ 1990).mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.8190609552996926,metal / rock / classical,False,True,,4.031,6.07,False,33,0.8419731742710596
+Tesla - Love Song (Live At The Trocadero _ 1990).mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.4284721732139587,Rock / Folk / Pop,True,True,,4.031,6.07,False,33,0.8
+Tesla - Love Song (Live At The Trocadero _ 1990).mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.6431388109922409,Rock / Folk / Pop,True,True,,4.031,6.07,False,33,1.0
+Tesla - Love Song (Live At The Trocadero _ 1990).mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.560703681103818,Experimental / Rock / Folk,False,True,,4.031,6.14,False,33,0.8
+Tesla - Love Song (Live At The Trocadero _ 1990).mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.454710442128092,Rock / Pop / Experimental,True,True,,4.031,6.17,False,33,0.8
+The Animals - House of the Rising Sun.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.7311637363674875,rock / country / jazz,True,True,,1.898,6.41,False,18,0.831845515665143
+The Animals - House of the Rising Sun.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4861151909482026,country / rock / jazz,False,True,,1.898,6.42,False,18,0.5499999999999999
+The Animals - House of the Rising Sun.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6945123976654256,country / rock / jazz,False,True,,1.898,6.45,False,18,1.0
+The Animals - House of the Rising Sun.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.3311527746028154,Rock / Folk / Pop,True,True,,1.898,6.45,False,18,0.4491940851418684
+The Animals - House of the Rising Sun.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.5939684092998504,Rock / Folk / Instrumental,True,True,,1.898,6.45,False,18,0.8
+The Animals - House of the Rising Sun.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.5620649811725381,Rock / Pop / International,True,True,,1.898,6.54,False,18,0.8
+The Animals - House of the Rising Sun.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.4263359181698462,Rock / Pop / Instrumental,True,True,,1.898,6.57,False,18,0.8
+The Beach Boys - Good Vibrations.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.4930111809469675,rock / reggae / hiphop,True,True,,1.407,5.47,False,12,0.456015418532961
+The Beach Boys - Good Vibrations.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.301487276401598,rock / blues / metal,True,True,,1.407,5.48,False,12,0.8
+The Beach Boys - Good Vibrations.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,blues,blues,0.5058402500728478,blues / metal / country,False,False,,1.407,5.53,False,12,0.5607454986809148
+The Beach Boys - Good Vibrations.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Folk,其他,0.2845834039151668,Folk / Pop / Rock,False,True,,1.407,5.53,False,12,0.5499999999999999
+The Beach Boys - Good Vibrations.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.2779607698321342,Rock / Folk / Pop,True,True,,1.407,5.53,False,12,0.45
+The Beach Boys - Good Vibrations.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Pop,pop,0.4516776223785894,Pop / Rock / Experimental,False,True,,1.407,5.64,False,12,1.0
+The Beach Boys - Good Vibrations.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.3026481313272751,Rock / Pop / International,True,True,,1.407,5.66,False,12,0.8
+The Beatles - Here Comes The Sun (Remastered).mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5629963107401068,rock / disco / country,True,True,,1.26,5.31,False,13,0.6828406420774966
+The Beatles - Here Comes The Sun (Remastered).mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4857776048012434,country / rock / disco,False,True,,1.26,5.32,False,13,0.5499999999999999
+The Beatles - Here Comes The Sun (Remastered).mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6981708158373217,country / metal / rock,False,True,,1.26,5.35,False,13,1.0
+The Beatles - Here Comes The Sun (Remastered).mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2872658001587091,Pop / Instrumental / Folk,False,False,,1.26,5.35,False,13,0.3467117195241639
+The Beatles - Here Comes The Sun (Remastered).mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4606400221586227,Rock / Folk / Hip-Hop,True,True,,1.26,5.35,False,13,0.8
+The Beatles - Here Comes The Sun (Remastered).mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.3166786386209924,Rock / Pop / International,True,True,,1.26,5.44,False,13,0.45
+The Beatles - Here Comes The Sun (Remastered).mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2502836385295652,Pop / Folk / International,False,False,,1.26,5.46,False,13,0.8
+The Beatles - Let It Be (Remastered).mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5974823140802943,country / rock / classical,False,True,,1.695,2.65,False,17,0.5571934245040451
+The Beatles - Let It Be (Remastered).mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.2501567939157993,rock / country / disco,True,True,,1.695,2.65,False,17,0.45
+The Beatles - Let It Be (Remastered).mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,rock,rock,0.2894015849223786,rock / classical / disco,True,True,,1.695,2.69,False,17,0.4155598971819511
+The Beatles - Let It Be (Remastered).mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.232462958047424,International / Pop / Classical,False,False,,1.695,2.69,False,17,0.4480878797090593
+The Beatles - Let It Be (Remastered).mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3075826197862625,Rock / Pop / Classical,True,True,,1.695,2.69,False,17,0.8
+The Beatles - Let It Be (Remastered).mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.4353362240764464,Rock / Pop / International,True,True,,1.695,2.76,False,17,0.45
+The Beatles - Let It Be (Remastered).mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.2773147495145224,Rock / Pop / International,True,True,,1.695,2.78,False,17,0.45
+The Beatles - Strawberry Fields Forever.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,8,rock,rock,0.6119164046477373,rock / classical / jazz,True,True,,1.835,2.91,False,16,0.7896849984641843
+The Beatles - Strawberry Fields Forever.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,8,rock,rock,0.297129686474273,rock / disco / classical,True,True,,1.835,2.92,False,16,0.8
+The Beatles - Strawberry Fields Forever.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,8,rock,rock,0.3401159893428573,rock / metal / disco,True,True,,1.835,2.95,False,16,0.0
+The Beatles - Strawberry Fields Forever.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,8,Pop,pop,0.2917563313618302,Pop / Folk / Hip-Hop,False,False,,1.835,2.95,False,16,0.45
+The Beatles - Strawberry Fields Forever.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,8,Rock,rock,0.2997142311185598,Rock / Experimental / Folk,True,True,,1.835,2.95,False,16,0.8
+The Beatles - Strawberry Fields Forever.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,8,Pop,pop,0.2990229203508752,Pop / Experimental / Rock,False,True,,1.835,3.02,False,16,0.8
+The Beatles - Strawberry Fields Forever.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,8,Pop,pop,0.2452658932843795,Pop / Rock / Instrumental,False,True,,1.835,3.05,False,16,0.35
+The Doors - Riders on the Storm.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5455413730862612,rock / disco / classical,True,True,,3.169,4.59,False,28,0.40273144892896
+The Doors - Riders on the Storm.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.2838393270059386,jazz / disco / rock,False,True,,3.169,4.6,False,28,0.35
+The Doors - Riders on the Storm.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.3013337797355272,metal / country / disco,False,False,,3.169,4.63,False,28,0.2469837272047342
+The Doors - Riders on the Storm.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2987879760291986,Pop / Experimental / Folk,False,False,,3.169,4.63,False,28,0.7716623587984155
+The Doors - Riders on the Storm.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3303857579827308,Rock / Experimental / Pop,True,True,,3.169,4.63,False,28,0.45
+The Doors - Riders on the Storm.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.2384259768763383,International / Pop / Experimental,False,False,,3.169,4.71,False,28,0.0
+The Doors - Riders on the Storm.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Experimental,其他,0.2473724438447342,Experimental / Pop / Rock,False,True,,3.169,4.74,False,28,0.218105439014627
+The Kinks - You Really Got Me.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.5634860068559646,rock / hiphop / country,True,True,,1.034,2.61,False,9,1.0
+The Kinks - You Really Got Me.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,disco,其他,0.3795334528532146,disco / rock / country,False,True,,1.034,2.62,False,9,0.5499999999999999
+The Kinks - You Really Got Me.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.4699132474529039,metal / rock / disco,False,True,,1.034,2.65,False,9,0.8
+The Kinks - You Really Got Me.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Pop,pop,0.5467648208141327,Pop / Rock / Country,False,True,,1.034,2.65,False,9,0.8
+The Kinks - You Really Got Me.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.7055225789546966,Rock / Pop / Experimental,True,True,,1.034,2.65,False,9,1.0
+The Kinks - You Really Got Me.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.3083708592483895,Pop / International / Experimental,False,False,,1.034,2.74,False,9,0.45
+The Kinks - You Really Got Me.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.3874568880220702,Pop / Rock / International,False,True,,1.034,2.77,False,9,0.8
+The Police - Every Breath You Take.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,disco,其他,0.5138276114367324,disco / rock / metal,False,True,,1.759,2.61,False,17,0.5739522598574882
+The Police - Every Breath You Take.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,rock,rock,0.318299590186083,rock / disco / blues,True,True,,1.759,2.61,False,17,0.35
+The Police - Every Breath You Take.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,blues,blues,0.4021071679908203,blues / disco / country,False,False,,1.759,2.64,False,17,0.5596406447265075
+The Police - Every Breath You Take.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.4480901002795515,Rock / Pop / International,True,True,,1.759,2.64,False,17,0.447754365389175
+The Police - Every Breath You Take.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.5661677002906799,Rock / Pop / Folk,True,True,,1.759,2.64,False,17,1.0
+The Police - Every Breath You Take.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.4670000353700294,Pop / Folk / Rock,False,True,,1.759,2.73,False,17,0.8
+The Police - Every Breath You Take.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.4156390583540071,Pop / Rock / Folk,False,True,,1.759,2.75,False,17,1.0
+The Rolling Stones - (I Can't Get No) Satisfaction.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.673701587319374,rock / blues / country,True,True,,1.58,2.53,False,15,1.0
+The Rolling Stones - (I Can't Get No) Satisfaction.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.4364090522232221,metal / rock / disco,False,True,,1.58,2.54,False,15,0.5499999999999999
+The Rolling Stones - (I Can't Get No) Satisfaction.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.7735520719959729,metal / rock / disco,False,True,,1.58,2.57,False,15,1.0
+The Rolling Stones - (I Can't Get No) Satisfaction.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.4100031415500187,Rock / Folk / Pop,True,True,,1.58,2.57,False,15,0.3547013143132519
+The Rolling Stones - (I Can't Get No) Satisfaction.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.7115280002355575,Rock / Pop / Folk,True,True,,1.58,2.57,False,15,1.0
+The Rolling Stones - (I Can't Get No) Satisfaction.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.6532697188786165,Rock / Pop / Experimental,True,True,,1.58,2.65,False,15,1.0
+The Rolling Stones - (I Can't Get No) Satisfaction.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.697942833604464,Rock / Pop / Experimental,True,True,,1.58,2.67,False,15,1.0
+The Rolling Stones - Gimme Shelter.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.7780731147163824,rock / classical / blues,True,True,,2.041,3.22,False,18,0.8329607756342199
+The Rolling Stones - Gimme Shelter.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.4211596798547786,rock / metal / blues,True,True,,2.041,3.23,False,18,0.8
+The Rolling Stones - Gimme Shelter.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,blues,blues,0.3898754508294398,blues / rock / country,False,True,,2.041,3.3,False,18,0.448970766624388
+The Rolling Stones - Gimme Shelter.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.4270462214946747,Pop / Rock / Folk,False,True,,2.041,3.3,False,18,0.45
+The Rolling Stones - Gimme Shelter.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.4905857145786285,Rock / Pop / International,True,True,,2.041,3.3,False,18,1.0
+The Rolling Stones - Gimme Shelter.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.4345406336971137,Rock / Pop / International,True,True,,2.041,3.4,False,18,0.8
+The Rolling Stones - Gimme Shelter.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.3609124457467135,Rock / Pop / Experimental,True,True,,2.041,3.43,False,18,0.8
+"The Rolling Stones - Paint It, Black.mp3",rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,reggae,其他,0.2816203035414219,reggae / rock / hiphop,False,True,,1.498,2.67,False,13,0.45
+"The Rolling Stones - Paint It, Black.mp3",rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,metal,其他,0.5038801618376244,metal / rock / jazz,False,True,,1.498,2.68,False,13,0.8
+"The Rolling Stones - Paint It, Black.mp3",rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.8528495829961993,metal / classical / jazz,False,False,,1.498,2.71,False,13,0.8506488661195165
+"The Rolling Stones - Paint It, Black.mp3",rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Country,country,0.3618430257006738,Country / Pop / Folk,False,False,,1.498,2.71,False,13,0.8
+"The Rolling Stones - Paint It, Black.mp3",rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.2760125175118446,Rock / Country / International,True,True,,1.498,2.71,False,13,0.45
+"The Rolling Stones - Paint It, Black.mp3",rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.5358225091639421,Rock / Experimental / Pop,True,True,,1.498,2.82,False,13,0.8
+"The Rolling Stones - Paint It, Black.mp3",rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Rock,rock,0.6239209113272862,Rock / Pop / Experimental,True,True,,1.498,2.84,False,13,1.0
+The Rolling Stones - Sympathy for the Devil.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,rock,rock,0.7489950436250896,rock / reggae / metal,True,True,,2.819,3.94,False,27,1.0
+The Rolling Stones - Sympathy for the Devil.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,disco,其他,0.5418021101725512,disco / reggae / rock,False,True,,2.819,3.94,False,27,1.0
+The Rolling Stones - Sympathy for the Devil.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.3674938893422647,metal / disco / rock,False,True,,2.819,3.98,False,27,0.65
+The Rolling Stones - Sympathy for the Devil.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Pop,pop,0.2857711866497993,Pop / Rock / International,False,True,,2.819,3.98,False,27,0.8
+The Rolling Stones - Sympathy for the Devil.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.3266934674233198,Rock / International / Experimental,True,True,,2.819,3.98,False,27,0.8
+The Rolling Stones - Sympathy for the Devil.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Experimental,其他,0.3870146641127135,Experimental / Pop / Electronic,False,False,,2.819,4.06,False,27,0.45
+The Rolling Stones - Sympathy for the Devil.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,International,其他,0.286997580964495,International / Experimental / Pop,False,False,,2.819,4.09,False,27,0.35
+The Velvet Underground & Nico - Sunday Morning.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.248861413449049,country / rock / pop,False,True,,1.307,2.41,False,11,0.35
+The Velvet Underground & Nico - Sunday Morning.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4151289493817157,country / jazz / classical,False,False,,1.307,2.42,False,11,0.8
+The Velvet Underground & Nico - Sunday Morning.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.580999125848651,country / jazz / metal,False,False,,1.307,2.45,False,11,0.8
+The Velvet Underground & Nico - Sunday Morning.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2538920454680919,Pop / Experimental / Folk,False,False,,1.307,2.45,False,11,0.45
+The Velvet Underground & Nico - Sunday Morning.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2860926672816276,Rock / Experimental / Folk,True,True,,1.307,2.45,False,11,0.45
+The Velvet Underground & Nico - Sunday Morning.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4757184767670425,Pop / Experimental / Rock,False,True,,1.307,2.54,False,11,0.8
+The Velvet Underground & Nico - Sunday Morning.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3136291147439994,Pop / Rock / Experimental,False,True,,1.307,2.57,False,11,0.8
+The White Stripes - Seven Nation Army.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.319213774986565,rock / metal / reggae,True,True,,1.656,2.73,False,12,0.35
+The White Stripes - Seven Nation Army.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,hiphop,hiphop,0.3250230927834719,hiphop / metal / reggae,False,False,,1.656,2.73,False,12,0.5499999999999999
+The White Stripes - Seven Nation Army.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,hiphop,hiphop,0.5297738526880955,hiphop / metal / blues,False,False,,1.656,2.78,False,12,0.5533020249261946
+The White Stripes - Seven Nation Army.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.5157877594232559,Rock / International / Folk,True,True,,1.656,2.78,False,12,1.0
+The White Stripes - Seven Nation Army.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.6384467133790879,Rock / Pop / Hip-Hop,True,True,,1.656,2.78,False,12,1.0
+The White Stripes - Seven Nation Army.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Hip-Hop,hiphop,0.3689424093050009,Hip-Hop / Rock / Electronic,False,True,,1.656,2.88,False,12,0.5499999999999999
+The White Stripes - Seven Nation Army.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.2703601814400659,Rock / Electronic / Hip-Hop,True,True,,1.656,2.9,False,12,0.45
+The Who - Baba O'Riley.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,12,disco,其他,0.5029242854749515,disco / jazz / country,False,False,,2.062,3.4,False,17,0.7933805521799078
+The Who - Baba O'Riley.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,12,rock,rock,0.2861565788313338,rock / metal / country,True,True,,2.062,3.41,False,17,0.45
+The Who - Baba O'Riley.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,12,metal,其他,0.4190755005049168,metal / classical / blues,False,False,,2.062,3.46,False,17,0.7369606273271059
+The Who - Baba O'Riley.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,12,Rock,rock,0.5087808323608471,Rock / Experimental / Pop,True,True,,2.062,3.46,False,17,0.803439020121584
+The Who - Baba O'Riley.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,12,Rock,rock,0.6583636516422984,Rock / Experimental / Electronic,True,True,,2.062,3.46,False,17,0.808150750943601
+The Who - Baba O'Riley.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,12,Rock,rock,0.5469393566232007,Rock / Pop / International,True,True,,2.062,3.57,False,17,0.8
+The Who - Baba O'Riley.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,12,Pop,pop,0.4022940530282428,Pop / Rock / Instrumental,False,True,,2.062,3.6,False,17,0.8
+The Who - Won't Get Fooled Again.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.7168148497129295,rock / country / reggae,True,True,,3.764,5.57,False,33,0.7934758986773245
+The Who - Won't Get Fooled Again.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4284328618046353,country / rock / classical,False,True,,3.764,5.58,False,33,0.8
+The Who - Won't Get Fooled Again.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4905560452400127,country / rock / classical,False,True,,3.764,5.61,False,33,0.3984813230823923
+The Who - Won't Get Fooled Again.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.6159461562754586,Rock / Pop / Electronic,True,True,,3.764,5.61,False,33,0.8
+The Who - Won't Get Fooled Again.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.6748638708320543,Rock / Electronic / Pop,True,True,,3.764,5.61,False,33,0.8038439162229706
+The Who - Won't Get Fooled Again.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.5213532484891399,Rock / International / Experimental,True,True,,3.764,5.69,False,33,0.8
+The Who - Won't Get Fooled Again.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.5314037411168719,Rock / Pop / Folk,True,True,,3.764,5.72,False,33,0.8
+The Yardbirds - For Your Love.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,6,rock,rock,0.7245128475458836,rock / blues / reggae,True,True,,1.025,1.6,False,11,1.0
+The Yardbirds - For Your Love.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,6,metal,其他,0.5905306578309066,metal / blues / country,False,False,,1.025,1.6,False,11,1.0
+The Yardbirds - For Your Love.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,6,metal,其他,0.4892487287714567,metal / rock / country,False,True,,1.025,1.64,False,11,0.4890465197225132
+The Yardbirds - For Your Love.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,6,International,其他,0.4688338940696404,International / Folk / Instrumental,False,False,,1.025,1.64,False,11,0.4570746427155072
+The Yardbirds - For Your Love.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,6,Rock,rock,0.3110554063165032,Rock / Electronic / Instrumental,True,True,,1.025,1.64,False,11,1.0
+The Yardbirds - For Your Love.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,6,International,其他,0.3889235915256115,International / Experimental / Pop,False,False,,1.025,1.68,False,11,0.4374374374374373
+The Yardbirds - For Your Love.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,6,Rock,rock,0.3176974852156837,Rock / Pop / International,True,True,,1.025,1.71,False,11,0.4374374374374373
+Tom Petty - Free Fallin'.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.7939100876359473,rock / country / pop,True,True,,1.833,2.86,False,21,1.0
+Tom Petty - Free Fallin'.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,country,country,0.3808682509639873,country / rock / disco,False,True,,1.833,2.86,False,21,0.5499999999999999
+Tom Petty - Free Fallin'.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.4552530380246804,country / rock / classical,False,True,,1.833,2.9,False,21,0.3696221315809895
+Tom Petty - Free Fallin'.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.3685959003865718,Rock / Pop / Folk,True,True,,1.833,2.9,False,21,0.45
+Tom Petty - Free Fallin'.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.4327240645885468,Rock / Folk / Pop,True,True,,1.833,2.9,False,21,0.45
+Tom Petty - Free Fallin'.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Pop,pop,0.4697029065815416,Pop / International / Rock,False,True,,1.833,2.99,False,21,0.5499999999999999
+Tom Petty - Free Fallin'.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,International,其他,0.3347662798812336,International / Pop / Folk,False,False,,1.833,3.02,False,21,0.45
+Van Halen - Runnin' with the Devil (2015 Remaster).mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,metal,其他,0.8189720858323348,metal / classical / country,False,False,,1.544,2.41,False,15,0.8270430236569084
+Van Halen - Runnin' with the Devil (2015 Remaster).mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,rock,rock,0.3695446784908165,rock / disco / metal,True,True,,1.544,2.42,False,15,0.65
+Van Halen - Runnin' with the Devil (2015 Remaster).mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,metal,其他,0.8075862393491723,metal / rock / disco,False,True,,1.544,2.45,False,15,1.0
+Van Halen - Runnin' with the Devil (2015 Remaster).mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.5188295096158981,Rock / Experimental / Pop,True,True,,1.544,2.45,False,15,0.8
+Van Halen - Runnin' with the Devil (2015 Remaster).mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.7557794950396285,Rock / Experimental / Electronic,True,True,,1.544,2.45,False,15,0.8146282088131684
+Van Halen - Runnin' with the Devil (2015 Remaster).mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,Rock,rock,0.4139715949280933,Rock / Pop / Experimental,True,True,,1.544,2.53,False,15,0.8
+Van Halen - Runnin' with the Devil (2015 Remaster).mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Rock,rock,0.4252788686525013,Rock / Experimental / Pop,True,True,,1.544,2.56,False,15,0.793021405843116
+Yes - Roundabout.mp3,rock,GTZAN · MERT-L12,GTZAN,embed_mert95,10,11,rock,rock,0.7759033748145515,rock / country / pop,True,True,,3.192,4.94,False,26,0.8272607476864162
+Yes - Roundabout.mp3,rock,GTZAN · 手工-SVM,GTZAN,handcrafted,10,11,rock,rock,0.4419963662013635,rock / country / jazz,True,True,,3.192,4.94,False,26,0.45
+Yes - Roundabout.mp3,rock,GTZAN · 手工-HGB,GTZAN,handcrafted,10,11,country,country,0.421696524721846,country / metal / rock,False,True,,3.192,4.97,False,26,0.3903558952316627
+Yes - Roundabout.mp3,rock,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,11,Rock,rock,0.3179292198270559,Rock / Folk / International,True,True,,3.192,4.97,False,26,0.8
+Yes - Roundabout.mp3,rock,FMA · MERT-L12,FMA,embed_mert95,16,11,Rock,rock,0.5558334708213806,Rock / Pop / Folk,True,True,,3.192,4.97,False,26,0.8
+Yes - Roundabout.mp3,rock,FMA · 手工-SVM,FMA,handcrafted,8,11,International,其他,0.2659883630876054,International / Rock / Experimental,False,True,,3.192,5.04,False,26,0.35
+Yes - Roundabout.mp3,rock,FMA · 手工-HGB,FMA,handcrafted,8,11,Pop,pop,0.2465909739911383,Pop / Rock / International,False,True,,3.192,5.07,False,26,0.45

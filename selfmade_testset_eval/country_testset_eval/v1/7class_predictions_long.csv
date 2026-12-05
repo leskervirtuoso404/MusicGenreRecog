@@ -1,0 +1,701 @@
+﻿file,genre,model,family,kind,n_classes,n_slices,top1,pred_canon,p_top1,top3,hit_top1,hit_top3,sec_score,sec_struct,fallback,n_segments,agreement,sec_song
+Aaron Lewis - Am I The Only One.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.6383200883865356,country / pop / rock,True,True,0.0005,0.0,False,,,0.57
+Aaron Lewis - Am I The Only One.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.3963190401422873,classical / country / blues,False,True,0.0051,0.0,False,,,0.57
+Aaron Lewis - Am I The Only One.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.280441864447092,blues / country / classical,False,True,0.0249,0.0,False,,,0.57
+Aaron Lewis - Am I The Only One.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6120661497116089,Folk / Instrumental / Country,False,True,0.0005,0.0,False,,,0.57
+Aaron Lewis - Am I The Only One.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.5657612085342407,Folk / Rock / Instrumental,False,False,0.0002,0.0,False,,,0.57
+Aaron Lewis - Am I The Only One.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.3590120509100384,Instrumental / Folk / Pop,False,False,0.053,0.0,False,,,0.57
+Aaron Lewis - Am I The Only One.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.3538901255709827,Instrumental / Pop / Folk,False,False,0.0213,0.0,False,,,0.57
+Aaron Lewis - Someone.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.6395582556724548,country / rock / reggae,True,True,0.0005,0.0,False,,,0.569
+Aaron Lewis - Someone.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.5720416948292055,blues / country / pop,False,True,0.0051,0.0,False,,,0.569
+Aaron Lewis - Someone.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.7501884522151706,blues / country / reggae,False,True,0.0222,0.0,False,,,0.569
+Aaron Lewis - Someone.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.8365162014961243,Folk / Country / International,False,True,0.0005,0.0,False,,,0.569
+Aaron Lewis - Someone.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.7833055853843689,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.569
+Aaron Lewis - Someone.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.6269061795588274,Folk / Pop / Instrumental,False,False,0.0532,0.0,False,,,0.569
+Aaron Lewis - Someone.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.7109494799233794,Folk / Instrumental / Pop,False,False,0.0219,0.0,False,,,0.569
+Alan Jackson & George Strait - Designated Drinker (A Duet With George Strait).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.8183324933052063,country / pop / rock,True,True,0.0005,0.0,False,,,0.56
+Alan Jackson & George Strait - Designated Drinker (A Duet With George Strait).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4337280401025087,country / rock / reggae,True,True,0.0051,0.0,False,,,0.56
+Alan Jackson & George Strait - Designated Drinker (A Duet With George Strait).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4844380343219215,country / reggae / rock,True,True,0.0252,0.0,False,,,0.56
+Alan Jackson & George Strait - Designated Drinker (A Duet With George Strait).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4570180773735046,Pop / Folk / Country,False,True,0.0006,0.0,False,,,0.56
+Alan Jackson & George Strait - Designated Drinker (A Duet With George Strait).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Pop,pop,0.3647295832633972,Pop / Rock / Folk,False,False,0.0002,0.0,False,,,0.56
+Alan Jackson & George Strait - Designated Drinker (A Duet With George Strait).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4469779783456539,Pop / Folk / International,False,False,0.0535,0.0,False,,,0.56
+Alan Jackson & George Strait - Designated Drinker (A Duet With George Strait).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3401551540649438,Pop / International / Folk,False,False,0.0168,0.0,False,,,0.56
+Alan Jackson - Every Now And Then.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.7896645069122314,country / pop / rock,True,True,0.0005,0.0,False,,,0.569
+Alan Jackson - Every Now And Then.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.4176718607534958,blues / classical / country,False,True,0.0051,0.0,False,,,0.569
+Alan Jackson - Every Now And Then.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.3895085335240126,blues / classical / country,False,True,0.0266,0.0,False,,,0.569
+Alan Jackson - Every Now And Then.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6852816343307495,Folk / International / Country,False,True,0.0005,0.0,False,,,0.569
+Alan Jackson - Every Now And Then.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.577612578868866,Folk / Rock / International,False,False,0.0002,0.0,False,,,0.569
+Alan Jackson - Every Now And Then.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.5201319367273258,Folk / International / Pop,False,False,0.0548,0.0,False,,,0.569
+Alan Jackson - Every Now And Then.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.6138716313969041,Folk / Pop / International,False,False,0.0233,0.0,False,,,0.569
+Alan Jackson - Livin' On Love.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.7901322245597839,country / rock / pop,True,True,0.0005,0.0,False,,,0.55
+Alan Jackson - Livin' On Love.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4995431457805428,country / reggae / rock,True,True,0.0052,0.0,False,,,0.55
+Alan Jackson - Livin' On Love.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6323163764775276,country / reggae / disco,True,True,0.0203,0.0,False,,,0.55
+Alan Jackson - Livin' On Love.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.316974014043808,Folk / Pop / Rock,False,False,0.0005,0.0,False,,,0.55
+Alan Jackson - Livin' On Love.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4374468326568603,Rock / Pop / International,False,False,0.0002,0.0,False,,,0.55
+Alan Jackson - Livin' On Love.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.356752572759338,Folk / Pop / Instrumental,False,False,0.0524,0.0,False,,,0.55
+Alan Jackson - Livin' On Love.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2622508224240828,Pop / Folk / International,False,False,0.0187,0.0,False,,,0.55
+Alan Jackson - When Somebody Loves You.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.597606897354126,country / rock / classical,True,True,0.0005,0.0,False,,,0.551
+Alan Jackson - When Somebody Loves You.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.2913655088068911,country / pop / classical,True,True,0.0051,0.0,False,,,0.551
+Alan Jackson - When Somebody Loves You.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4386919470320761,blues / country / reggae,False,True,0.0211,0.0,False,,,0.551
+Alan Jackson - When Somebody Loves You.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6718273162841797,Folk / Pop / Country,False,True,0.0005,0.0,False,,,0.551
+Alan Jackson - When Somebody Loves You.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4458137154579162,Folk / Pop / Rock,False,False,0.0002,0.0,False,,,0.551
+Alan Jackson - When Somebody Loves You.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4083267625517878,Folk / Pop / Instrumental,False,False,0.053,0.0,False,,,0.551
+Alan Jackson - When Somebody Loves You.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3121994721276483,Folk / Pop / Instrumental,False,False,0.0223,0.0,False,,,0.551
+Alan Jackson - Where Were You (When the World Stopped Turning).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.4175986349582672,country / classical / jazz,True,True,0.0005,0.0,False,,,0.569
+Alan Jackson - Where Were You (When the World Stopped Turning).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4331688325742847,country / classical / blues,True,True,0.0051,0.0,False,,,0.569
+Alan Jackson - Where Were You (When the World Stopped Turning).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5532566279874114,country / classical / blues,True,True,0.0248,0.0,False,,,0.569
+Alan Jackson - Where Were You (When the World Stopped Turning).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5456783175468445,Folk / Instrumental / Country,False,True,0.0005,0.0,False,,,0.569
+Alan Jackson - Where Were You (When the World Stopped Turning).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3231104612350464,Folk / International / Instrumental,False,False,0.0002,0.0,False,,,0.569
+Alan Jackson - Where Were You (When the World Stopped Turning).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.2874132424727808,International / Folk / Electronic,False,False,0.0538,0.0,False,,,0.569
+Alan Jackson - Where Were You (When the World Stopped Turning).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.2495512623816227,Folk / International / Pop,False,False,0.022,0.0,False,,,0.569
+Albert Hammond & Michael Omartian - It Never Rains in Southern California.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.507311999797821,rock / country / reggae,False,True,0.0005,0.0,False,,,0.555
+Albert Hammond & Michael Omartian - It Never Rains in Southern California.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3840198864669543,country / rock / reggae,True,True,0.005,0.0,False,,,0.555
+Albert Hammond & Michael Omartian - It Never Rains in Southern California.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6536963094563182,country / reggae / rock,True,True,0.0206,0.0,False,,,0.555
+Albert Hammond & Michael Omartian - It Never Rains in Southern California.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4484286308288574,Folk / Country / Pop,False,True,0.0005,0.0,False,,,0.555
+Albert Hammond & Michael Omartian - It Never Rains in Southern California.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3833395838737488,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.555
+Albert Hammond & Michael Omartian - It Never Rains in Southern California.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3110044749124093,International / Folk / Pop,False,False,0.0534,0.0,False,,,0.555
+Albert Hammond & Michael Omartian - It Never Rains in Southern California.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3078500688168575,International / Pop / Folk,False,False,0.0169,0.0,False,,,0.555
+Albert Hammond - It Never Rains in Southern California.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4992669522762298,rock / country / reggae,False,True,0.0005,0.0,False,,,0.565
+Albert Hammond - It Never Rains in Southern California.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4078547123095826,country / reggae / rock,True,True,0.0051,0.0,False,,,0.565
+Albert Hammond - It Never Rains in Southern California.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5869529754875259,country / reggae / disco,True,True,0.0204,0.0,False,,,0.565
+Albert Hammond - It Never Rains in Southern California.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5638290643692017,Folk / Pop / Country,False,True,0.0006,0.0,False,,,0.565
+Albert Hammond - It Never Rains in Southern California.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3975293636322021,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.565
+Albert Hammond - It Never Rains in Southern California.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2859851798613702,Pop / International / Folk,False,False,0.0536,0.0,False,,,0.565
+Albert Hammond - It Never Rains in Southern California.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2553237966695975,Pop / International / Folk,False,False,0.019,0.0,False,,,0.565
+Allan Taylor - The Tennessee Waltz.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,classical,classical,0.238878846168518,classical / hiphop / jazz,False,False,0.0005,0.0,False,,,0.58
+Allan Taylor - The Tennessee Waltz.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.2901664861995264,blues / reggae / classical,False,False,0.0051,0.0,False,,,0.58
+Allan Taylor - The Tennessee Waltz.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.2667931056781253,blues / reggae / hiphop,False,False,0.0213,0.0,False,,,0.58
+Allan Taylor - The Tennessee Waltz.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3112898468971252,Folk / Experimental / International,False,False,0.0005,0.0,False,,,0.58
+Allan Taylor - The Tennessee Waltz.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2950213253498077,Folk / Experimental / International,False,False,0.0002,0.0,False,,,0.58
+Allan Taylor - The Tennessee Waltz.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.2655026877942733,Experimental / Folk / Pop,False,False,0.0533,0.0,False,,,0.58
+Allan Taylor - The Tennessee Waltz.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3031068058462417,Folk / Experimental / Pop,False,False,0.0166,0.0,False,,,0.58
+Andy Williams - EI condor pasa.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,classical,classical,0.4995718896389007,classical / country / pop,False,True,0.0005,0.0,False,,,0.571
+Andy Williams - EI condor pasa.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.3263007057069397,classical / blues / rock,False,False,0.0051,0.0,False,,,0.571
+Andy Williams - EI condor pasa.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.3303660278913308,classical / blues / rock,False,False,0.0277,0.0,False,,,0.571
+Andy Williams - EI condor pasa.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Experimental,其他,0.2613865733146667,Experimental / Folk / Pop,False,False,0.0005,0.0,False,,,0.571
+Andy Williams - EI condor pasa.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Experimental,其他,0.1819745004177093,Experimental / International / Pop,False,False,0.0002,0.0,False,,,0.571
+Andy Williams - EI condor pasa.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.2962363492932741,Electronic / Pop / International,False,False,0.054,0.0,False,,,0.571
+Andy Williams - EI condor pasa.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.2416964478588951,Electronic / Pop / Experimental,False,False,0.0216,0.0,False,,,0.571
+Anne Murray - You Needed Me.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.646147608757019,country / rock / pop,True,True,0.0005,0.0,False,,,0.569
+Anne Murray - You Needed Me.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.500066542594831,country / blues / classical,True,True,0.0051,0.0,False,,,0.569
+Anne Murray - You Needed Me.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.7104440600727534,country / rock / blues,True,True,0.0207,0.0,False,,,0.569
+Anne Murray - You Needed Me.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4434259831905365,Folk / Rock / Pop,False,False,0.0005,0.0,False,,,0.569
+Anne Murray - You Needed Me.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4154289662837982,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.569
+Anne Murray - You Needed Me.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3591719612970921,Folk / Instrumental / Pop,False,False,0.0536,0.0,False,,,0.569
+Anne Murray - You Needed Me.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5099797305330804,Folk / Instrumental / Pop,False,False,0.0197,0.0,False,,,0.569
+Blake Shelton & Pistol Annies & Friends - Boys 'Round Here (feat. Pistol Annies & Friends).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.8311358690261841,rock / classical / disco,False,False,0.0005,0.0,False,,,0.582
+Blake Shelton & Pistol Annies & Friends - Boys 'Round Here (feat. Pistol Annies & Friends).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.2595789741882682,country / rock / classical,True,True,0.0051,0.0,False,,,0.582
+Blake Shelton & Pistol Annies & Friends - Boys 'Round Here (feat. Pistol Annies & Friends).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5089811529350559,country / classical / rock,True,True,0.0254,0.0,False,,,0.582
+Blake Shelton & Pistol Annies & Friends - Boys 'Round Here (feat. Pistol Annies & Friends).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.2347317934036255,Folk / Experimental / Hip-Hop,False,False,0.0005,0.0,False,,,0.582
+Blake Shelton & Pistol Annies & Friends - Boys 'Round Here (feat. Pistol Annies & Friends).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.2332900017499923,Electronic / Hip-Hop / Pop,False,False,0.0002,0.0,False,,,0.582
+Blake Shelton & Pistol Annies & Friends - Boys 'Round Here (feat. Pistol Annies & Friends).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.2576740382340691,International / Folk / Electronic,False,False,0.0526,0.0,False,,,0.582
+Blake Shelton & Pistol Annies & Friends - Boys 'Round Here (feat. Pistol Annies & Friends).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.2917436887504158,Folk / International / Pop,False,False,0.0203,0.0,False,,,0.582
+Brad Paisley - Letter to Me.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.6188079118728638,country / classical / rock,True,True,0.0005,0.0,False,,,0.551
+Brad Paisley - Letter to Me.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.4885304293027607,blues / country / classical,False,True,0.0052,0.0,False,,,0.551
+Brad Paisley - Letter to Me.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5793371588580806,blues / country / classical,False,True,0.0205,0.0,False,,,0.551
+Brad Paisley - Letter to Me.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3368933796882629,Folk / Instrumental / Pop,False,False,0.0005,0.0,False,,,0.551
+Brad Paisley - Letter to Me.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3069621324539184,Folk / Rock / Instrumental,False,False,0.0002,0.0,False,,,0.551
+Brad Paisley - Letter to Me.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4332243723508837,Folk / Instrumental / International,False,False,0.053,0.0,False,,,0.551
+Brad Paisley - Letter to Me.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4711363393331162,Folk / Instrumental / Experimental,False,False,0.016,0.0,False,,,0.551
+Brett Young - In Case You Didn't Know.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.6934966444969177,pop / disco / reggae,False,False,0.0005,0.0,False,,,0.55
+Brett Young - In Case You Didn't Know.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.429487696776778,blues / pop / reggae,False,False,0.0052,0.0,False,,,0.55
+Brett Young - In Case You Didn't Know.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8369375250667203,blues / pop / reggae,False,False,0.0209,0.0,False,,,0.55
+Brett Young - In Case You Didn't Know.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4764670431613922,Hip-Hop / Pop / Electronic,False,False,0.0005,0.0,False,,,0.55
+Brett Young - In Case You Didn't Know.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4368139207363128,Hip-Hop / Folk / Pop,False,False,0.0002,0.0,False,,,0.55
+Brett Young - In Case You Didn't Know.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.3461589952964273,Instrumental / Folk / Pop,False,False,0.0528,0.0,False,,,0.55
+Brett Young - In Case You Didn't Know.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3455763218440438,Folk / Instrumental / Pop,False,False,0.0171,0.0,False,,,0.55
+Brothers Osborne - 21 Summer.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4567824304103851,pop / country / classical,False,True,0.0005,0.0,False,,,0.551
+Brothers Osborne - 21 Summer.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.2758584923087347,classical / country / blues,False,True,0.0051,0.0,False,,,0.551
+Brothers Osborne - 21 Summer.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.388832082539742,blues / country / disco,False,True,0.0259,0.0,False,,,0.551
+Brothers Osborne - 21 Summer.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.341930627822876,Pop / Rock / Folk,False,False,0.0005,0.0,False,,,0.551
+Brothers Osborne - 21 Summer.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2791134417057037,Rock / Electronic / Pop,False,False,0.0002,0.0,False,,,0.551
+Brothers Osborne - 21 Summer.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.3099950328298014,Rock / Folk / Pop,False,False,0.0528,0.0,False,,,0.551
+Brothers Osborne - 21 Summer.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.1981261029045603,Pop / Folk / Instrumental,False,False,0.0165,0.0,False,,,0.551
+Canaan Smith - Love You Like That.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.3528036773204803,country / reggae / rock,True,True,0.0005,0.0,False,,,0.575
+Canaan Smith - Love You Like That.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3064158849032763,reggae / metal / pop,False,False,0.0051,0.0,False,,,0.575
+Canaan Smith - Love You Like That.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3874247310747528,hiphop / metal / disco,False,False,0.0237,0.0,False,,,0.575
+Canaan Smith - Love You Like That.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3784944415092468,Pop / Folk / Rock,False,False,0.0005,0.0,False,,,0.575
+Canaan Smith - Love You Like That.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2689562141895294,Rock / Hip-Hop / Folk,False,False,0.0002,0.0,False,,,0.575
+Canaan Smith - Love You Like That.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.552012444997169,Hip-Hop / Pop / International,False,False,0.0539,0.0,False,,,0.575
+Canaan Smith - Love You Like That.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4605368484658115,Hip-Hop / Pop / International,False,False,0.0168,0.0,False,,,0.575
+Carly Pearce - 29.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5011708736419678,pop / country / rock,False,True,0.0005,0.0,False,,,0.564
+Carly Pearce - 29.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.4283591439003985,pop / country / blues,False,True,0.0051,0.0,False,,,0.564
+Carly Pearce - 29.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5663156578271215,country / blues / reggae,True,True,0.0226,0.0,False,,,0.564
+Carly Pearce - 29.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6885519027709961,Folk / Pop / Instrumental,False,False,0.0006,0.0,False,,,0.564
+Carly Pearce - 29.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.5812002420425415,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.564
+Carly Pearce - 29.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.522688708605962,Folk / Experimental / Pop,False,False,0.0547,0.0,False,,,0.564
+Carly Pearce - 29.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5118864937880934,Folk / Pop / Rock,False,False,0.0205,0.0,False,,,0.564
+Carly Pearce - What He Didn't Do.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7854446172714233,pop / country / reggae,False,True,0.0005,0.0,False,,,0.569
+Carly Pearce - What He Didn't Do.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3900329875238726,pop / country / disco,False,True,0.0052,0.0,False,,,0.569
+Carly Pearce - What He Didn't Do.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.7422763650348401,country / reggae / pop,True,True,0.0212,0.0,False,,,0.569
+Carly Pearce - What He Didn't Do.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6760064363479614,Folk / Hip-Hop / Pop,False,False,0.0005,0.0,False,,,0.569
+Carly Pearce - What He Didn't Do.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4212129712104797,Folk / Pop / Rock,False,False,0.0002,0.0,False,,,0.569
+Carly Pearce - What He Didn't Do.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3981086723744321,Pop / Folk / International,False,False,0.0538,0.0,False,,,0.569
+Carly Pearce - What He Didn't Do.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3067096495984677,Pop / International / Folk,False,False,0.0189,0.0,False,,,0.569
+Carrie Underwood - Velvet Heartbreak.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.3456853032112121,rock / pop / hiphop,False,False,0.0004,0.0,False,,,0.567
+Carrie Underwood - Velvet Heartbreak.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3727360060257826,pop / hiphop / rock,False,False,0.0052,0.0,False,,,0.567
+Carrie Underwood - Velvet Heartbreak.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.2436178204010763,pop / rock / metal,False,False,0.0199,0.0,False,,,0.567
+Carrie Underwood - Velvet Heartbreak.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4448266625404358,Hip-Hop / Pop / Rock,False,False,0.0005,0.0,False,,,0.567
+Carrie Underwood - Velvet Heartbreak.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3368021845817566,Rock / Hip-Hop / Pop,False,False,0.0002,0.0,False,,,0.567
+Carrie Underwood - Velvet Heartbreak.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.4790287228333071,Electronic / Experimental / International,False,False,0.0531,0.0,False,,,0.567
+Carrie Underwood - Velvet Heartbreak.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.4800153771849708,Electronic / Pop / Hip-Hop,False,False,0.0188,0.0,False,,,0.567
+Charlie Landsborough - You Belong to Me (Live).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.381439208984375,reggae / rock / blues,False,False,0.0004,0.0,False,,,0.555
+Charlie Landsborough - You Belong to Me (Live).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.491031201621468,blues / reggae / country,False,True,0.0052,0.0,False,,,0.555
+Charlie Landsborough - You Belong to Me (Live).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.6234417883125226,blues / country / reggae,False,True,0.023,0.0,False,,,0.555
+Charlie Landsborough - You Belong to Me (Live).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6984151005744934,Folk / Rock / Experimental,False,False,0.0006,0.0,False,,,0.555
+Charlie Landsborough - You Belong to Me (Live).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.6204452514648438,Folk / Rock / Experimental,False,False,0.0002,0.0,False,,,0.555
+Charlie Landsborough - You Belong to Me (Live).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4168471883763474,Folk / International / Pop,False,False,0.0529,0.0,False,,,0.555
+Charlie Landsborough - You Belong to Me (Live).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5012940224224784,Folk / International / Pop,False,False,0.017,0.0,False,,,0.555
+Danielle Bradbery - Red Wine + White Couch.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.6597932577133179,pop / country / rock,False,True,0.0005,0.0,False,,,0.566
+Danielle Bradbery - Red Wine + White Couch.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.3253020328721114,classical / pop / reggae,False,False,0.0052,0.0,False,,,0.566
+Danielle Bradbery - Red Wine + White Couch.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.3896632818932519,classical / pop / country,False,True,0.0259,0.0,False,,,0.566
+Danielle Bradbery - Red Wine + White Couch.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.3347629904747009,Hip-Hop / Electronic / Instrumental,False,False,0.0005,0.0,False,,,0.566
+Danielle Bradbery - Red Wine + White Couch.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.2962098717689514,Electronic / Instrumental / Pop,False,False,0.0002,0.0,False,,,0.566
+Danielle Bradbery - Red Wine + White Couch.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4515410773324808,Pop / Instrumental / Electronic,False,False,0.0538,0.0,False,,,0.566
+Danielle Bradbery - Red Wine + White Couch.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3979693726515686,Pop / Instrumental / Folk,False,False,0.0179,0.0,False,,,0.566
+Darius Rucker - Radio (Album Version).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4655884206295013,rock / pop / country,False,True,0.0005,0.0,False,,,0.557
+Darius Rucker - Radio (Album Version).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4814506336965455,reggae / rock / hiphop,False,False,0.0051,0.0,False,,,0.557
+Darius Rucker - Radio (Album Version).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.6029589074789374,reggae / hiphop / disco,False,False,0.0215,0.0,False,,,0.557
+Darius Rucker - Radio (Album Version).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3089888095855713,Pop / Rock / Hip-Hop,False,False,0.0005,0.0,False,,,0.557
+Darius Rucker - Radio (Album Version).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.5273678302764893,Rock / Pop / Electronic,False,False,0.0002,0.0,False,,,0.557
+Darius Rucker - Radio (Album Version).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.4618597235046618,International / Pop / Electronic,False,False,0.0527,0.0,False,,,0.557
+Darius Rucker - Radio (Album Version).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2812759766584161,International / Hip-Hop / Pop,False,False,0.021,0.0,False,,,0.557
+David Roth - Blowing in the wind.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.3390152752399444,reggae / country / pop,False,True,0.0005,0.0,False,,,0.561
+David Roth - Blowing in the wind.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.3824116537338539,jazz / blues / classical,False,False,0.0051,0.0,False,,,0.561
+David Roth - Blowing in the wind.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5001586911149115,blues / country / jazz,False,True,0.024,0.0,False,,,0.561
+David Roth - Blowing in the wind.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.7684413194656372,Folk / Jazz / Experimental,False,False,0.0005,0.0,False,,,0.561
+David Roth - Blowing in the wind.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.6399305462837219,Folk / Instrumental / Electronic,False,False,0.0002,0.0,False,,,0.561
+David Roth - Blowing in the wind.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.427942536157504,Experimental / Folk / Instrumental,False,False,0.0539,0.0,False,,,0.561
+David Roth - Blowing in the wind.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.6267181476150252,Folk / International / Experimental,False,False,0.0229,0.0,False,,,0.561
+Dean Brody - Lazy Days.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.8992704153060913,country / pop / classical,True,True,0.0004,0.0,False,,,0.556
+Dean Brody - Lazy Days.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4660690218920389,country / reggae / pop,True,True,0.0052,0.0,False,,,0.556
+Dean Brody - Lazy Days.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.2559276448340962,country / blues / rock,True,True,0.0204,0.0,False,,,0.556
+Dean Brody - Lazy Days.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Country,country,0.4442740976810455,Country / Pop / Folk,True,True,0.0005,0.0,False,,,0.556
+Dean Brody - Lazy Days.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3918661475181579,Folk / Pop / Rock,False,False,0.0002,0.0,False,,,0.556
+Dean Brody - Lazy Days.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3829056992626964,Folk / Pop / International,False,False,0.0523,0.0,False,,,0.556
+Dean Brody - Lazy Days.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3109359281812637,Folk / International / Pop,False,False,0.0167,0.0,False,,,0.556
+Don McLean - American Pie.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.426006555557251,country / rock / reggae,True,True,0.0005,0.0,False,,,0.584
+Don McLean - American Pie.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4501390245461208,country / pop / reggae,True,True,0.0051,0.0,False,,,0.584
+Don McLean - American Pie.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.3448773228112735,country / disco / reggae,True,True,0.0199,0.0,False,,,0.584
+Don McLean - American Pie.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4403796195983886,Folk / Pop / International,False,False,0.0005,0.0,False,,,0.584
+Don McLean - American Pie.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.5750320553779602,Folk / Pop / International,False,False,0.0002,0.0,False,,,0.584
+Don McLean - American Pie.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3316488276330596,Folk / Pop / International,False,False,0.0543,0.0,False,,,0.584
+Don McLean - American Pie.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3916944621317715,Folk / Pop / Experimental,False,False,0.0222,0.0,False,,,0.584
+Don Williams - Desperately.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.7552325129508972,country / jazz / pop,True,True,0.0005,0.0,False,,,0.587
+Don Williams - Desperately.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.3251801957570164,jazz / blues / reggae,False,False,0.0051,0.0,False,,,0.587
+Don Williams - Desperately.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8077290459526745,blues / reggae / rock,False,False,0.0201,0.0,False,,,0.587
+Don Williams - Desperately.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.9380098581314088,Folk / International / Instrumental,False,False,0.0005,0.0,False,,,0.587
+Don Williams - Desperately.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.7284922003746033,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.587
+Don Williams - Desperately.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3856597319578279,Pop / Folk / Hip-Hop,False,False,0.0562,0.0,False,,,0.587
+Don Williams - Desperately.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2655962464541538,Pop / Hip-Hop / Folk,False,False,0.0188,0.0,False,,,0.587
+Don Williams - Some Broken Hearts Never Mend (Single Version).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.8006795644760132,country / rock / blues,True,True,0.0005,0.0,False,,,0.596
+Don Williams - Some Broken Hearts Never Mend (Single Version).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4275613349791817,country / blues / rock,True,True,0.0052,0.0,False,,,0.596
+Don Williams - Some Broken Hearts Never Mend (Single Version).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.3775395579840009,country / blues / reggae,True,True,0.0219,0.0,False,,,0.596
+Don Williams - Some Broken Hearts Never Mend (Single Version).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.695365309715271,Folk / Rock / International,False,False,0.0007,0.0,False,,,0.596
+Don Williams - Some Broken Hearts Never Mend (Single Version).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4030168056488037,Folk / Rock / Pop,False,False,0.0003,0.0,False,,,0.596
+Don Williams - Some Broken Hearts Never Mend (Single Version).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.5862559231806604,Folk / Experimental / Pop,False,False,0.0677,0.0,False,,,0.596
+Don Williams - Some Broken Hearts Never Mend (Single Version).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4144341118781195,Folk / Pop / International,False,False,0.0212,0.0,False,,,0.596
+Easton Corbin - A Lot To Learn About Livin' (Album Version).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.3829739987850189,country / pop / rock,True,True,0.0005,0.0,False,,,0.578
+Easton Corbin - A Lot To Learn About Livin' (Album Version).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4743654175803266,reggae / rock / country,False,True,0.0051,0.0,False,,,0.578
+Easton Corbin - A Lot To Learn About Livin' (Album Version).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.6688288286380085,reggae / rock / blues,False,False,0.0243,0.0,False,,,0.578
+Easton Corbin - A Lot To Learn About Livin' (Album Version).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4847118854522705,Pop / Folk / International,False,False,0.0005,0.0,False,,,0.578
+Easton Corbin - A Lot To Learn About Livin' (Album Version).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2896772921085357,Folk / Hip-Hop / Pop,False,False,0.0002,0.0,False,,,0.578
+Easton Corbin - A Lot To Learn About Livin' (Album Version).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3478129401637606,Folk / Hip-Hop / Pop,False,False,0.0529,0.0,False,,,0.578
+Easton Corbin - A Lot To Learn About Livin' (Album Version).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3201917978163764,Hip-Hop / Folk / Pop,False,False,0.023,0.0,False,,,0.578
+Easton Corbin - Are You With Me.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.2855993807315826,blues / pop / country,False,True,0.0005,0.0,False,,,0.55
+Easton Corbin - Are You With Me.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.2946260996272614,classical / pop / country,False,True,0.0051,0.0,False,,,0.55
+Easton Corbin - Are You With Me.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5242310533588299,blues / country / reggae,False,True,0.0206,0.0,False,,,0.55
+Easton Corbin - Are You With Me.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5882738828659058,Folk / Pop / Instrumental,False,False,0.0005,0.0,False,,,0.55
+Easton Corbin - Are You With Me.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2878216803073883,Folk / Pop / Electronic,False,False,0.0002,0.0,False,,,0.55
+Easton Corbin - Are You With Me.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.2974021288941571,Instrumental / Folk / Pop,False,False,0.053,0.0,False,,,0.55
+Easton Corbin - Are You With Me.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.3316708061194607,Instrumental / Pop / Folk,False,False,0.0171,0.0,False,,,0.55
+Easton Corbin - This Feels A Lot Like Love (Album Version).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5107458829879761,country / rock / pop,True,True,0.0004,0.0,False,,,0.557
+Easton Corbin - This Feels A Lot Like Love (Album Version).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3515348202312643,country / rock / pop,True,True,0.0051,0.0,False,,,0.557
+Easton Corbin - This Feels A Lot Like Love (Album Version).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,rock,rock,0.400146560280256,rock / blues / reggae,False,False,0.0278,0.0,False,,,0.557
+Easton Corbin - This Feels A Lot Like Love (Album Version).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.5035808682441711,Rock / Pop / Folk,False,False,0.0005,0.0,False,,,0.557
+Easton Corbin - This Feels A Lot Like Love (Album Version).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.6939709782600403,Rock / Pop / Folk,False,False,0.0002,0.0,False,,,0.557
+Easton Corbin - This Feels A Lot Like Love (Album Version).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.3641767822716426,Rock / International / Pop,False,False,0.0532,0.0,False,,,0.557
+Easton Corbin - This Feels A Lot Like Love (Album Version).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.3235873410165897,Rock / Pop / International,False,False,0.0172,0.0,False,,,0.557
+Easton Corbin - Tulsa Texas (Album Version).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5592519044876099,country / rock / disco,True,True,0.0004,0.0,False,,,0.575
+Easton Corbin - Tulsa Texas (Album Version).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4023752393167579,country / rock / reggae,True,True,0.0052,0.0,False,,,0.575
+Easton Corbin - Tulsa Texas (Album Version).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4445744825505306,country / jazz / rock,True,True,0.0252,0.0,False,,,0.575
+Easton Corbin - Tulsa Texas (Album Version).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.7077379822731018,Folk / Spoken / Rock,False,False,0.0005,0.0,False,,,0.575
+Easton Corbin - Tulsa Texas (Album Version).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3542579412460327,Folk / Rock / Instrumental,False,False,0.0002,0.0,False,,,0.575
+Easton Corbin - Tulsa Texas (Album Version).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3020463150856342,Folk / Instrumental / Pop,False,False,0.0534,0.0,False,,,0.575
+Easton Corbin - Tulsa Texas (Album Version).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3034453470682653,Folk / Instrumental / Pop,False,False,0.022,0.0,False,,,0.575
+Eliza Gilkyson - Paradise Hotel.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5267580151557922,country / blues / pop,True,True,0.0005,0.0,False,,,0.547
+Eliza Gilkyson - Paradise Hotel.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.2996057572333866,country / pop / reggae,True,True,0.0052,0.0,False,,,0.547
+Eliza Gilkyson - Paradise Hotel.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5514065666445249,country / reggae / blues,True,True,0.0246,0.0,False,,,0.547
+Eliza Gilkyson - Paradise Hotel.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.7394295930862427,Folk / Instrumental / Rock,False,False,0.0005,0.0,False,,,0.547
+Eliza Gilkyson - Paradise Hotel.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.5700939893722534,Folk / Instrumental / Rock,False,False,0.0002,0.0,False,,,0.547
+Eliza Gilkyson - Paradise Hotel.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3782439925316829,Pop / Folk / Instrumental,False,False,0.0522,0.0,False,,,0.547
+Eliza Gilkyson - Paradise Hotel.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4077226966729522,Pop / Folk / Instrumental,False,False,0.0195,0.0,False,,,0.547
+Florida Georgia Line & Tim McGraw - May We All.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5131124258041382,rock / country / pop,False,True,0.0005,0.0,False,,,0.587
+Florida Georgia Line & Tim McGraw - May We All.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.424684285796132,country / reggae / classical,True,True,0.0051,0.0,False,,,0.587
+Florida Georgia Line & Tim McGraw - May We All.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.3333361557830921,country / rock / disco,True,True,0.0249,0.0,False,,,0.587
+Florida Georgia Line & Tim McGraw - May We All.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4535481333732605,Folk / Pop / Instrumental,False,False,0.0005,0.0,False,,,0.587
+Florida Georgia Line & Tim McGraw - May We All.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4168229103088379,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.587
+Florida Georgia Line & Tim McGraw - May We All.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3619670609271004,Pop / International / Experimental,False,False,0.054,0.0,False,,,0.587
+Florida Georgia Line & Tim McGraw - May We All.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2707498317500161,Pop / International / Instrumental,False,False,0.0226,0.0,False,,,0.587
+George Jones - He Stopped Loving Her Today.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.8675320744514465,country / hiphop / rock,True,True,0.0004,0.0,False,,,0.576
+George Jones - He Stopped Loving Her Today.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4074885132742326,reggae / blues / pop,False,False,0.0051,0.0,False,,,0.576
+George Jones - He Stopped Loving Her Today.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.6591280616813667,blues / reggae / hiphop,False,False,0.026,0.0,False,,,0.576
+George Jones - He Stopped Loving Her Today.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3603538274765014,Folk / Country / International,False,True,0.0005,0.0,False,,,0.576
+George Jones - He Stopped Loving Her Today.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.409038245677948,Folk / Rock / Instrumental,False,False,0.0002,0.0,False,,,0.576
+George Jones - He Stopped Loving Her Today.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3163063702032752,Folk / Instrumental / Hip-Hop,False,False,0.0525,0.0,False,,,0.576
+George Jones - He Stopped Loving Her Today.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3606390442109811,Folk / Pop / Hip-Hop,False,False,0.0218,0.0,False,,,0.576
+George Strait - It Was Me.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.8068187832832336,country / pop / rock,True,True,0.0004,0.0,False,,,0.567
+George Strait - It Was Me.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.5373334149441982,country / classical / jazz,True,True,0.0051,0.0,False,,,0.567
+George Strait - It Was Me.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.7302012313913142,country / blues / jazz,True,True,0.0216,0.0,False,,,0.567
+George Strait - It Was Me.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3496652245521545,Folk / Country / International,False,True,0.0005,0.0,False,,,0.567
+George Strait - It Was Me.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4120787680149078,Folk / Rock / Country,False,True,0.0002,0.0,False,,,0.567
+George Strait - It Was Me.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4443111320419078,Folk / International / Pop,False,False,0.0524,0.0,False,,,0.567
+George Strait - It Was Me.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5414531041923412,Folk / Pop / International,False,False,0.0192,0.0,False,,,0.567
+George Strait - My Infinite Love.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.8552020788192749,country / rock / pop,True,True,0.0005,0.0,False,,,0.547
+George Strait - My Infinite Love.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.5994715407821202,blues / country / classical,False,True,0.0051,0.0,False,,,0.547
+George Strait - My Infinite Love.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5066047282641043,blues / country / reggae,False,True,0.0199,0.0,False,,,0.547
+George Strait - My Infinite Love.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5201625823974609,Folk / Country / International,False,True,0.0006,0.0,False,,,0.547
+George Strait - My Infinite Love.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4651742875576019,Folk / Country / Rock,False,True,0.0003,0.0,False,,,0.547
+George Strait - My Infinite Love.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.5571435326747782,Folk / Pop / Instrumental,False,False,0.054,0.0,False,,,0.547
+George Strait - My Infinite Love.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.532502418174996,Folk / Pop / Instrumental,False,False,0.0168,0.0,False,,,0.547
+George Strait - Troubadour.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.6044520735740662,country / rock / metal,True,True,0.0005,0.0,False,,,0.553
+George Strait - Troubadour.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4194250111008045,country / pop / rock,True,True,0.0051,0.0,False,,,0.553
+George Strait - Troubadour.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,rock,rock,0.4654287423388776,rock / reggae / country,False,True,0.024,0.0,False,,,0.553
+George Strait - Troubadour.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5647091865539551,Folk / Rock / Instrumental,False,False,0.0006,0.0,False,,,0.553
+George Strait - Troubadour.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.447607934474945,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.553
+George Strait - Troubadour.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3407213872576228,Pop / Folk / Instrumental,False,False,0.0533,0.0,False,,,0.553
+George Strait - Troubadour.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2579268002927357,Pop / Folk / Instrumental,False,False,0.0162,0.0,False,,,0.553
+glen compebell - Yesterday when I was still young.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.738988995552063,country / reggae / hiphop,True,True,0.0004,0.0,False,,,0.568
+glen compebell - Yesterday when I was still young.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3845238988990963,country / blues / rock,True,True,0.0052,0.0,False,,,0.568
+glen compebell - Yesterday when I was still young.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5677489671831728,country / blues / disco,True,True,0.028,0.0,False,,,0.568
+glen compebell - Yesterday when I was still young.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5748025178909302,Folk / Pop / Rock,False,False,0.0005,0.0,False,,,0.568
+glen compebell - Yesterday when I was still young.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3266981840133667,Folk / Hip-Hop / Rock,False,False,0.0002,0.0,False,,,0.568
+glen compebell - Yesterday when I was still young.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.5194817076190108,Pop / Rock / Experimental,False,False,0.0542,0.0,False,,,0.568
+glen compebell - Yesterday when I was still young.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3841339508704316,Pop / Folk / Experimental,False,False,0.0164,0.0,False,,,0.568
+Hermes House Band - Country Roads.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.8881503939628601,pop / reggae / hiphop,False,False,0.0005,0.0,False,,,0.582
+Hermes House Band - Country Roads.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4005242902329604,hiphop / pop / disco,False,False,0.0052,0.0,False,,,0.582
+Hermes House Band - Country Roads.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3341016305690997,hiphop / disco / pop,False,False,0.027,0.0,False,,,0.582
+Hermes House Band - Country Roads.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4457949995994568,Pop / International / Electronic,False,False,0.0005,0.0,False,,,0.582
+Hermes House Band - Country Roads.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.462766945362091,Electronic / Pop / Hip-Hop,False,False,0.0002,0.0,False,,,0.582
+Hermes House Band - Country Roads.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3269701887887407,Hip-Hop / Pop / Electronic,False,False,0.0532,0.0,False,,,0.582
+Hermes House Band - Country Roads.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4071981937392189,Hip-Hop / International / Electronic,False,False,0.0177,0.0,False,,,0.582
+Jackson Dean - Trailer Park.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.6233132481575012,rock / disco / country,False,True,0.0005,0.0,False,,,0.57
+Jackson Dean - Trailer Park.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3804724386433095,blues / reggae / country,False,True,0.0052,0.0,False,,,0.57
+Jackson Dean - Trailer Park.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.5566052956812854,reggae / blues / hiphop,False,False,0.0197,0.0,False,,,0.57
+Jackson Dean - Trailer Park.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3463425040245056,Folk / Rock / Pop,False,False,0.0005,0.0,False,,,0.57
+Jackson Dean - Trailer Park.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4217550754547119,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.57
+Jackson Dean - Trailer Park.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4452614420115517,Pop / International / Instrumental,False,False,0.053,0.0,False,,,0.57
+Jackson Dean - Trailer Park.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3392262257174696,International / Pop / Electronic,False,False,0.0203,0.0,False,,,0.57
+John Denver - Take Me Home Country Roads.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.9255638122558594,country / rock / pop,True,True,0.0005,0.0,False,,,0.565
+John Denver - Take Me Home Country Roads.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.5636126312325787,country / rock / classical,True,True,0.0051,0.0,False,,,0.565
+John Denver - Take Me Home Country Roads.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.3906635469240871,country / blues / classical,True,True,0.0207,0.0,False,,,0.565
+John Denver - Take Me Home Country Roads.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6306174993515015,Folk / Pop / International,False,False,0.0005,0.0,False,,,0.565
+John Denver - Take Me Home Country Roads.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3314140737056732,Folk / Rock / International,False,False,0.0002,0.0,False,,,0.565
+John Denver - Take Me Home Country Roads.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3640625702031938,Folk / Pop / Experimental,False,False,0.0534,0.0,False,,,0.565
+John Denver - Take Me Home Country Roads.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3139779105416441,International / Pop / Folk,False,False,0.0219,0.0,False,,,0.565
+"John Denver - Take Me Home, Country Roads.mp3",country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.830040454864502,country / pop / rock,True,True,0.0005,0.0,False,,,0.559
+"John Denver - Take Me Home, Country Roads.mp3",country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.536431330276687,country / classical / blues,True,True,0.0051,0.0,False,,,0.559
+"John Denver - Take Me Home, Country Roads.mp3",country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5316643451558939,country / blues / classical,True,True,0.0251,0.0,False,,,0.559
+"John Denver - Take Me Home, Country Roads.mp3",country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6949643492698669,Folk / Pop / Rock,False,False,0.0005,0.0,False,,,0.559
+"John Denver - Take Me Home, Country Roads.mp3",country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3755167126655578,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.559
+"John Denver - Take Me Home, Country Roads.mp3",country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.537301405945129,Folk / Experimental / International,False,False,0.0529,0.0,False,,,0.559
+"John Denver - Take Me Home, Country Roads.mp3",country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3973096047108964,Folk / International / Pop,False,False,0.0184,0.0,False,,,0.559
+John Denver - take my home country roads.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.6205692887306213,country / rock / pop,True,True,0.0004,0.0,False,,,0.551
+John Denver - take my home country roads.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.4564638119064287,rock / country / metal,False,True,0.0051,0.0,False,,,0.551
+John Denver - take my home country roads.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.548119070514156,country / metal / rock,True,True,0.0198,0.0,False,,,0.551
+John Denver - take my home country roads.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5505131483078003,Folk / International / Pop,False,False,0.0005,0.0,False,,,0.551
+John Denver - take my home country roads.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2668607831001282,Folk / Rock / International,False,False,0.0002,0.0,False,,,0.551
+John Denver - take my home country roads.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4815349434145165,Folk / Instrumental / Rock,False,False,0.0527,0.0,False,,,0.551
+John Denver - take my home country roads.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3875217260173594,Pop / International / Folk,False,False,0.0178,0.0,False,,,0.551
+Johnny Cash & Willie Nelson & Waylon Jennings & Kris Kristofferson - Highwayman.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5111042857170105,country / rock / pop,True,True,0.0005,0.0,False,,,0.572
+Johnny Cash & Willie Nelson & Waylon Jennings & Kris Kristofferson - Highwayman.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.2846002141058803,country / blues / reggae,True,True,0.0052,0.0,False,,,0.572
+Johnny Cash & Willie Nelson & Waylon Jennings & Kris Kristofferson - Highwayman.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.571565778964721,blues / reggae / country,False,True,0.024,0.0,False,,,0.572
+Johnny Cash & Willie Nelson & Waylon Jennings & Kris Kristofferson - Highwayman.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4238505363464355,Pop / Folk / Rock,False,False,0.0005,0.0,False,,,0.572
+Johnny Cash & Willie Nelson & Waylon Jennings & Kris Kristofferson - Highwayman.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3850667476654053,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.572
+Johnny Cash & Willie Nelson & Waylon Jennings & Kris Kristofferson - Highwayman.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.5387998987585385,Folk / Instrumental / Experimental,False,False,0.0533,0.0,False,,,0.572
+Johnny Cash & Willie Nelson & Waylon Jennings & Kris Kristofferson - Highwayman.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.449193253136312,Folk / International / Pop,False,False,0.0182,0.0,False,,,0.572
+Jon Pardi - Tied One On.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.8067474365234375,country / pop / rock,True,True,0.0005,0.0,False,,,0.581
+Jon Pardi - Tied One On.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.465989210825517,country / reggae / blues,True,True,0.0052,0.0,False,,,0.581
+Jon Pardi - Tied One On.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.3976652330397643,reggae / blues / country,False,True,0.0284,0.0,False,,,0.581
+Jon Pardi - Tied One On.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3836070597171783,Pop / International / Folk,False,False,0.0005,0.0,False,,,0.581
+Jon Pardi - Tied One On.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Pop,pop,0.2076753824949264,Pop / Hip-Hop / Rock,False,False,0.0002,0.0,False,,,0.581
+Jon Pardi - Tied One On.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4452363891585693,Pop / International / Folk,False,False,0.0536,0.0,False,,,0.581
+Jon Pardi - Tied One On.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.4094353174673401,International / Pop / Folk,False,False,0.0177,0.0,False,,,0.581
+Jordan Davis - Next Thing You Know.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.4849329888820648,country / pop / disco,True,True,0.0005,0.0,False,,,0.57
+Jordan Davis - Next Thing You Know.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3901471320835036,pop / classical / country,False,True,0.0052,0.0,False,,,0.57
+Jordan Davis - Next Thing You Know.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4930303402548802,country / pop / reggae,True,True,0.0248,0.0,False,,,0.57
+Jordan Davis - Next Thing You Know.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.8113357424736023,Folk / Instrumental / Country,False,True,0.0005,0.0,False,,,0.57
+Jordan Davis - Next Thing You Know.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.6038591265678406,Folk / Instrumental / Rock,False,False,0.0002,0.0,False,,,0.57
+Jordan Davis - Next Thing You Know.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3545575247207396,Folk / Pop / Instrumental,False,False,0.0531,0.0,False,,,0.57
+Jordan Davis - Next Thing You Know.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3743881359494666,Folk / Pop / Instrumental,False,False,0.0165,0.0,False,,,0.57
+Josh Turner - I Wouldn't Be A Man.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5132967233657837,country / pop / rock,True,True,0.0004,0.0,False,,,0.564
+Josh Turner - I Wouldn't Be A Man.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3336660948167879,country / pop / blues,True,True,0.0053,0.0,False,,,0.564
+Josh Turner - I Wouldn't Be A Man.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4927152762524462,country / blues / reggae,True,True,0.0207,0.0,False,,,0.564
+Josh Turner - I Wouldn't Be A Man.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4844099581241607,Folk / Pop / Country,False,True,0.0005,0.0,False,,,0.564
+Josh Turner - I Wouldn't Be A Man.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4606363773345947,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.564
+Josh Turner - I Wouldn't Be A Man.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4079367534164736,Folk / Pop / Instrumental,False,False,0.0531,0.0,False,,,0.564
+Josh Turner - I Wouldn't Be A Man.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5185588683574732,Folk / Pop / Instrumental,False,False,0.0174,0.0,False,,,0.564
+Josh Turner - Lay Low.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7627127170562744,pop / country / disco,False,True,0.0005,0.0,False,,,0.569
+Josh Turner - Lay Low.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3343586492357242,pop / rock / classical,False,False,0.0051,0.0,False,,,0.569
+Josh Turner - Lay Low.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5827372391501506,blues / rock / classical,False,False,0.0253,0.0,False,,,0.569
+Josh Turner - Lay Low.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3713677525520324,Folk / Rock / Pop,False,False,0.0005,0.0,False,,,0.569
+Josh Turner - Lay Low.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3021935820579529,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.569
+Josh Turner - Lay Low.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.3486522257122784,Electronic / Instrumental / Pop,False,False,0.0527,0.0,False,,,0.569
+Josh Turner - Lay Low.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.2379178715889449,Folk / Pop / Electronic,False,False,0.0213,0.0,False,,,0.569
+Josh Turner - Whatcha Reckon.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4695495963096618,rock / country / pop,False,True,0.0005,0.0,False,,,0.57
+Josh Turner - Whatcha Reckon.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3866678197034809,pop / rock / country,False,True,0.0052,0.0,False,,,0.57
+Josh Turner - Whatcha Reckon.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,rock,rock,0.3542527706944727,rock / blues / disco,False,False,0.0196,0.0,False,,,0.57
+Josh Turner - Whatcha Reckon.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.397577702999115,Pop / Country / Rock,False,True,0.0006,0.0,False,,,0.57
+Josh Turner - Whatcha Reckon.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.5200265645980835,Rock / Pop / Folk,False,False,0.0002,0.0,False,,,0.57
+Josh Turner - Whatcha Reckon.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3355137806352501,Pop / Folk / Rock,False,False,0.0539,0.0,False,,,0.57
+Josh Turner - Whatcha Reckon.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3820100415992034,Pop / International / Rock,False,False,0.0181,0.0,False,,,0.57
+Justin Timberlake & Carey Mulligan & Stark Sands - Five Hundred Miles.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.8214924931526184,country / jazz / rock,True,True,0.0005,0.0,False,,,0.549
+Justin Timberlake & Carey Mulligan & Stark Sands - Five Hundred Miles.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3816717281200553,country / classical / blues,True,True,0.0053,0.0,False,,,0.549
+Justin Timberlake & Carey Mulligan & Stark Sands - Five Hundred Miles.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.7087695864156196,country / blues / jazz,True,True,0.0203,0.0,False,,,0.549
+Justin Timberlake & Carey Mulligan & Stark Sands - Five Hundred Miles.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.7796004414558411,Folk / International / Instrumental,False,False,0.0005,0.0,False,,,0.549
+Justin Timberlake & Carey Mulligan & Stark Sands - Five Hundred Miles.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.7442248463630676,Folk / Rock / Instrumental,False,False,0.0002,0.0,False,,,0.549
+Justin Timberlake & Carey Mulligan & Stark Sands - Five Hundred Miles.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.6408490845561753,Folk / International / Pop,False,False,0.0534,0.0,False,,,0.549
+Justin Timberlake & Carey Mulligan & Stark Sands - Five Hundred Miles.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.7579927081971225,Folk / International / Instrumental,False,False,0.0193,0.0,False,,,0.549
+Kacey Musgraves - Good Ol' Boys Club.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.3202266097068786,pop / rock / disco,False,False,0.0005,0.0,False,,,0.595
+Kacey Musgraves - Good Ol' Boys Club.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3080515156185287,reggae / classical / blues,False,False,0.0052,0.0,False,,,0.595
+Kacey Musgraves - Good Ol' Boys Club.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4210658027853958,blues / country / reggae,False,True,0.0201,0.0,False,,,0.595
+Kacey Musgraves - Good Ol' Boys Club.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Country,country,0.3687631785869598,Country / Pop / Folk,True,True,0.0005,0.0,False,,,0.595
+Kacey Musgraves - Good Ol' Boys Club.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4103962779045105,Folk / Country / Pop,False,True,0.0002,0.0,False,,,0.595
+Kacey Musgraves - Good Ol' Boys Club.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.32085900217167,Pop / Folk / Instrumental,False,False,0.0548,0.0,False,,,0.595
+Kacey Musgraves - Good Ol' Boys Club.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4503828171569319,Folk / Pop / Instrumental,False,False,0.0216,0.0,False,,,0.595
+Kacey Musgraves - Step Off.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4549641013145447,pop / reggae / classical,False,False,0.0005,0.0,False,,,0.602
+Kacey Musgraves - Step Off.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.2129977795033815,country / pop / reggae,True,True,0.0053,0.0,False,,,0.602
+Kacey Musgraves - Step Off.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.854502354983165,country / reggae / blues,True,True,0.0259,0.0,False,,,0.602
+Kacey Musgraves - Step Off.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6495980024337769,Folk / Country / International,False,True,0.0005,0.0,False,,,0.602
+Kacey Musgraves - Step Off.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.6344967484474182,Folk / Country / International,False,True,0.0002,0.0,False,,,0.602
+Kacey Musgraves - Step Off.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4625005739933169,Folk / Pop / Experimental,False,False,0.0538,0.0,False,,,0.602
+Kacey Musgraves - Step Off.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.6433115512481541,Folk / Pop / International,False,False,0.0172,0.0,False,,,0.602
+Kassi Ashton - Drive You Out Of My Mind.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5245846509933472,pop / disco / classical,False,False,0.0005,0.0,False,,,0.592
+Kassi Ashton - Drive You Out Of My Mind.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.2429438574330833,pop / reggae / blues,False,False,0.0051,0.0,False,,,0.592
+Kassi Ashton - Drive You Out Of My Mind.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.3464542067246894,pop / blues / classical,False,False,0.0206,0.0,False,,,0.592
+Kassi Ashton - Drive You Out Of My Mind.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4084536135196686,Pop / Hip-Hop / International,False,False,0.0005,0.0,False,,,0.592
+Kassi Ashton - Drive You Out Of My Mind.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.2633815705776214,Hip-Hop / Electronic / Pop,False,False,0.0002,0.0,False,,,0.592
+Kassi Ashton - Drive You Out Of My Mind.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2591424989027628,Pop / Electronic / International,False,False,0.0535,0.0,False,,,0.592
+Kassi Ashton - Drive You Out Of My Mind.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2949541961200094,Pop / Hip-Hop / Experimental,False,False,0.0173,0.0,False,,,0.592
+Keith Urban - Tonight I Wanna Cry.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.4800287783145904,country / classical / rock,True,True,0.0005,0.0,False,,,0.594
+Keith Urban - Tonight I Wanna Cry.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.395125957137782,classical / pop / jazz,False,False,0.0052,0.0,False,,,0.594
+Keith Urban - Tonight I Wanna Cry.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.370615656538313,blues / classical / country,False,True,0.0246,0.0,False,,,0.594
+Keith Urban - Tonight I Wanna Cry.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5037551522254944,Folk / Instrumental / Classical,False,False,0.0005,0.0,False,,,0.594
+Keith Urban - Tonight I Wanna Cry.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4104371964931488,Folk / Classical / Instrumental,False,False,0.0002,0.0,False,,,0.594
+Keith Urban - Tonight I Wanna Cry.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.352689021258559,Instrumental / Pop / Folk,False,False,0.057,0.0,False,,,0.594
+Keith Urban - Tonight I Wanna Cry.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5230639437271418,Folk / Instrumental / Pop,False,False,0.0163,0.0,False,,,0.594
+Kidd G - Summer In A Small Town.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.5106136798858643,disco / pop / rock,False,False,0.0005,0.0,False,,,0.588
+Kidd G - Summer In A Small Town.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3456780266902785,hiphop / reggae / country,False,True,0.0052,0.0,False,,,0.588
+Kidd G - Summer In A Small Town.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.7637113614243807,hiphop / disco / blues,False,False,0.0223,0.0,False,,,0.588
+Kidd G - Summer In A Small Town.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7920767664909363,Hip-Hop / Electronic / Pop,False,False,0.0005,0.0,False,,,0.588
+Kidd G - Summer In A Small Town.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5413318872451782,Hip-Hop / Electronic / Rock,False,False,0.0002,0.0,False,,,0.588
+Kidd G - Summer In A Small Town.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3428994004918123,Hip-Hop / International / Pop,False,False,0.0526,0.0,False,,,0.588
+Kidd G - Summer In A Small Town.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4917664209258419,Hip-Hop / International / Pop,False,False,0.0163,0.0,False,,,0.588
+Kip Moore - She's Mine.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5957677960395813,rock / pop / metal,False,False,0.0005,0.0,False,,,0.58
+Kip Moore - She's Mine.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.3171824536315267,rock / reggae / metal,False,False,0.0052,0.0,False,,,0.58
+Kip Moore - She's Mine.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.34740938908348,reggae / rock / metal,False,False,0.0254,0.0,False,,,0.58
+Kip Moore - She's Mine.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.481339693069458,Rock / Pop / Folk,False,False,0.0005,0.0,False,,,0.58
+Kip Moore - She's Mine.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.7620102167129517,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.58
+Kip Moore - She's Mine.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.3046050474924042,Rock / Hip-Hop / Electronic,False,False,0.0539,0.0,False,,,0.58
+Kip Moore - She's Mine.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.1865984363610995,Hip-Hop / Rock / Pop,False,False,0.0225,0.0,False,,,0.58
+Lady A - Bartender.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.486837089061737,pop / rock / disco,False,False,0.0005,0.0,False,,,0.581
+Lady A - Bartender.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.2262985279758858,pop / blues / country,False,True,0.0051,0.0,False,,,0.581
+Lady A - Bartender.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.6630522939918582,blues / disco / rock,False,False,0.0287,0.0,False,,,0.581
+Lady A - Bartender.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4362671971321106,Hip-Hop / Pop / Folk,False,False,0.0005,0.0,False,,,0.581
+Lady A - Bartender.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3110352158546448,Hip-Hop / Pop / Rock,False,False,0.0002,0.0,False,,,0.581
+Lady A - Bartender.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3145237581192413,Folk / International / Pop,False,False,0.0533,0.0,False,,,0.581
+Lady A - Bartender.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3166933840425257,Folk / Pop / International,False,False,0.0229,0.0,False,,,0.581
+Lady A - Just A Kiss.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7050243020057678,pop / rock / country,False,True,0.0006,0.0,False,,,0.6
+Lady A - Just A Kiss.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.2689007218875777,rock / reggae / pop,False,False,0.0052,0.0,False,,,0.6
+Lady A - Just A Kiss.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.2797716096302476,reggae / country / pop,False,True,0.0218,0.0,False,,,0.6
+Lady A - Just A Kiss.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4833775162696838,Folk / Instrumental / Pop,False,False,0.0006,0.0,False,,,0.6
+Lady A - Just A Kiss.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4319583475589752,Folk / Pop / Hip-Hop,False,False,0.0002,0.0,False,,,0.6
+Lady A - Just A Kiss.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.2610546825690701,Experimental / Pop / Folk,False,False,0.0553,0.0,False,,,0.6
+Lady A - Just A Kiss.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3811883609753034,Pop / Folk / Experimental,False,False,0.0246,0.0,False,,,0.6
+Lauren Alaina & Trisha Yearwood - Getting Good.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7047312259674072,pop / country / reggae,False,True,0.0005,0.0,False,,,0.567
+Lauren Alaina & Trisha Yearwood - Getting Good.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.5802264165822838,pop / blues / country,False,True,0.0056,0.0,False,,,0.567
+Lauren Alaina & Trisha Yearwood - Getting Good.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.3408345043442581,pop / country / blues,False,True,0.0216,0.0,False,,,0.567
+Lauren Alaina & Trisha Yearwood - Getting Good.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.7023714184761047,Folk / International / Classical,False,False,0.0006,0.0,False,,,0.567
+Lauren Alaina & Trisha Yearwood - Getting Good.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.787399172782898,Folk / Instrumental / Pop,False,False,0.0002,0.0,False,,,0.567
+Lauren Alaina & Trisha Yearwood - Getting Good.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4194721187630585,Folk / Pop / Experimental,False,False,0.0552,0.0,False,,,0.567
+Lauren Alaina & Trisha Yearwood - Getting Good.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.6187369576425932,Folk / Pop / International,False,False,0.0218,0.0,False,,,0.567
+Lily Rose - Stronger Than I Am.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5307967662811279,rock / pop / country,False,True,0.0005,0.0,False,,,0.553
+Lily Rose - Stronger Than I Am.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3425391081569916,pop / country / classical,False,True,0.0052,0.0,False,,,0.553
+Lily Rose - Stronger Than I Am.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6260720764176324,country / pop / rock,True,True,0.0278,0.0,False,,,0.553
+Lily Rose - Stronger Than I Am.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.7181400060653687,Folk / Instrumental / Pop,False,False,0.0005,0.0,False,,,0.553
+Lily Rose - Stronger Than I Am.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.6166319251060486,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.553
+Lily Rose - Stronger Than I Am.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3860973253297988,Folk / Electronic / Pop,False,False,0.0535,0.0,False,,,0.553
+Lily Rose - Stronger Than I Am.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4402468811686783,Pop / Folk / Electronic,False,False,0.0178,0.0,False,,,0.553
+Lily Rose - Villain.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5007940530776978,pop / country / classical,False,True,0.0005,0.0,False,,,0.555
+Lily Rose - Villain.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.4252984355117637,pop / country / blues,False,True,0.0051,0.0,False,,,0.555
+Lily Rose - Villain.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6021708947793596,country / disco / pop,True,True,0.0243,0.0,False,,,0.555
+Lily Rose - Villain.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.7360631823539734,Folk / Hip-Hop / Instrumental,False,False,0.0006,0.0,False,,,0.555
+Lily Rose - Villain.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.5773394703865051,Folk / Pop / International,False,False,0.0003,0.0,False,,,0.555
+Lily Rose - Villain.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3851872969616093,Folk / Pop / International,False,False,0.0554,0.0,False,,,0.555
+Lily Rose - Villain.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4443686831578207,Folk / Pop / International,False,False,0.0213,0.0,False,,,0.555
+Little Big Town - Hell Yeah.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5689250230789185,rock / country / pop,False,True,0.0005,0.0,False,,,0.575
+Little Big Town - Hell Yeah.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.5530542648324488,reggae / pop / hiphop,False,False,0.0051,0.0,False,,,0.575
+Little Big Town - Hell Yeah.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.3916240513954857,reggae / blues / hiphop,False,False,0.0284,0.0,False,,,0.575
+Little Big Town - Hell Yeah.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4700638651847839,Pop / Folk / Soul-RnB,False,False,0.0005,0.0,False,,,0.575
+Little Big Town - Hell Yeah.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3245704174041748,Hip-Hop / Pop / Rock,False,False,0.0002,0.0,False,,,0.575
+Little Big Town - Hell Yeah.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4418542117177176,Hip-Hop / International / Electronic,False,False,0.0534,0.0,False,,,0.575
+Little Big Town - Hell Yeah.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3912161825087609,Hip-Hop / International / Pop,False,False,0.0171,0.0,False,,,0.575
+"Luke Bryan - Huntin', Fishin' and Lovin' Every Day.mp3",country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.3980396389961242,country / pop / rock,True,True,0.0005,0.0,False,,,0.571
+"Luke Bryan - Huntin', Fishin' and Lovin' Every Day.mp3",country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.4414908722911981,blues / rock / reggae,False,False,0.0051,0.0,False,,,0.571
+"Luke Bryan - Huntin', Fishin' and Lovin' Every Day.mp3",country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.90586711698145,blues / rock / reggae,False,False,0.0209,0.0,False,,,0.571
+"Luke Bryan - Huntin', Fishin' and Lovin' Every Day.mp3",country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5428940057754517,Folk / Pop / Rock,False,False,0.0005,0.0,False,,,0.571
+"Luke Bryan - Huntin', Fishin' and Lovin' Every Day.mp3",country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4513149857521057,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.571
+"Luke Bryan - Huntin', Fishin' and Lovin' Every Day.mp3",country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.417468684777068,Pop / Experimental / Folk,False,False,0.0531,0.0,False,,,0.571
+"Luke Bryan - Huntin', Fishin' and Lovin' Every Day.mp3",country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.2822765128384701,Folk / Instrumental / Pop,False,False,0.0214,0.0,False,,,0.571
+Luke Bryan - Kick the Dust Up.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.6008043885231018,rock / pop / country,False,True,0.0005,0.0,False,,,0.567
+Luke Bryan - Kick the Dust Up.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.2387158220083985,reggae / blues / pop,False,False,0.0052,0.0,False,,,0.567
+Luke Bryan - Kick the Dust Up.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.3619012961906415,blues / reggae / disco,False,False,0.0221,0.0,False,,,0.567
+Luke Bryan - Kick the Dust Up.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3484434187412262,Pop / Rock / Folk,False,False,0.0005,0.0,False,,,0.567
+Luke Bryan - Kick the Dust Up.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5545428991317749,Hip-Hop / Rock / Pop,False,False,0.0002,0.0,False,,,0.567
+Luke Bryan - Kick the Dust Up.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5755649961370884,Hip-Hop / Pop / Electronic,False,False,0.0535,0.0,False,,,0.567
+Luke Bryan - Kick the Dust Up.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4860056668326088,Hip-Hop / Pop / Electronic,False,False,0.0194,0.0,False,,,0.567
+Maddie & Tae - Friends Don't.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5361126065254211,pop / disco / rock,False,False,0.0005,0.0,False,,,0.566
+Maddie & Tae - Friends Don't.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.288678974060309,country / pop / reggae,True,True,0.0052,0.0,False,,,0.566
+Maddie & Tae - Friends Don't.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4882623582754134,blues / country / pop,False,True,0.0211,0.0,False,,,0.566
+Maddie & Tae - Friends Don't.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.2318541556596756,Folk / Hip-Hop / Pop,False,False,0.0005,0.0,False,,,0.566
+Maddie & Tae - Friends Don't.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Pop,pop,0.3891669511795044,Pop / Folk / Rock,False,False,0.0002,0.0,False,,,0.566
+Maddie & Tae - Friends Don't.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.5820871704301225,International / Pop / Folk,False,False,0.0532,0.0,False,,,0.566
+Maddie & Tae - Friends Don't.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3973001976663879,International / Pop / Folk,False,False,0.0171,0.0,False,,,0.566
+Morgan Wallen - I Deserve A Drink.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5660431385040283,country / pop / classical,True,True,0.0005,0.0,False,,,0.571
+Morgan Wallen - I Deserve A Drink.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3398744822164766,country / classical / pop,True,True,0.0051,0.0,False,,,0.571
+Morgan Wallen - I Deserve A Drink.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6285046763977911,country / classical / rock,True,True,0.0219,0.0,False,,,0.571
+Morgan Wallen - I Deserve A Drink.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3240049183368683,Folk / Pop / Country,False,True,0.0005,0.0,False,,,0.571
+Morgan Wallen - I Deserve A Drink.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2799697816371918,Folk / Pop / Rock,False,False,0.0002,0.0,False,,,0.571
+Morgan Wallen - I Deserve A Drink.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3750918135948814,Pop / Folk / International,False,False,0.0537,0.0,False,,,0.571
+Morgan Wallen - I Deserve A Drink.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2892860972520208,Pop / Instrumental / Folk,False,False,0.0183,0.0,False,,,0.571
+Morgan Wallen - Thought You Should Know.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.8050909042358398,country / pop / rock,True,True,0.0005,0.0,False,,,0.555
+Morgan Wallen - Thought You Should Know.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3453253486451669,reggae / classical / country,False,True,0.0052,0.0,False,,,0.555
+Morgan Wallen - Thought You Should Know.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6163796201057237,country / reggae / blues,True,True,0.0206,0.0,False,,,0.555
+Morgan Wallen - Thought You Should Know.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4011068940162658,Folk / International / Hip-Hop,False,False,0.0005,0.0,False,,,0.555
+Morgan Wallen - Thought You Should Know.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.400104820728302,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.555
+Morgan Wallen - Thought You Should Know.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.439960305031087,Pop / Electronic / Folk,False,False,0.0537,0.0,False,,,0.555
+Morgan Wallen - Thought You Should Know.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3498904617175603,Pop / Folk / Experimental,False,False,0.0168,0.0,False,,,0.555
+Morgan Wallen - You Proof.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.6536659002304077,rock / hiphop / pop,False,False,0.0005,0.0,False,,,0.569
+Morgan Wallen - You Proof.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3865630712554453,reggae / pop / country,False,True,0.0051,0.0,False,,,0.569
+Morgan Wallen - You Proof.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.3632544161022493,reggae / blues / country,False,True,0.0243,0.0,False,,,0.569
+Morgan Wallen - You Proof.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.2916187942028045,Hip-Hop / Pop / Folk,False,False,0.0005,0.0,False,,,0.569
+Morgan Wallen - You Proof.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2289024144411087,Folk / Hip-Hop / Electronic,False,False,0.0002,0.0,False,,,0.569
+Morgan Wallen - You Proof.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4705344756048754,Pop / Folk / Hip-Hop,False,False,0.0535,0.0,False,,,0.569
+Morgan Wallen - You Proof.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3943454966467034,Pop / Folk / Electronic,False,False,0.0225,0.0,False,,,0.569
+paftsy clion - Seven lonely days.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.981542944908142,country / disco / pop,True,True,0.0005,0.0,False,,,0.558
+paftsy clion - Seven lonely days.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.2878883292702051,country / disco / reggae,True,True,0.0051,0.0,False,,,0.558
+paftsy clion - Seven lonely days.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.7154582750437687,blues / disco / reggae,False,False,0.0216,0.0,False,,,0.558
+paftsy clion - Seven lonely days.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Country,country,0.3921213150024414,Country / Folk / Pop,True,True,0.0005,0.0,False,,,0.558
+paftsy clion - Seven lonely days.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Country,country,0.3646464049816131,Country / Folk / Rock,True,True,0.0002,0.0,False,,,0.558
+paftsy clion - Seven lonely days.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.4522162710752425,International / Pop / Rock,False,False,0.0536,0.0,False,,,0.558
+paftsy clion - Seven lonely days.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3204867505047358,Pop / International / Folk,False,False,0.0163,0.0,False,,,0.558
+Parker McCollum - Handle On You.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4615962505340576,rock / pop / disco,False,False,0.0004,0.0,False,,,0.577
+Parker McCollum - Handle On You.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.2192989535128537,country / reggae / disco,True,True,0.0052,0.0,False,,,0.577
+Parker McCollum - Handle On You.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.2646717705182249,blues / metal / disco,False,False,0.0238,0.0,False,,,0.577
+Parker McCollum - Handle On You.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3892775475978851,Pop / Rock / Folk,False,False,0.0005,0.0,False,,,0.577
+Parker McCollum - Handle On You.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3797627091407776,Rock / Electronic / Pop,False,False,0.0002,0.0,False,,,0.577
+Parker McCollum - Handle On You.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3438624594907287,Hip-Hop / Electronic / Pop,False,False,0.0526,0.0,False,,,0.577
+Parker McCollum - Handle On You.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3166318636584217,Pop / Electronic / Hip-Hop,False,False,0.0186,0.0,False,,,0.577
+Parker McCollum - Speed.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4765587747097015,rock / country / pop,False,True,0.0005,0.0,False,,,0.615
+Parker McCollum - Speed.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.4348270525564492,rock / country / metal,False,True,0.0052,0.0,False,,,0.615
+Parker McCollum - Speed.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.4209631436759763,metal / rock / country,False,True,0.0243,0.0,False,,,0.615
+Parker McCollum - Speed.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.5495250821113586,Rock / Pop / Folk,False,False,0.0006,0.0,False,,,0.615
+Parker McCollum - Speed.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.7595300078392029,Rock / Country / Pop,False,True,0.0002,0.0,False,,,0.615
+Parker McCollum - Speed.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.4094219245378332,Rock / Pop / International,False,False,0.0561,0.0,False,,,0.615
+Parker McCollum - Speed.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.5943500069342116,Rock / Pop / International,False,False,0.0192,0.0,False,,,0.615
+Priscilla Block - Off The Deep End.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.9975382089614868,pop / hiphop / rock,False,False,0.0005,0.0,False,,,0.584
+Priscilla Block - Off The Deep End.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.4327597821379475,pop / reggae / hiphop,False,False,0.0055,0.0,False,,,0.584
+Priscilla Block - Off The Deep End.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.4280025745427449,pop / hiphop / reggae,False,False,0.0238,0.0,False,,,0.584
+Priscilla Block - Off The Deep End.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4668926298618316,Hip-Hop / Pop / Folk,False,False,0.0005,0.0,False,,,0.584
+Priscilla Block - Off The Deep End.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4148991703987121,Hip-Hop / Rock / Pop,False,False,0.0002,0.0,False,,,0.584
+Priscilla Block - Off The Deep End.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2803177231401371,Hip-Hop / Pop / International,False,False,0.0527,0.0,False,,,0.584
+Priscilla Block - Off The Deep End.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3581630992463426,International / Hip-Hop / Pop,False,False,0.0226,0.0,False,,,0.584
+Ray Peterson - Tell Laura I Love Her.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5360997915267944,rock / reggae / jazz,False,False,0.0005,0.0,False,,,0.558
+Ray Peterson - Tell Laura I Love Her.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4116140662826105,reggae / blues / country,False,True,0.0051,0.0,False,,,0.558
+Ray Peterson - Tell Laura I Love Her.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.6888678552573995,blues / reggae / country,False,True,0.025,0.0,False,,,0.558
+Ray Peterson - Tell Laura I Love Her.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4967880845069885,Folk / Pop / Country,False,True,0.0005,0.0,False,,,0.558
+Ray Peterson - Tell Laura I Love Her.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3481917083263397,Folk / Experimental / Rock,False,False,0.0002,0.0,False,,,0.558
+Ray Peterson - Tell Laura I Love Her.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3933544468486049,International / Folk / Hip-Hop,False,False,0.0531,0.0,False,,,0.558
+Ray Peterson - Tell Laura I Love Her.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3485750487926631,International / Pop / Folk,False,False,0.0198,0.0,False,,,0.558
+Richard Hawley - Dark Road.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5297843217849731,rock / pop / country,False,True,0.0005,0.0,False,,,0.566
+Richard Hawley - Dark Road.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.530602944898818,rock / disco / country,False,True,0.0052,0.0,False,,,0.566
+Richard Hawley - Dark Road.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,rock,rock,0.647510880734331,rock / disco / reggae,False,False,0.0269,0.0,False,,,0.566
+Richard Hawley - Dark Road.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2828272581100464,Pop / Folk / Rock,False,False,0.0005,0.0,False,,,0.566
+Richard Hawley - Dark Road.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3746471107006073,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.566
+Richard Hawley - Dark Road.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2829680497008474,Pop / Rock / Experimental,False,False,0.0551,0.0,False,,,0.566
+Richard Hawley - Dark Road.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2401909352958495,Pop / Rock / Instrumental,False,False,0.0201,0.0,False,,,0.566
+ringston trio - Where have all the flowers gone.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.6428111791610718,country / pop / jazz,True,True,0.0005,0.0,False,,,0.587
+ringston trio - Where have all the flowers gone.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3044171775503658,country / pop / reggae,True,True,0.0053,0.0,False,,,0.587
+ringston trio - Where have all the flowers gone.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8679807786821405,blues / jazz / disco,False,False,0.0282,0.0,False,,,0.587
+ringston trio - Where have all the flowers gone.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.7384974956512451,Folk / Rock / Pop,False,False,0.0006,0.0,False,,,0.587
+ringston trio - Where have all the flowers gone.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3865497708320617,Folk / Rock / Instrumental,False,False,0.0002,0.0,False,,,0.587
+ringston trio - Where have all the flowers gone.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3135659075726395,International / Pop / Instrumental,False,False,0.0554,0.0,False,,,0.587
+ringston trio - Where have all the flowers gone.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4005054966857904,Pop / Hip-Hop / Electronic,False,False,0.0194,0.0,False,,,0.587
+Roch Voisine - Take Me Home Country Roads.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.933808445930481,country / blues / pop,True,True,0.0005,0.0,False,,,0.561
+Roch Voisine - Take Me Home Country Roads.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.5162958427543298,country / blues / reggae,True,True,0.0052,0.0,False,,,0.561
+Roch Voisine - Take Me Home Country Roads.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5974107709310282,country / blues / disco,True,True,0.0244,0.0,False,,,0.561
+Roch Voisine - Take Me Home Country Roads.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.533694863319397,Folk / Country / Pop,False,True,0.0006,0.0,False,,,0.561
+Roch Voisine - Take Me Home Country Roads.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4730070531368255,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.561
+Roch Voisine - Take Me Home Country Roads.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3675432868630625,International / Folk / Pop,False,False,0.0553,0.0,False,,,0.561
+Roch Voisine - Take Me Home Country Roads.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4068791496054816,Folk / International / Pop,False,False,0.0177,0.0,False,,,0.561
+Sam Hunt - Kinfolks.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.1931203603744506,hiphop / pop / country,False,True,0.0005,0.0,False,,,0.575
+Sam Hunt - Kinfolks.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4441785079290826,reggae / country / disco,False,True,0.0051,0.0,False,,,0.575
+Sam Hunt - Kinfolks.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.3901787747394719,reggae / blues / country,False,True,0.0242,0.0,False,,,0.575
+Sam Hunt - Kinfolks.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3204764425754547,Pop / Folk / Hip-Hop,False,False,0.0006,0.0,False,,,0.575
+Sam Hunt - Kinfolks.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.2215093672275543,Hip-Hop / Pop / Electronic,False,False,0.0003,0.0,False,,,0.575
+Sam Hunt - Kinfolks.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.5238030346308394,Pop / International / Hip-Hop,False,False,0.0544,0.0,False,,,0.575
+Sam Hunt - Kinfolks.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2539549880416256,Hip-Hop / Pop / International,False,False,0.0199,0.0,False,,,0.575
+Shania Twain - Not Just A Girl.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5905438661575317,pop / rock / disco,False,False,0.0005,0.0,False,,,0.569
+Shania Twain - Not Just A Girl.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.2931737872819271,country / pop / disco,True,True,0.0051,0.0,False,,,0.569
+Shania Twain - Not Just A Girl.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.345655574048714,country / disco / blues,True,True,0.0209,0.0,False,,,0.569
+Shania Twain - Not Just A Girl.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4708642959594726,Pop / Folk / Country,False,True,0.0005,0.0,False,,,0.569
+Shania Twain - Not Just A Girl.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Pop,pop,0.2947571873664856,Pop / Rock / Electronic,False,False,0.0002,0.0,False,,,0.569
+Shania Twain - Not Just A Girl.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4494205238796566,Pop / International / Hip-Hop,False,False,0.053,0.0,False,,,0.569
+Shania Twain - Not Just A Girl.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.327776907914434,Pop / Hip-Hop / International,False,False,0.0214,0.0,False,,,0.569
+Shania Twain - Waking Up Dreaming.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.8009539842605591,pop / hiphop / reggae,False,False,0.0005,0.0,False,,,0.585
+Shania Twain - Waking Up Dreaming.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.4106434489120819,pop / hiphop / reggae,False,False,0.0052,0.0,False,,,0.585
+Shania Twain - Waking Up Dreaming.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9072557477912346,hiphop / pop / disco,False,False,0.0264,0.0,False,,,0.585
+Shania Twain - Waking Up Dreaming.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.5053418874740601,Pop / Hip-Hop / Electronic,False,False,0.0006,0.0,False,,,0.585
+Shania Twain - Waking Up Dreaming.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5015451312065125,Hip-Hop / Electronic / Pop,False,False,0.0002,0.0,False,,,0.585
+Shania Twain - Waking Up Dreaming.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3886960696183605,Hip-Hop / Electronic / Pop,False,False,0.0547,0.0,False,,,0.585
+Shania Twain - Waking Up Dreaming.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.4276460896081752,Electronic / Hip-Hop / International,False,False,0.0188,0.0,False,,,0.585
+Skeeter Davis - The end of the world.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4987425208091736,pop / country / disco,False,True,0.0005,0.0,False,,,0.578
+Skeeter Davis - The end of the world.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.3138825198731111,classical / pop / country,False,True,0.0052,0.0,False,,,0.578
+Skeeter Davis - The end of the world.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.2585259068576157,blues / classical / country,False,True,0.0202,0.0,False,,,0.578
+Skeeter Davis - The end of the world.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3632139265537262,Folk / International / Pop,False,False,0.0005,0.0,False,,,0.578
+Skeeter Davis - The end of the world.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3616401553153991,Folk / Instrumental / Pop,False,False,0.0002,0.0,False,,,0.578
+Skeeter Davis - The end of the world.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.2945791033871592,Folk / International / Pop,False,False,0.053,0.0,False,,,0.578
+Skeeter Davis - The end of the world.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.273623032646645,Folk / Pop / International,False,False,0.0223,0.0,False,,,0.578
+Taylor Swift & The Chicks - Soon You’ll Get Better.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7676175832748413,pop / reggae / rock,False,False,0.0005,0.0,False,,,0.571
+Taylor Swift & The Chicks - Soon You’ll Get Better.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.4026682364787551,pop / reggae / blues,False,False,0.0052,0.0,False,,,0.571
+Taylor Swift & The Chicks - Soon You’ll Get Better.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4685157482556416,blues / reggae / pop,False,False,0.024,0.0,False,,,0.571
+Taylor Swift & The Chicks - Soon You’ll Get Better.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.9338124394416808,Folk / Pop / Instrumental,False,False,0.0006,0.0,False,,,0.571
+Taylor Swift & The Chicks - Soon You’ll Get Better.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.8534997701644897,Folk / Instrumental / International,False,False,0.0003,0.0,False,,,0.571
+Taylor Swift & The Chicks - Soon You’ll Get Better.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.428521595036942,Folk / Pop / International,False,False,0.054,0.0,False,,,0.571
+Taylor Swift & The Chicks - Soon You’ll Get Better.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.6768657889155543,Folk / Pop / International,False,False,0.0219,0.0,False,,,0.571
+Taylor Swift - Fearless (Taylor’s Version).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.6974592208862305,pop / rock / country,False,True,0.0005,0.0,False,,,0.566
+Taylor Swift - Fearless (Taylor’s Version).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3060083581810232,pop / country / jazz,False,True,0.0052,0.0,False,,,0.566
+Taylor Swift - Fearless (Taylor’s Version).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.3476072975441128,disco / pop / country,False,True,0.0204,0.0,False,,,0.566
+Taylor Swift - Fearless (Taylor’s Version).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2919226288795471,Pop / Instrumental / Hip-Hop,False,False,0.0006,0.0,False,,,0.566
+Taylor Swift - Fearless (Taylor’s Version).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2200667858123779,Rock / Pop / Folk,False,False,0.0002,0.0,False,,,0.566
+Taylor Swift - Fearless (Taylor’s Version).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4320749782548641,Pop / International / Electronic,False,False,0.0553,0.0,False,,,0.566
+Taylor Swift - Fearless (Taylor’s Version).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3419368618316954,International / Pop / Electronic,False,False,0.0229,0.0,False,,,0.566
+Taylor Swift - If This Was A Movie (Taylor’s Version).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7345143556594849,pop / country / disco,False,True,0.0005,0.0,False,,,0.579
+Taylor Swift - If This Was A Movie (Taylor’s Version).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.6314021677615327,pop / blues / classical,False,False,0.0052,0.0,False,,,0.579
+Taylor Swift - If This Was A Movie (Taylor’s Version).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.7532946946585902,pop / blues / country,False,True,0.0257,0.0,False,,,0.579
+Taylor Swift - If This Was A Movie (Taylor’s Version).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.9674593806266784,Folk / Pop / International,False,False,0.0005,0.0,False,,,0.579
+Taylor Swift - If This Was A Movie (Taylor’s Version).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.7085329294204712,Folk / Hip-Hop / Electronic,False,False,0.0002,0.0,False,,,0.579
+Taylor Swift - If This Was A Movie (Taylor’s Version).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.4977099383319557,Electronic / Folk / Pop,False,False,0.0537,0.0,False,,,0.579
+Taylor Swift - If This Was A Movie (Taylor’s Version).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4951247661298116,Pop / Folk / Electronic,False,False,0.0167,0.0,False,,,0.579
+Taylor Swift - Love Story (Taylor’s Version).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4631884098052978,pop / rock / country,False,True,0.0005,0.0,False,,,0.587
+Taylor Swift - Love Story (Taylor’s Version).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3385816731199665,pop / country / classical,False,True,0.0053,0.0,False,,,0.587
+Taylor Swift - Love Story (Taylor’s Version).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.7827370931412673,country / pop / reggae,True,True,0.0211,0.0,False,,,0.587
+Taylor Swift - Love Story (Taylor’s Version).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3374963104724884,Pop / Folk / Instrumental,False,False,0.0005,0.0,False,,,0.587
+Taylor Swift - Love Story (Taylor’s Version).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4721086025238037,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.587
+Taylor Swift - Love Story (Taylor’s Version).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3674524325447835,Pop / Folk / Instrumental,False,False,0.0539,0.0,False,,,0.587
+Taylor Swift - Love Story (Taylor’s Version).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4306359978391931,Pop / Folk / International,False,False,0.0172,0.0,False,,,0.587
+Taylor Swift - Mr. Perfectly Fine (Taylor’s Version) (From The Vault).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.8057498931884766,pop / rock / classical,False,False,0.0005,0.0,False,,,0.57
+Taylor Swift - Mr. Perfectly Fine (Taylor’s Version) (From The Vault).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.372635468820001,pop / country / blues,False,True,0.0052,0.0,False,,,0.57
+Taylor Swift - Mr. Perfectly Fine (Taylor’s Version) (From The Vault).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.4304863596004534,pop / rock / country,False,True,0.0208,0.0,False,,,0.57
+Taylor Swift - Mr. Perfectly Fine (Taylor’s Version) (From The Vault).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3683266043663025,Pop / Rock / Folk,False,False,0.0005,0.0,False,,,0.57
+Taylor Swift - Mr. Perfectly Fine (Taylor’s Version) (From The Vault).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2775585353374481,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.57
+Taylor Swift - Mr. Perfectly Fine (Taylor’s Version) (From The Vault).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.5605100879507545,Pop / International / Experimental,False,False,0.0551,0.0,False,,,0.57
+Taylor Swift - Mr. Perfectly Fine (Taylor’s Version) (From The Vault).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3723279403418219,Pop / International / Folk,False,False,0.0168,0.0,False,,,0.57
+Taylor Swift - You Belong With Me (Taylor's Version).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7136198878288269,pop / country / blues,False,True,0.0005,0.0,False,,,0.561
+Taylor Swift - You Belong With Me (Taylor's Version).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.6528085820819708,pop / reggae / country,False,True,0.0053,0.0,False,,,0.561
+Taylor Swift - You Belong With Me (Taylor's Version).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.6318630422492139,pop / blues / reggae,False,False,0.0215,0.0,False,,,0.561
+Taylor Swift - You Belong With Me (Taylor's Version).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4838128685951233,Folk / Pop / Electronic,False,False,0.0005,0.0,False,,,0.561
+Taylor Swift - You Belong With Me (Taylor's Version).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4224453568458557,Folk / Pop / Electronic,False,False,0.0002,0.0,False,,,0.561
+Taylor Swift - You Belong With Me (Taylor's Version).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4480848938604101,Pop / Electronic / Folk,False,False,0.0535,0.0,False,,,0.561
+Taylor Swift - You Belong With Me (Taylor's Version).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2912541051201034,Pop / Folk / Electronic,False,False,0.0189,0.0,False,,,0.561
+The Brother Four - Blownin in the wing.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.7684695720672607,rock / classical / country,False,True,0.0005,0.0,False,,,0.597
+The Brother Four - Blownin in the wing.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3596034285202424,country / rock / jazz,True,True,0.0051,0.0,False,,,0.597
+The Brother Four - Blownin in the wing.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,rock,rock,0.5823867953339461,rock / jazz / blues,False,False,0.0264,0.0,False,,,0.597
+The Brother Four - Blownin in the wing.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5033738017082214,Folk / Country / Experimental,False,True,0.0005,0.0,False,,,0.597
+The Brother Four - Blownin in the wing.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3229544162750244,Rock / Folk / Experimental,False,False,0.0002,0.0,False,,,0.597
+The Brother Four - Blownin in the wing.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3221297680718166,Pop / Experimental / Hip-Hop,False,False,0.0537,0.0,False,,,0.597
+The Brother Four - Blownin in the wing.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2833417916228655,Hip-Hop / Pop / Experimental,False,False,0.0164,0.0,False,,,0.597
+The Brothers Four - Lemon tree.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.4934546947479248,country / blues / classical,True,True,0.0005,0.0,False,,,0.576
+The Brothers Four - Lemon tree.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.2482149288406936,reggae / country / blues,False,True,0.0051,0.0,False,,,0.576
+The Brothers Four - Lemon tree.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.7735277946396877,blues / rock / jazz,False,False,0.0281,0.0,False,,,0.576
+The Brothers Four - Lemon tree.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6431741118431091,Folk / International / Rock,False,False,0.0005,0.0,False,,,0.576
+The Brothers Four - Lemon tree.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3593815565109253,Folk / Rock / International,False,False,0.0002,0.0,False,,,0.576
+The Brothers Four - Lemon tree.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.2915831351408941,International / Pop / Folk,False,False,0.0546,0.0,False,,,0.576
+The Brothers Four - Lemon tree.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4553748899986801,Folk / Pop / International,False,False,0.0215,0.0,False,,,0.576
+The Mamas & the Papas - California Dreaming.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.842171311378479,rock / metal / country,False,True,0.0005,0.0,False,,,0.56
+The Mamas & the Papas - California Dreaming.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.5169894574909588,metal / rock / country,False,True,0.0052,0.0,False,,,0.56
+The Mamas & the Papas - California Dreaming.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.6998677890547873,metal / rock / blues,False,False,0.0205,0.0,False,,,0.56
+The Mamas & the Papas - California Dreaming.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2668664157390594,Pop / Folk / Rock,False,False,0.0006,0.0,False,,,0.56
+The Mamas & the Papas - California Dreaming.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4608017802238464,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.56
+The Mamas & the Papas - California Dreaming.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3453676988150366,Pop / Rock / Experimental,False,False,0.0533,0.0,False,,,0.56
+The Mamas & the Papas - California Dreaming.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3324036324998477,Pop / Rock / Experimental,False,False,0.0176,0.0,False,,,0.56
+The War and Treaty - That's How Love Is Made.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.4143230319023132,country / classical / jazz,True,True,0.0005,0.0,False,,,0.554
+The War and Treaty - That's How Love Is Made.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.33649271817989,blues / classical / country,False,True,0.0052,0.0,False,,,0.554
+The War and Treaty - That's How Love Is Made.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.7517797036305993,blues / country / reggae,False,True,0.0262,0.0,False,,,0.554
+The War and Treaty - That's How Love Is Made.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3690829277038574,Folk / Instrumental / Jazz,False,False,0.0005,0.0,False,,,0.554
+The War and Treaty - That's How Love Is Made.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3410087525844574,Folk / Instrumental / Classical,False,False,0.0002,0.0,False,,,0.554
+The War and Treaty - That's How Love Is Made.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3361766597830928,Folk / Instrumental / Experimental,False,False,0.053,0.0,False,,,0.554
+The War and Treaty - That's How Love Is Made.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3014350689296257,Folk / Instrumental / Pop,False,False,0.017,0.0,False,,,0.554
+"Toby Keith - Courtesy Of The Red, White And Blue (The Angry American).mp3",country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.8535834550857544,country / pop / jazz,True,True,0.0005,0.0,False,,,0.567
+"Toby Keith - Courtesy Of The Red, White And Blue (The Angry American).mp3",country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3373802293283117,country / blues / pop,True,True,0.0052,0.0,False,,,0.567
+"Toby Keith - Courtesy Of The Red, White And Blue (The Angry American).mp3",country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6283917146522857,country / blues / reggae,True,True,0.0241,0.0,False,,,0.567
+"Toby Keith - Courtesy Of The Red, White And Blue (The Angry American).mp3",country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.808925986289978,Folk / Spoken / Rock,False,False,0.0005,0.0,False,,,0.567
+"Toby Keith - Courtesy Of The Red, White And Blue (The Angry American).mp3",country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4633725583553314,Folk / Rock / International,False,False,0.0002,0.0,False,,,0.567
+"Toby Keith - Courtesy Of The Red, White And Blue (The Angry American).mp3",country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4006265134859047,Pop / Folk / Experimental,False,False,0.0541,0.0,False,,,0.567
+"Toby Keith - Courtesy Of The Red, White And Blue (The Angry American).mp3",country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4571437354993809,Folk / Pop / International,False,False,0.0192,0.0,False,,,0.567
+Trio San Juan - Quizas quizas quizas.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5697956085205078,rock / disco / country,False,True,0.0005,0.0,False,,,0.586
+Trio San Juan - Quizas quizas quizas.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,disco,其他,0.3519118864715737,disco / pop / hiphop,False,False,0.0053,0.0,False,,,0.586
+Trio San Juan - Quizas quizas quizas.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.3767673162567391,pop / disco / blues,False,False,0.0245,0.0,False,,,0.586
+Trio San Juan - Quizas quizas quizas.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.4686050415039062,International / Folk / Experimental,False,False,0.0005,0.0,False,,,0.586
+Trio San Juan - Quizas quizas quizas.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2547695934772491,Folk / International / Hip-Hop,False,False,0.0002,0.0,False,,,0.586
+Trio San Juan - Quizas quizas quizas.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3540812282873722,Hip-Hop / Electronic / International,False,False,0.0545,0.0,False,,,0.586
+Trio San Juan - Quizas quizas quizas.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2996595151151288,Hip-Hop / Pop / Electronic,False,False,0.0231,0.0,False,,,0.586
+Tyler Hubbard - 5 Foot 9.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.3434008061885834,pop / disco / reggae,False,False,0.0005,0.0,False,,,0.569
+Tyler Hubbard - 5 Foot 9.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3625666726361136,reggae / blues / pop,False,False,0.0053,0.0,False,,,0.569
+Tyler Hubbard - 5 Foot 9.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5283137431945625,blues / pop / reggae,False,False,0.0205,0.0,False,,,0.569
+Tyler Hubbard - 5 Foot 9.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4365065693855285,Folk / Pop / Experimental,False,False,0.0005,0.0,False,,,0.569
+Tyler Hubbard - 5 Foot 9.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4213376939296722,Folk / Pop / Hip-Hop,False,False,0.0002,0.0,False,,,0.569
+Tyler Hubbard - 5 Foot 9.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.2687769664982438,Instrumental / Folk / Pop,False,False,0.0529,0.0,False,,,0.569
+Tyler Hubbard - 5 Foot 9.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2491861503659514,Pop / Folk / International,False,False,0.0188,0.0,False,,,0.569
+Various Artists - Jambalaya hank williams.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.3390005230903625,country / rock / reggae,True,True,0.0005,0.0,False,,,0.568
+Various Artists - Jambalaya hank williams.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.4332363779273683,classical / country / jazz,False,True,0.0052,0.0,False,,,0.568
+Various Artists - Jambalaya hank williams.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.4532886731670972,classical / disco / rock,False,False,0.0204,0.0,False,,,0.568
+Various Artists - Jambalaya hank williams.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4788574278354645,Folk / Jazz / Pop,False,False,0.0005,0.0,False,,,0.568
+Various Artists - Jambalaya hank williams.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3514227569103241,Folk / Pop / Jazz,False,False,0.0002,0.0,False,,,0.568
+Various Artists - Jambalaya hank williams.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3463761752028076,Pop / Experimental / Instrumental,False,False,0.0546,0.0,False,,,0.568
+Various Artists - Jambalaya hank williams.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2695507504311198,Pop / Experimental / Instrumental,False,False,0.0172,0.0,False,,,0.568
+Willie Nelson & Lucinda Williams - Overtime.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.8804928064346313,country / rock / pop,True,True,0.0005,0.0,False,,,0.593
+Willie Nelson & Lucinda Williams - Overtime.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3756319981890701,blues / country / jazz,False,True,0.0051,0.0,False,,,0.593
+Willie Nelson & Lucinda Williams - Overtime.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.9451897113741408,blues / country / rock,False,True,0.0338,0.0,False,,,0.593
+Willie Nelson & Lucinda Williams - Overtime.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.626050591468811,Folk / Country / Jazz,False,True,0.0006,0.0,False,,,0.593
+Willie Nelson & Lucinda Williams - Overtime.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.5539501309394836,Folk / Instrumental / Jazz,False,False,0.0002,0.0,False,,,0.593
+Willie Nelson & Lucinda Williams - Overtime.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.55022297350654,Folk / Instrumental / Experimental,False,False,0.0548,0.0,False,,,0.593
+Willie Nelson & Lucinda Williams - Overtime.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.6753438248753231,Folk / Instrumental / Pop,False,False,0.0186,0.0,False,,,0.593
+Willie Nelson - Heart Of Gold.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.3996601104736328,rock / pop / country,False,True,0.0005,0.0,False,,,0.565
+Willie Nelson - Heart Of Gold.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.4604011864605309,classical / country / reggae,False,True,0.0051,0.0,False,,,0.565
+Willie Nelson - Heart Of Gold.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.3798710141930252,classical / reggae / jazz,False,False,0.0277,0.0,False,,,0.565
+Willie Nelson - Heart Of Gold.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.360300749540329,Pop / Instrumental / Rock,False,False,0.0005,0.0,False,,,0.565
+Willie Nelson - Heart Of Gold.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3750260770320892,Rock / Pop / Electronic,False,False,0.0002,0.0,False,,,0.565
+Willie Nelson - Heart Of Gold.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.3968341332453335,Experimental / International / Pop,False,False,0.0536,0.0,False,,,0.565
+Willie Nelson - Heart Of Gold.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3541214752590341,International / Experimental / Pop,False,False,0.0192,0.0,False,,,0.565
+Willie Nelson - She Is Gone.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.4459045827388763,country / rock / blues,True,True,0.0005,0.0,False,,,0.557
+Willie Nelson - She Is Gone.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.5039794131381696,blues / country / classical,False,True,0.0052,0.0,False,,,0.557
+Willie Nelson - She Is Gone.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.6571253213340376,blues / country / rock,False,True,0.0212,0.0,False,,,0.557
+Willie Nelson - She Is Gone.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.739101767539978,Folk / Jazz / Rock,False,False,0.0005,0.0,False,,,0.557
+Willie Nelson - She Is Gone.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.7017395496368408,Folk / Rock / Instrumental,False,False,0.0002,0.0,False,,,0.557
+Willie Nelson - She Is Gone.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.5573543202843634,Folk / Experimental / Instrumental,False,False,0.0532,0.0,False,,,0.557
+Willie Nelson - She Is Gone.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.7338032064377702,Folk / Instrumental / Experimental,False,False,0.0173,0.0,False,,,0.557
+Wynners - 4_55(part of game).mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4772327542304992,rock / country / reggae,False,True,0.0004,0.0,False,,,0.555
+Wynners - 4_55(part of game).mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3947699424360713,country / reggae / rock,True,True,0.0052,0.0,False,,,0.555
+Wynners - 4_55(part of game).mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.357686333002474,country / blues / rock,True,True,0.0276,0.0,False,,,0.555
+Wynners - 4_55(part of game).mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3322426676750183,Pop / Folk / International,False,False,0.0005,0.0,False,,,0.555
+Wynners - 4_55(part of game).mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3642602264881134,Rock / Pop / International,False,False,0.0002,0.0,False,,,0.555
+Wynners - 4_55(part of game).mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.264746899920442,Pop / International / Experimental,False,False,0.0529,0.0,False,,,0.555
+Wynners - 4_55(part of game).mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3300205656363286,Pop / Experimental / International,False,False,0.0216,0.0,False,,,0.555
+Zac Brown Band - Toes.mp3,country,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5412553548812866,country / rock / pop,True,True,0.0005,0.0,False,,,0.576
+Zac Brown Band - Toes.mp3,country,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.375112001118787,blues / pop / country,False,True,0.0051,0.0,False,,,0.576
+Zac Brown Band - Toes.mp3,country,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4689214548642592,country / blues / disco,True,True,0.0262,0.0,False,,,0.576
+Zac Brown Band - Toes.mp3,country,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6439749002456665,Folk / Jazz / Instrumental,False,False,0.0005,0.0,False,,,0.576
+Zac Brown Band - Toes.mp3,country,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.6239839196205139,Folk / Rock / Jazz,False,False,0.0003,0.0,False,,,0.576
+Zac Brown Band - Toes.mp3,country,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.5058466328898055,Folk / Experimental / Pop,False,False,0.0534,0.0,False,,,0.576
+Zac Brown Band - Toes.mp3,country,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5646101966381598,Folk / Pop / Instrumental,False,False,0.0231,0.0,False,,,0.576

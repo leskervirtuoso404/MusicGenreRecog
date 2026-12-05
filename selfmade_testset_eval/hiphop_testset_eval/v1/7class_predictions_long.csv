@@ -1,0 +1,701 @@
+﻿file,genre,model,family,kind,n_classes,n_slices,top1,pred_canon,p_top1,top3,hit_top1,hit_top3,sec_score,sec_struct,fallback,n_segments,agreement,sec_song
+$atori Zoom & Fulmetalparka$ - Soulja (feat. Fulmetalparka$).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5273831486701965,rock / pop / hiphop,False,True,0.0005,0.0,False,,,0.562
+$atori Zoom & Fulmetalparka$ - Soulja (feat. Fulmetalparka$).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4051378968558338,hiphop / reggae / pop,True,True,0.0051,0.0,False,,,0.562
+$atori Zoom & Fulmetalparka$ - Soulja (feat. Fulmetalparka$).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6154149909413396,hiphop / pop / reggae,True,True,0.0242,0.0,False,,,0.562
+$atori Zoom & Fulmetalparka$ - Soulja (feat. Fulmetalparka$).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4517168998718261,Hip-Hop / Experimental / International,True,True,0.0005,0.0,False,,,0.562
+$atori Zoom & Fulmetalparka$ - Soulja (feat. Fulmetalparka$).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4476021230220794,Hip-Hop / Experimental / Electronic,True,True,0.0002,0.0,False,,,0.562
+$atori Zoom & Fulmetalparka$ - Soulja (feat. Fulmetalparka$).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3872643641178638,Hip-Hop / International / Experimental,True,True,0.0533,0.0,False,,,0.562
+$atori Zoom & Fulmetalparka$ - Soulja (feat. Fulmetalparka$).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4623940187169496,Hip-Hop / International / Electronic,True,True,0.0193,0.0,False,,,0.562
+$atori Zoom - BREAK DOWN.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.5454248189926147,hiphop / reggae / rock,True,True,0.0004,0.0,False,,,0.569
+$atori Zoom - BREAK DOWN.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4715922039062095,hiphop / pop / reggae,True,True,0.0052,0.0,False,,,0.569
+$atori Zoom - BREAK DOWN.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.699914083594141,hiphop / classical / rock,True,True,0.0213,0.0,False,,,0.569
+$atori Zoom - BREAK DOWN.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4019500315189361,Hip-Hop / Experimental / Soul-RnB,True,True,0.0005,0.0,False,,,0.569
+$atori Zoom - BREAK DOWN.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4694907665252685,Hip-Hop / Experimental / Electronic,True,True,0.0002,0.0,False,,,0.569
+$atori Zoom - BREAK DOWN.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2634493009410971,Hip-Hop / Electronic / Pop,True,True,0.0533,0.0,False,,,0.569
+$atori Zoom - BREAK DOWN.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3311999835277549,Hip-Hop / Experimental / International,True,True,0.0235,0.0,False,,,0.569
+2 Chainz - El Chapo Jr.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.608140230178833,reggae / hiphop / pop,False,True,0.0005,0.0,False,,,0.553
+2 Chainz - El Chapo Jr.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3755664556878461,reggae / pop / hiphop,False,True,0.0052,0.0,False,,,0.553
+2 Chainz - El Chapo Jr.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.433184536989336,hiphop / reggae / blues,True,True,0.0209,0.0,False,,,0.553
+2 Chainz - El Chapo Jr.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.6882686614990234,Hip-Hop / Pop / Experimental,True,True,0.0005,0.0,False,,,0.553
+2 Chainz - El Chapo Jr.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4149826467037201,Hip-Hop / International / Pop,True,True,0.0002,0.0,False,,,0.553
+2 Chainz - El Chapo Jr.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.362258391127556,Hip-Hop / Experimental / Electronic,True,True,0.0534,0.0,False,,,0.553
+2 Chainz - El Chapo Jr.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4247031769531397,Hip-Hop / Pop / Electronic,True,True,0.0188,0.0,False,,,0.553
+21 Savage & Metro Boomin - Runnin.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.3972297608852386,pop / hiphop / disco,False,True,0.0004,0.0,False,,,0.563
+21 Savage & Metro Boomin - Runnin.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3299633821635897,hiphop / reggae / pop,True,True,0.0052,0.0,False,,,0.563
+21 Savage & Metro Boomin - Runnin.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5019652659423349,hiphop / blues / rock,True,True,0.0214,0.0,False,,,0.563
+21 Savage & Metro Boomin - Runnin.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4874951839447021,Hip-Hop / Experimental / Pop,True,True,0.0006,0.0,False,,,0.563
+21 Savage & Metro Boomin - Runnin.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4606911242008209,Hip-Hop / Experimental / Electronic,True,True,0.0002,0.0,False,,,0.563
+21 Savage & Metro Boomin - Runnin.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4101093040314729,Hip-Hop / Experimental / International,True,True,0.0542,0.0,False,,,0.563
+21 Savage & Metro Boomin - Runnin.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5162888981548661,Hip-Hop / Experimental / International,True,True,0.019,0.0,False,,,0.563
+24hrs & Ty Dolla $ign & Dom Kennedy - Back Out (with Ty Dolla $ign & Dom Kennedy).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7361674904823303,pop / blues / disco,False,False,0.0005,0.0,False,,,0.569
+24hrs & Ty Dolla $ign & Dom Kennedy - Back Out (with Ty Dolla $ign & Dom Kennedy).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3917817391244796,pop / blues / reggae,False,False,0.0051,0.0,False,,,0.569
+24hrs & Ty Dolla $ign & Dom Kennedy - Back Out (with Ty Dolla $ign & Dom Kennedy).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.4639202998786748,reggae / blues / hiphop,False,True,0.0203,0.0,False,,,0.569
+24hrs & Ty Dolla $ign & Dom Kennedy - Back Out (with Ty Dolla $ign & Dom Kennedy).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.5689035058021545,Hip-Hop / Folk / Soul-RnB,True,True,0.0005,0.0,False,,,0.569
+24hrs & Ty Dolla $ign & Dom Kennedy - Back Out (with Ty Dolla $ign & Dom Kennedy).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4430543780326843,Hip-Hop / Electronic / Folk,True,True,0.0002,0.0,False,,,0.569
+24hrs & Ty Dolla $ign & Dom Kennedy - Back Out (with Ty Dolla $ign & Dom Kennedy).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3409016769926701,Hip-Hop / Folk / International,True,True,0.0548,0.0,False,,,0.569
+24hrs & Ty Dolla $ign & Dom Kennedy - Back Out (with Ty Dolla $ign & Dom Kennedy).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5647339941747883,Hip-Hop / Folk / International,True,True,0.0209,0.0,False,,,0.569
+6LACK & T-Pain - One Way (Bonus).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,classical,classical,0.3036767840385437,classical / pop / jazz,False,False,0.0004,0.0,False,,,0.588
+6LACK & T-Pain - One Way (Bonus).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.3355554052894156,classical / jazz / blues,False,False,0.0052,0.0,False,,,0.588
+6LACK & T-Pain - One Way (Bonus).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.841067934196387,blues / reggae / classical,False,False,0.0241,0.0,False,,,0.588
+6LACK & T-Pain - One Way (Bonus).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Instrumental,其他,0.3930224478244781,Instrumental / Hip-Hop / Electronic,False,True,0.0005,0.0,False,,,0.588
+6LACK & T-Pain - One Way (Bonus).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.3943822979927063,Electronic / Instrumental / Hip-Hop,False,True,0.0002,0.0,False,,,0.588
+6LACK & T-Pain - One Way (Bonus).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.426802001117072,Instrumental / Electronic / Pop,False,False,0.0525,0.0,False,,,0.588
+6LACK & T-Pain - One Way (Bonus).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.598678087553125,Instrumental / Electronic / Pop,False,False,0.0165,0.0,False,,,0.588
+99 God - GALA.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.7194498181343079,hiphop / reggae / disco,True,True,0.0005,0.0,False,,,0.57
+99 God - GALA.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6534869860188627,hiphop / reggae / blues,True,True,0.0051,0.0,False,,,0.57
+99 God - GALA.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9630846685295656,hiphop / reggae / blues,True,True,0.0256,0.0,False,,,0.57
+99 God - GALA.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7136493921279907,Hip-Hop / International / Experimental,True,True,0.0005,0.0,False,,,0.57
+99 God - GALA.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5823195576667786,Hip-Hop / International / Electronic,True,True,0.0002,0.0,False,,,0.57
+99 God - GALA.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6040384706863998,Hip-Hop / International / Electronic,True,True,0.0532,0.0,False,,,0.57
+99 God - GALA.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.7344609033339624,Hip-Hop / International / Electronic,True,True,0.0232,0.0,False,,,0.57
+99 God - RAW.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.3974406123161316,hiphop / pop / classical,True,True,0.0005,0.0,False,,,0.566
+99 God - RAW.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3427716691512629,hiphop / classical / reggae,True,True,0.0051,0.0,False,,,0.566
+99 God - RAW.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5171704431997097,hiphop / blues / classical,True,True,0.02,0.0,False,,,0.566
+99 God - RAW.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.591117799282074,Hip-Hop / Experimental / Instrumental,True,True,0.0005,0.0,False,,,0.566
+99 God - RAW.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4705842137336731,Hip-Hop / Experimental / Rock,True,True,0.0002,0.0,False,,,0.566
+99 God - RAW.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.2986461773865395,Experimental / Hip-Hop / International,False,True,0.0541,0.0,False,,,0.566
+99 God - RAW.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3607596257558304,Hip-Hop / Experimental / Electronic,True,True,0.0217,0.0,False,,,0.566
+A$AP Ferg & MadeinTYO - Wam.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.2783302962779999,rock / classical / hiphop,False,True,0.0005,0.0,False,,,0.559
+A$AP Ferg & MadeinTYO - Wam.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3567025667134505,blues / reggae / hiphop,False,True,0.0051,0.0,False,,,0.559
+A$AP Ferg & MadeinTYO - Wam.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.6192552256608848,blues / hiphop / reggae,False,True,0.0215,0.0,False,,,0.559
+A$AP Ferg & MadeinTYO - Wam.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.401864230632782,Hip-Hop / Experimental / Spoken,True,True,0.0005,0.0,False,,,0.559
+A$AP Ferg & MadeinTYO - Wam.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Experimental,其他,0.4110028147697449,Experimental / Hip-Hop / International,False,True,0.0002,0.0,False,,,0.559
+A$AP Ferg & MadeinTYO - Wam.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.2787510854314515,Experimental / Hip-Hop / Instrumental,False,True,0.0531,0.0,False,,,0.559
+A$AP Ferg & MadeinTYO - Wam.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3484408420334678,Hip-Hop / Experimental / Instrumental,True,True,0.022,0.0,False,,,0.559
+A.D.C & Shanghai Phantom & D4 Music - Goofy.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.5958530306816101,hiphop / blues / reggae,True,True,0.0005,0.0,False,,,0.558
+A.D.C & Shanghai Phantom & D4 Music - Goofy.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4145899681249793,hiphop / blues / pop,True,True,0.0051,0.0,False,,,0.558
+A.D.C & Shanghai Phantom & D4 Music - Goofy.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6075068588306634,hiphop / blues / country,True,True,0.0263,0.0,False,,,0.558
+A.D.C & Shanghai Phantom & D4 Music - Goofy.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.6438899040222168,Hip-Hop / Classical / Pop,True,True,0.0005,0.0,False,,,0.558
+A.D.C & Shanghai Phantom & D4 Music - Goofy.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5724611282348633,Hip-Hop / Classical / Experimental,True,True,0.0002,0.0,False,,,0.558
+A.D.C & Shanghai Phantom & D4 Music - Goofy.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4032898092691539,Hip-Hop / International / Pop,True,True,0.0535,0.0,False,,,0.558
+A.D.C & Shanghai Phantom & D4 Music - Goofy.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5909845850603024,Hip-Hop / Pop / International,True,True,0.0168,0.0,False,,,0.558
+Afrika Bambaataa - Planet Rock.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.3926694393157959,pop / reggae / hiphop,False,True,0.0005,0.0,False,,,0.557
+Afrika Bambaataa - Planet Rock.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.599552109232998,reggae / hiphop / pop,False,True,0.0051,0.0,False,,,0.557
+Afrika Bambaataa - Planet Rock.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.7295707212514053,hiphop / reggae / pop,True,True,0.0201,0.0,False,,,0.557
+Afrika Bambaataa - Planet Rock.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Electronic,其他,0.4126001298427582,Electronic / Hip-Hop / Pop,False,True,0.0005,0.0,False,,,0.557
+Afrika Bambaataa - Planet Rock.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.468590497970581,Electronic / Hip-Hop / Pop,False,True,0.0002,0.0,False,,,0.557
+Afrika Bambaataa - Planet Rock.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5405723732377771,Hip-Hop / International / Electronic,True,True,0.0533,0.0,False,,,0.557
+Afrika Bambaataa - Planet Rock.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5457646449328051,Hip-Hop / Electronic / International,True,True,0.0165,0.0,False,,,0.557
+Afrika Bambaataa - Throw Ya ____in' Hands Up.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.7545015811920166,hiphop / jazz / reggae,True,True,0.0004,0.0,False,,,0.55
+Afrika Bambaataa - Throw Ya ____in' Hands Up.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4837539431326441,hiphop / reggae / jazz,True,True,0.0057,0.0,False,,,0.55
+Afrika Bambaataa - Throw Ya ____in' Hands Up.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.8941373897487557,hiphop / classical / reggae,True,True,0.0204,0.0,False,,,0.55
+Afrika Bambaataa - Throw Ya ____in' Hands Up.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7659966349601746,Hip-Hop / Experimental / Folk,True,True,0.0005,0.0,False,,,0.55
+Afrika Bambaataa - Throw Ya ____in' Hands Up.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6383565664291382,Hip-Hop / Experimental / International,True,True,0.0002,0.0,False,,,0.55
+Afrika Bambaataa - Throw Ya ____in' Hands Up.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5312630975669608,Hip-Hop / Experimental / International,True,True,0.053,0.0,False,,,0.55
+Afrika Bambaataa - Throw Ya ____in' Hands Up.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5775730608074369,Hip-Hop / Experimental / International,True,True,0.0198,0.0,False,,,0.55
+Alicia Keys - U Don't Know My Name (2F Remix).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.3134627938270569,country / pop / reggae,False,False,0.0005,0.0,False,,,0.56
+Alicia Keys - U Don't Know My Name (2F Remix).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.3876097515220888,classical / jazz / reggae,False,False,0.0052,0.0,False,,,0.56
+Alicia Keys - U Don't Know My Name (2F Remix).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4983755578399115,blues / reggae / country,False,False,0.0203,0.0,False,,,0.56
+Alicia Keys - U Don't Know My Name (2F Remix).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.3350616991519928,Hip-Hop / Experimental / Pop,True,True,0.0005,0.0,False,,,0.56
+Alicia Keys - U Don't Know My Name (2F Remix).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.2394680976867675,Hip-Hop / Instrumental / Pop,True,True,0.0002,0.0,False,,,0.56
+Alicia Keys - U Don't Know My Name (2F Remix).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.35061355925247,Instrumental / Hip-Hop / Pop,False,True,0.0521,0.0,False,,,0.56
+Alicia Keys - U Don't Know My Name (2F Remix).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.4860235990143359,Instrumental / Hip-Hop / Pop,False,True,0.0199,0.0,False,,,0.56
+Amerigo Gazaway - Mobb Brown - The G.O.D. Father of Soul Pt. III (Soul Mates Remix).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.3382205367088318,reggae / hiphop / jazz,False,True,0.0004,0.0,False,,,0.584
+Amerigo Gazaway - Mobb Brown - The G.O.D. Father of Soul Pt. III (Soul Mates Remix).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3964627294751774,blues / country / hiphop,False,True,0.0052,0.0,False,,,0.584
+Amerigo Gazaway - Mobb Brown - The G.O.D. Father of Soul Pt. III (Soul Mates Remix).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3085672079198546,hiphop / country / reggae,True,True,0.0251,0.0,False,,,0.584
+Amerigo Gazaway - Mobb Brown - The G.O.D. Father of Soul Pt. III (Soul Mates Remix).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Experimental,其他,0.3499928712844848,Experimental / Spoken / Folk,False,False,0.0005,0.0,False,,,0.584
+Amerigo Gazaway - Mobb Brown - The G.O.D. Father of Soul Pt. III (Soul Mates Remix).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Experimental,其他,0.2540709972381592,Experimental / Hip-Hop / Folk,False,True,0.0002,0.0,False,,,0.584
+Amerigo Gazaway - Mobb Brown - The G.O.D. Father of Soul Pt. III (Soul Mates Remix).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.239069822231796,Pop / Electronic / International,False,False,0.0531,0.0,False,,,0.584
+Amerigo Gazaway - Mobb Brown - The G.O.D. Father of Soul Pt. III (Soul Mates Remix).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2420553590767782,Pop / International / Hip-Hop,False,True,0.016,0.0,False,,,0.584
+bbno$ & Lentra - mememe.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.7500733137130737,hiphop / reggae / pop,True,True,0.0005,0.0,False,,,0.558
+bbno$ & Lentra - mememe.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5367416754688368,hiphop / pop / reggae,True,True,0.0051,0.0,False,,,0.558
+bbno$ & Lentra - mememe.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.910879856374506,hiphop / classical / reggae,True,True,0.0215,0.0,False,,,0.558
+bbno$ & Lentra - mememe.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.6729870438575745,Hip-Hop / Spoken / Experimental,True,True,0.0005,0.0,False,,,0.558
+bbno$ & Lentra - mememe.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6749680042266846,Hip-Hop / Experimental / Spoken,True,True,0.0002,0.0,False,,,0.558
+bbno$ & Lentra - mememe.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3739000420872428,Hip-Hop / Pop / Electronic,True,True,0.053,0.0,False,,,0.558
+bbno$ & Lentra - mememe.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6964718720650761,Hip-Hop / Experimental / International,True,True,0.0169,0.0,False,,,0.558
+bbno$ & So Loki - who dat boi.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.9836485981941224,hiphop / disco / reggae,True,True,0.0005,0.0,False,,,0.559
+bbno$ & So Loki - who dat boi.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6573329850853138,hiphop / reggae / pop,True,True,0.0052,0.0,False,,,0.559
+bbno$ & So Loki - who dat boi.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.7836326115881692,hiphop / blues / reggae,True,True,0.0199,0.0,False,,,0.559
+bbno$ & So Loki - who dat boi.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7043843269348145,Hip-Hop / Pop / Experimental,True,True,0.0005,0.0,False,,,0.559
+bbno$ & So Loki - who dat boi.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5816449522972107,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.559
+bbno$ & So Loki - who dat boi.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3330998471594524,Hip-Hop / Electronic / Experimental,True,True,0.0529,0.0,False,,,0.559
+bbno$ & So Loki - who dat boi.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4291301622138267,Hip-Hop / International / Electronic,True,True,0.0172,0.0,False,,,0.559
+Beatslaya - Born In X.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6132249236106873,hiphop / pop / reggae,True,True,0.0005,0.0,False,,,0.66
+Beatslaya - Born In X.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4286622758029167,hiphop / reggae / disco,True,True,0.0057,0.0,False,,,0.66
+Beatslaya - Born In X.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6449295280134335,hiphop / disco / reggae,True,True,0.0257,0.0,False,,,0.66
+Beatslaya - Born In X.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.715157151222229,Hip-Hop / Electronic / Pop,True,True,0.0006,0.0,False,,,0.66
+Beatslaya - Born In X.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4876825213432312,Hip-Hop / Electronic / Rock,True,True,0.0002,0.0,False,,,0.66
+Beatslaya - Born In X.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6605736418292641,Hip-Hop / Electronic / Pop,True,True,0.0557,0.0,False,,,0.66
+Beatslaya - Born In X.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.7837836959818596,Hip-Hop / Electronic / Pop,True,True,0.0192,0.0,False,,,0.66
+Big Daddy Kane - Any Type of Way.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.3973656296730041,disco / hiphop / rock,False,True,0.0005,0.0,False,,,0.609
+Big Daddy Kane - Any Type of Way.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3261321770721826,hiphop / disco / blues,True,True,0.0052,0.0,False,,,0.609
+Big Daddy Kane - Any Type of Way.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4918063300232907,hiphop / blues / disco,True,True,0.0256,0.0,False,,,0.609
+Big Daddy Kane - Any Type of Way.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8547039031982422,Hip-Hop / Pop / Rock,True,True,0.0006,0.0,False,,,0.609
+Big Daddy Kane - Any Type of Way.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.738125741481781,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.609
+Big Daddy Kane - Any Type of Way.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4361167160704525,Hip-Hop / Pop / Electronic,True,True,0.0543,0.0,False,,,0.609
+Big Daddy Kane - Any Type of Way.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5198789606536044,Hip-Hop / Pop / Electronic,True,True,0.0238,0.0,False,,,0.609
+Big Sean & Pharrell Williams & Detail - What A Year.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.9904558062553406,hiphop / disco / reggae,True,True,0.0005,0.0,False,,,0.559
+Big Sean & Pharrell Williams & Detail - What A Year.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4247452938404565,hiphop / classical / pop,True,True,0.0053,0.0,False,,,0.559
+Big Sean & Pharrell Williams & Detail - What A Year.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9518214026087624,hiphop / blues / pop,True,True,0.0265,0.0,False,,,0.559
+Big Sean & Pharrell Williams & Detail - What A Year.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.9992562532424928,Hip-Hop / Pop / Electronic,True,True,0.0005,0.0,False,,,0.559
+Big Sean & Pharrell Williams & Detail - What A Year.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.8835597038269043,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.559
+Big Sean & Pharrell Williams & Detail - What A Year.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3959826207117474,Hip-Hop / Pop / Electronic,True,True,0.0542,0.0,False,,,0.559
+Big Sean & Pharrell Williams & Detail - What A Year.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.8358745066565261,Hip-Hop / International / Electronic,True,True,0.0177,0.0,False,,,0.559
+Big Sean - Bounce Back.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.5786949396133423,hiphop / reggae / pop,True,True,0.0004,0.0,False,,,0.553
+Big Sean - Bounce Back.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4576344354887814,hiphop / blues / reggae,True,True,0.0053,0.0,False,,,0.553
+Big Sean - Bounce Back.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5943079810481406,hiphop / blues / country,True,True,0.0222,0.0,False,,,0.553
+Big Sean - Bounce Back.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.6892834901809692,Hip-Hop / Experimental / Pop,True,True,0.0005,0.0,False,,,0.553
+Big Sean - Bounce Back.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6655117273330688,Hip-Hop / Electronic / Experimental,True,True,0.0002,0.0,False,,,0.553
+Big Sean - Bounce Back.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4613711799566306,Hip-Hop / Electronic / Instrumental,True,True,0.0553,0.0,False,,,0.553
+Big Sean - Bounce Back.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6462637056738947,Hip-Hop / Instrumental / Electronic,True,True,0.0182,0.0,False,,,0.553
+Black Eyed Peas - GET READY.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4909791052341461,pop / rock / country,False,False,0.0005,0.0,False,,,0.584
+Black Eyed Peas - GET READY.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,disco,其他,0.3431332571669847,disco / country / classical,False,False,0.0052,0.0,False,,,0.584
+Black Eyed Peas - GET READY.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.6202139234793547,disco / classical / country,False,False,0.0229,0.0,False,,,0.584
+Black Eyed Peas - GET READY.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3655105233192444,Pop / Hip-Hop / International,False,True,0.0006,0.0,False,,,0.584
+Black Eyed Peas - GET READY.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3092250823974609,Folk / Pop / Rock,False,False,0.0002,0.0,False,,,0.584
+Black Eyed Peas - GET READY.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2979073799803473,Pop / International / Folk,False,False,0.0541,0.0,False,,,0.584
+Black Eyed Peas - GET READY.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.306581614375269,International / Pop / Folk,False,False,0.0225,0.0,False,,,0.584
+Blxst & Tyga & Ty Dolla $ign - Chosen (feat. Ty Dolla $ign).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6934827566146851,hiphop / reggae / pop,True,True,0.0005,0.0,False,,,0.575
+Blxst & Tyga & Ty Dolla $ign - Chosen (feat. Ty Dolla $ign).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6223139750129915,hiphop / reggae / pop,True,True,0.0054,0.0,False,,,0.575
+Blxst & Tyga & Ty Dolla $ign - Chosen (feat. Ty Dolla $ign).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.975249584397502,hiphop / reggae / blues,True,True,0.0206,0.0,False,,,0.575
+Blxst & Tyga & Ty Dolla $ign - Chosen (feat. Ty Dolla $ign).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8653010129928589,Hip-Hop / Electronic / Soul-RnB,True,True,0.0006,0.0,False,,,0.575
+Blxst & Tyga & Ty Dolla $ign - Chosen (feat. Ty Dolla $ign).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.8078126907348633,Hip-Hop / Electronic / International,True,True,0.0003,0.0,False,,,0.575
+Blxst & Tyga & Ty Dolla $ign - Chosen (feat. Ty Dolla $ign).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6184310845276514,Hip-Hop / International / Electronic,True,True,0.055,0.0,False,,,0.575
+Blxst & Tyga & Ty Dolla $ign - Chosen (feat. Ty Dolla $ign).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.7787517437438974,Hip-Hop / Electronic / International,True,True,0.0177,0.0,False,,,0.575
+Coubo - Zheng.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4987110197544098,pop / reggae / rock,False,False,0.0005,0.0,False,,,0.612
+Coubo - Zheng.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3825355283494175,blues / pop / reggae,False,False,0.0054,0.0,False,,,0.612
+Coubo - Zheng.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.7009118921919881,blues / disco / hiphop,False,True,0.0303,0.0,False,,,0.612
+Coubo - Zheng.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Jazz,jazz,0.2845348119735718,Jazz / Pop / Instrumental,False,False,0.0006,0.0,False,,,0.612
+Coubo - Zheng.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2352614849805832,Folk / Instrumental / Electronic,False,False,0.0003,0.0,False,,,0.612
+Coubo - Zheng.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3421294017222088,Folk / Hip-Hop / International,False,True,0.0559,0.0,False,,,0.612
+Coubo - Zheng.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3533782588118837,Folk / International / Hip-Hop,False,True,0.0184,0.0,False,,,0.612
+D Smoke & Snoop Dogg - Gaspar Yanga.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.9044477343559264,hiphop / reggae / pop,True,True,0.0005,0.0,False,,,0.557
+D Smoke & Snoop Dogg - Gaspar Yanga.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5701715041534584,hiphop / reggae / pop,True,True,0.0051,0.0,False,,,0.557
+D Smoke & Snoop Dogg - Gaspar Yanga.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.8274617144568992,hiphop / reggae / blues,True,True,0.0214,0.0,False,,,0.557
+D Smoke & Snoop Dogg - Gaspar Yanga.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8889724016189575,Hip-Hop / Spoken / Pop,True,True,0.0005,0.0,False,,,0.557
+D Smoke & Snoop Dogg - Gaspar Yanga.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.881200909614563,Hip-Hop / International / Experimental,True,True,0.0002,0.0,False,,,0.557
+D Smoke & Snoop Dogg - Gaspar Yanga.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5806390562433539,Hip-Hop / International / Experimental,True,True,0.0534,0.0,False,,,0.557
+D Smoke & Snoop Dogg - Gaspar Yanga.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.8711142698195131,Hip-Hop / International / Pop,True,True,0.0191,0.0,False,,,0.557
+Da Youngsta's - I'll Make U Famous.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.7462795972824097,hiphop / rock / classical,True,True,0.0005,0.0,False,,,0.538
+Da Youngsta's - I'll Make U Famous.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3657075239001562,reggae / hiphop / classical,False,True,0.0052,0.0,False,,,0.538
+Da Youngsta's - I'll Make U Famous.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.5196304951801538,reggae / hiphop / jazz,False,True,0.0204,0.0,False,,,0.538
+Da Youngsta's - I'll Make U Famous.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8553393483161926,Hip-Hop / Electronic / Rock,True,True,0.0005,0.0,False,,,0.538
+Da Youngsta's - I'll Make U Famous.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.7880265116691589,Hip-Hop / Rock / Instrumental,True,True,0.0002,0.0,False,,,0.538
+Da Youngsta's - I'll Make U Famous.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5865801065605988,Hip-Hop / International / Experimental,True,True,0.0536,0.0,False,,,0.538
+Da Youngsta's - I'll Make U Famous.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.8004137628359482,Hip-Hop / International / Electronic,True,True,0.0166,0.0,False,,,0.538
+Da Youngsta's - Rip A Rhyme.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.5045239329338074,hiphop / pop / blues,True,True,0.0005,0.0,False,,,0.558
+Da Youngsta's - Rip A Rhyme.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3818726472621204,hiphop / reggae / blues,True,True,0.0053,0.0,False,,,0.558
+Da Youngsta's - Rip A Rhyme.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6950016279252005,hiphop / blues / reggae,True,True,0.021,0.0,False,,,0.558
+Da Youngsta's - Rip A Rhyme.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7497185468673706,Hip-Hop / Jazz / International,True,True,0.0005,0.0,False,,,0.558
+Da Youngsta's - Rip A Rhyme.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5353316068649292,Hip-Hop / Jazz / Electronic,True,True,0.0002,0.0,False,,,0.558
+Da Youngsta's - Rip A Rhyme.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.2881051277028572,Rock / Pop / Experimental,False,False,0.0534,0.0,False,,,0.558
+Da Youngsta's - Rip A Rhyme.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2807374208168018,Hip-Hop / Pop / Experimental,True,True,0.0215,0.0,False,,,0.558
+DaBaby - Suge.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.8084732890129089,hiphop / blues / reggae,True,True,0.0004,0.0,False,,,0.574
+DaBaby - Suge.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5381451384703065,hiphop / reggae / pop,True,True,0.0052,0.0,False,,,0.574
+DaBaby - Suge.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.806219307397396,hiphop / reggae / blues,True,True,0.0285,0.0,False,,,0.574
+DaBaby - Suge.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8164244890213013,Hip-Hop / Jazz / International,True,True,0.0005,0.0,False,,,0.574
+DaBaby - Suge.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5592595338821411,Hip-Hop / International / Rock,True,True,0.0002,0.0,False,,,0.574
+DaBaby - Suge.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5920440619056293,Hip-Hop / International / Electronic,True,True,0.0529,0.0,False,,,0.574
+DaBaby - Suge.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.8017609670958686,Hip-Hop / International / Experimental,True,True,0.0166,0.0,False,,,0.574
+DaBaby - VIBEZ.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.5572221875190735,reggae / rock / hiphop,False,True,0.0005,0.0,False,,,0.555
+DaBaby - VIBEZ.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.61420163600661,hiphop / pop / reggae,True,True,0.0051,0.0,False,,,0.555
+DaBaby - VIBEZ.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9953710394033568,hiphop / blues / reggae,True,True,0.021,0.0,False,,,0.555
+DaBaby - VIBEZ.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.6056339740753174,Hip-Hop / Pop / Electronic,True,True,0.0005,0.0,False,,,0.555
+DaBaby - VIBEZ.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6773876547813416,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.555
+DaBaby - VIBEZ.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6707129948416236,Hip-Hop / International / Pop,True,True,0.0538,0.0,False,,,0.555
+DaBaby - VIBEZ.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.8634972538632113,Hip-Hop / International / Electronic,True,True,0.0214,0.0,False,,,0.555
+Das EFX - Real Hip-Hop (Solid Scheme Remix).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6753728985786438,hiphop / rock / pop,True,True,0.0004,0.0,False,,,0.551
+Das EFX - Real Hip-Hop (Solid Scheme Remix).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.53314882117752,reggae / hiphop / disco,False,True,0.0052,0.0,False,,,0.551
+Das EFX - Real Hip-Hop (Solid Scheme Remix).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5023946636463893,hiphop / reggae / disco,True,True,0.0241,0.0,False,,,0.551
+Das EFX - Real Hip-Hop (Solid Scheme Remix).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.9376839399337769,Hip-Hop / Rock / Pop,True,True,0.0005,0.0,False,,,0.551
+Das EFX - Real Hip-Hop (Solid Scheme Remix).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.905744731426239,Hip-Hop / Rock / Pop,True,True,0.0002,0.0,False,,,0.551
+Das EFX - Real Hip-Hop (Solid Scheme Remix).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6109434164509622,Hip-Hop / International / Experimental,True,True,0.0532,0.0,False,,,0.551
+Das EFX - Real Hip-Hop (Solid Scheme Remix).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.8308523297936888,Hip-Hop / International / Experimental,True,True,0.0165,0.0,False,,,0.551
+Dawin - Misbehaving.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7529313564300537,pop / hiphop / disco,False,True,0.0005,0.0,False,,,0.551
+Dawin - Misbehaving.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3735847782259711,hiphop / pop / reggae,True,True,0.0052,0.0,False,,,0.551
+Dawin - Misbehaving.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.503628669418335,hiphop / reggae / blues,True,True,0.0206,0.0,False,,,0.551
+Dawin - Misbehaving.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.3621692657470703,Hip-Hop / International / Pop,True,True,0.0005,0.0,False,,,0.551
+Dawin - Misbehaving.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4762274324893951,Hip-Hop / International / Electronic,True,True,0.0002,0.0,False,,,0.551
+Dawin - Misbehaving.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5219710007870727,Hip-Hop / Pop / International,True,True,0.0534,0.0,False,,,0.551
+Dawin - Misbehaving.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5038806915899217,Hip-Hop / Pop / International,True,True,0.021,0.0,False,,,0.551
+Deadboy - 日本风（Rap beat）已买断.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.662019670009613,pop / reggae / rock,False,False,0.0005,0.0,False,,,0.56
+Deadboy - 日本风（Rap beat）已买断.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.6328888347301398,reggae / hiphop / disco,False,True,0.0052,0.0,False,,,0.56
+Deadboy - 日本风（Rap beat）已买断.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.9836069866247314,reggae / disco / hiphop,False,True,0.0223,0.0,False,,,0.56
+Deadboy - 日本风（Rap beat）已买断.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.3949210047721863,Hip-Hop / Pop / International,True,True,0.0005,0.0,False,,,0.56
+Deadboy - 日本风（Rap beat）已买断.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3901008069515228,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.56
+Deadboy - 日本风（Rap beat）已买断.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3499011929600156,International / Electronic / Pop,False,False,0.0529,0.0,False,,,0.56
+Deadboy - 日本风（Rap beat）已买断.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2556052184933078,International / Electronic / Pop,False,False,0.0232,0.0,False,,,0.56
+DJ BX'TREME - MOP - Ante Up...Bang [Edit Beats] (feat Busta Rhymes).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.8920271992683411,hiphop / rock / pop,True,True,0.0005,0.0,False,,,0.589
+DJ BX'TREME - MOP - Ante Up...Bang [Edit Beats] (feat Busta Rhymes).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5959079890497719,hiphop / reggae / metal,True,True,0.0051,0.0,False,,,0.589
+DJ BX'TREME - MOP - Ante Up...Bang [Edit Beats] (feat Busta Rhymes).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.875935254901756,hiphop / metal / reggae,True,True,0.0243,0.0,False,,,0.589
+DJ BX'TREME - MOP - Ante Up...Bang [Edit Beats] (feat Busta Rhymes).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7964809536933899,Hip-Hop / Pop / Experimental,True,True,0.0005,0.0,False,,,0.589
+DJ BX'TREME - MOP - Ante Up...Bang [Edit Beats] (feat Busta Rhymes).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5247323513031006,Hip-Hop / Electronic / International,True,True,0.0002,0.0,False,,,0.589
+DJ BX'TREME - MOP - Ante Up...Bang [Edit Beats] (feat Busta Rhymes).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5014989327516061,Hip-Hop / Experimental / Pop,True,True,0.0534,0.0,False,,,0.589
+DJ BX'TREME - MOP - Ante Up...Bang [Edit Beats] (feat Busta Rhymes).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4026115530886875,Hip-Hop / Experimental / Pop,True,True,0.017,0.0,False,,,0.589
+DJ Cow - DJ Cow Hiphop Beatz - Track 10.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.7799329161643982,hiphop / reggae / pop,True,True,0.0004,0.0,False,,,0.566
+DJ Cow - DJ Cow Hiphop Beatz - Track 10.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6469529927075321,hiphop / pop / reggae,True,True,0.0052,0.0,False,,,0.566
+DJ Cow - DJ Cow Hiphop Beatz - Track 10.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9839908866263928,hiphop / metal / pop,True,True,0.0224,0.0,False,,,0.566
+DJ Cow - DJ Cow Hiphop Beatz - Track 10.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.5672096610069275,Hip-Hop / Electronic / Pop,True,True,0.0005,0.0,False,,,0.566
+DJ Cow - DJ Cow Hiphop Beatz - Track 10.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4145081639289856,Hip-Hop / Electronic / International,True,True,0.0002,0.0,False,,,0.566
+DJ Cow - DJ Cow Hiphop Beatz - Track 10.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.4141589863150168,Electronic / Hip-Hop / Experimental,False,True,0.0541,0.0,False,,,0.566
+DJ Cow - DJ Cow Hiphop Beatz - Track 10.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.4866457863865282,Electronic / Hip-Hop / Experimental,False,True,0.0234,0.0,False,,,0.566
+DJ Cow - DJ Cow Hiphop Beatz - Track 11.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6933215856552124,hiphop / pop / rock,True,True,0.0005,0.0,False,,,0.573
+DJ Cow - DJ Cow Hiphop Beatz - Track 11.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6993237565794572,hiphop / reggae / pop,True,True,0.0052,0.0,False,,,0.573
+DJ Cow - DJ Cow Hiphop Beatz - Track 11.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9555095045005813,hiphop / metal / disco,True,True,0.0223,0.0,False,,,0.573
+DJ Cow - DJ Cow Hiphop Beatz - Track 11.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8449068069458008,Hip-Hop / Pop / Electronic,True,True,0.0005,0.0,False,,,0.573
+DJ Cow - DJ Cow Hiphop Beatz - Track 11.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5586837530136108,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.573
+DJ Cow - DJ Cow Hiphop Beatz - Track 11.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4808142132595044,Hip-Hop / Electronic / International,True,True,0.0543,0.0,False,,,0.573
+DJ Cow - DJ Cow Hiphop Beatz - Track 11.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5499332109957735,Hip-Hop / Electronic / Pop,True,True,0.0218,0.0,False,,,0.573
+DJ Fatte - Nášlap.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.675510823726654,pop / hiphop / reggae,False,True,0.0005,0.0,False,,,0.586
+DJ Fatte - Nášlap.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5065877151996403,hiphop / pop / reggae,True,True,0.0053,0.0,False,,,0.586
+DJ Fatte - Nášlap.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.8994201380979628,hiphop / metal / reggae,True,True,0.0282,0.0,False,,,0.586
+DJ Fatte - Nášlap.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8636438250541687,Hip-Hop / Experimental / Electronic,True,True,0.0005,0.0,False,,,0.586
+DJ Fatte - Nášlap.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4410367906093597,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.586
+DJ Fatte - Nášlap.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.4618804531843739,Electronic / Hip-Hop / Experimental,False,True,0.0541,0.0,False,,,0.586
+DJ Fatte - Nášlap.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4023435272606176,Hip-Hop / Electronic / Experimental,True,True,0.0214,0.0,False,,,0.586
+DJ Fleg - Indian Burn (Sei Do Sei).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.7956185340881348,hiphop / jazz / pop,True,True,0.0005,0.0,False,,,0.545
+DJ Fleg - Indian Burn (Sei Do Sei).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3945535629511202,pop / hiphop / classical,False,True,0.0053,0.0,False,,,0.545
+DJ Fleg - Indian Burn (Sei Do Sei).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.3243587670315134,pop / blues / reggae,False,False,0.0196,0.0,False,,,0.545
+DJ Fleg - Indian Burn (Sei Do Sei).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4389093518257141,Hip-Hop / Electronic / Classical,True,True,0.0005,0.0,False,,,0.545
+DJ Fleg - Indian Burn (Sei Do Sei).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4793105721473694,Hip-Hop / Electronic / Experimental,True,True,0.0002,0.0,False,,,0.545
+DJ Fleg - Indian Burn (Sei Do Sei).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4611239595079521,Hip-Hop / Electronic / International,True,True,0.0538,0.0,False,,,0.545
+DJ Fleg - Indian Burn (Sei Do Sei).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.5276089060040745,Electronic / Hip-Hop / Experimental,False,True,0.0207,0.0,False,,,0.545
+Dj icedogg - Old School Hiphop Mix.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.4301586747169494,reggae / hiphop / pop,False,True,0.0005,0.0,False,,,0.546
+Dj icedogg - Old School Hiphop Mix.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.545273351539038,reggae / hiphop / disco,False,True,0.0052,0.0,False,,,0.546
+Dj icedogg - Old School Hiphop Mix.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6645763633627215,hiphop / reggae / blues,True,True,0.0245,0.0,False,,,0.546
+Dj icedogg - Old School Hiphop Mix.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.895488440990448,Hip-Hop / Experimental / Electronic,True,True,0.0005,0.0,False,,,0.546
+Dj icedogg - Old School Hiphop Mix.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.8190568089485168,Hip-Hop / Electronic / Experimental,True,True,0.0002,0.0,False,,,0.546
+Dj icedogg - Old School Hiphop Mix.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4185558749710575,Hip-Hop / International / Electronic,True,True,0.0614,0.0,False,,,0.546
+Dj icedogg - Old School Hiphop Mix.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4287850813292977,Hip-Hop / International / Electronic,True,True,0.0164,0.0,False,,,0.546
+DJ Jazzy Jeff & the Fresh Prince - Boom! Shake the Room.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.9795475006103516,hiphop / reggae / pop,True,True,0.0004,0.0,False,,,0.548
+DJ Jazzy Jeff & the Fresh Prince - Boom! Shake the Room.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6386746559985343,hiphop / disco / reggae,True,True,0.0051,0.0,False,,,0.548
+DJ Jazzy Jeff & the Fresh Prince - Boom! Shake the Room.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9948745626303992,hiphop / disco / metal,True,True,0.0272,0.0,False,,,0.548
+DJ Jazzy Jeff & the Fresh Prince - Boom! Shake the Room.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.9219313859939576,Hip-Hop / Pop / Electronic,True,True,0.0005,0.0,False,,,0.548
+DJ Jazzy Jeff & the Fresh Prince - Boom! Shake the Room.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.7466368079185486,Hip-Hop / Electronic / Rock,True,True,0.0002,0.0,False,,,0.548
+DJ Jazzy Jeff & the Fresh Prince - Boom! Shake the Room.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5703094623355113,Hip-Hop / Electronic / Rock,True,True,0.0547,0.0,False,,,0.548
+DJ Jazzy Jeff & the Fresh Prince - Boom! Shake the Room.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6888995070014503,Hip-Hop / Electronic / Pop,True,True,0.0175,0.0,False,,,0.548
+Dr. Dre & Hittman & Knoc-Turn'al - Bang Bang.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.6510710716247559,pop / hiphop / rock,False,True,0.0005,0.0,False,,,0.565
+Dr. Dre & Hittman & Knoc-Turn'al - Bang Bang.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.4370366853230433,pop / hiphop / reggae,False,True,0.0052,0.0,False,,,0.565
+Dr. Dre & Hittman & Knoc-Turn'al - Bang Bang.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6955890108959468,hiphop / pop / reggae,True,True,0.0292,0.0,False,,,0.565
+Dr. Dre & Hittman & Knoc-Turn'al - Bang Bang.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4732727110385895,Hip-Hop / Pop / Soul-RnB,True,True,0.0005,0.0,False,,,0.565
+Dr. Dre & Hittman & Knoc-Turn'al - Bang Bang.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.669866681098938,Hip-Hop / Pop / International,True,True,0.0002,0.0,False,,,0.565
+Dr. Dre & Hittman & Knoc-Turn'al - Bang Bang.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.4026456912890703,Electronic / Hip-Hop / Experimental,False,True,0.0536,0.0,False,,,0.565
+Dr. Dre & Hittman & Knoc-Turn'al - Bang Bang.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6361229172471202,Hip-Hop / Electronic / Experimental,True,True,0.0187,0.0,False,,,0.565
+Dr. Dre & Xzibit & Defari & Hittman & Knoc-Turn'al & Koka Kambon & MC Ren & Ms. Roq & Time Bomb - Some L.A. Niggaz.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.9563531875610352,hiphop / blues / reggae,True,True,0.0005,0.0,False,,,0.578
+Dr. Dre & Xzibit & Defari & Hittman & Knoc-Turn'al & Koka Kambon & MC Ren & Ms. Roq & Time Bomb - Some L.A. Niggaz.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5684468695762528,hiphop / reggae / pop,True,True,0.0052,0.0,False,,,0.578
+Dr. Dre & Xzibit & Defari & Hittman & Knoc-Turn'al & Koka Kambon & MC Ren & Ms. Roq & Time Bomb - Some L.A. Niggaz.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9683526187703752,hiphop / reggae / blues,True,True,0.0258,0.0,False,,,0.578
+Dr. Dre & Xzibit & Defari & Hittman & Knoc-Turn'al & Koka Kambon & MC Ren & Ms. Roq & Time Bomb - Some L.A. Niggaz.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.9327686429023744,Hip-Hop / Spoken / International,True,True,0.0005,0.0,False,,,0.578
+Dr. Dre & Xzibit & Defari & Hittman & Knoc-Turn'al & Koka Kambon & MC Ren & Ms. Roq & Time Bomb - Some L.A. Niggaz.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.9213690757751464,Hip-Hop / Rock / International,True,True,0.0002,0.0,False,,,0.578
+Dr. Dre & Xzibit & Defari & Hittman & Knoc-Turn'al & Koka Kambon & MC Ren & Ms. Roq & Time Bomb - Some L.A. Niggaz.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5756781463356756,Hip-Hop / International / Experimental,True,True,0.0529,0.0,False,,,0.578
+Dr. Dre & Xzibit & Defari & Hittman & Knoc-Turn'al & Koka Kambon & MC Ren & Ms. Roq & Time Bomb - Some L.A. Niggaz.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4459625009759973,Hip-Hop / International / Electronic,True,True,0.0167,0.0,False,,,0.578
+Drake - 0 To 100 _ The Catch Up.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5719127655029297,rock / hiphop / reggae,False,True,0.0005,0.0,False,,,0.582
+Drake - 0 To 100 _ The Catch Up.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4743539465829171,reggae / hiphop / blues,False,True,0.0052,0.0,False,,,0.582
+Drake - 0 To 100 _ The Catch Up.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5531135423061966,hiphop / blues / reggae,True,True,0.0201,0.0,False,,,0.582
+Drake - 0 To 100 _ The Catch Up.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.9558879137039183,Hip-Hop / Rock / Pop,True,True,0.0005,0.0,False,,,0.582
+Drake - 0 To 100 _ The Catch Up.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.8123950958251953,Hip-Hop / Folk / Pop,True,True,0.0002,0.0,False,,,0.582
+Drake - 0 To 100 _ The Catch Up.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6262218503460768,Hip-Hop / International / Pop,True,True,0.0539,0.0,False,,,0.582
+Drake - 0 To 100 _ The Catch Up.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.8055587552306482,Hip-Hop / Pop / International,True,True,0.0242,0.0,False,,,0.582
+Eminem - Sing For The Moment (Instrumental).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5138605833053589,rock / reggae / pop,False,False,0.0005,0.0,False,,,0.574
+Eminem - Sing For The Moment (Instrumental).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.3503366907256341,classical / country / hiphop,False,True,0.0052,0.0,False,,,0.574
+Eminem - Sing For The Moment (Instrumental).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.310964720049276,classical / country / blues,False,False,0.0284,0.0,False,,,0.574
+Eminem - Sing For The Moment (Instrumental).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.299591600894928,Pop / Hip-Hop / Folk,False,True,0.0006,0.0,False,,,0.574
+Eminem - Sing For The Moment (Instrumental).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.1966113746166229,Rock / Electronic / Instrumental,False,False,0.0002,0.0,False,,,0.574
+Eminem - Sing For The Moment (Instrumental).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2848562917297227,Pop / Instrumental / Electronic,False,False,0.0559,0.0,False,,,0.574
+Eminem - Sing For The Moment (Instrumental).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.2099955070084699,Folk / Pop / Hip-Hop,False,True,0.0185,0.0,False,,,0.574
+EPMD - Da Joint.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.8115969896316528,hiphop / reggae / metal,True,True,0.0005,0.0,False,,,0.569
+EPMD - Da Joint.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5607161271529154,hiphop / reggae / blues,True,True,0.0053,0.0,False,,,0.569
+EPMD - Da Joint.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.7860587752072121,hiphop / blues / country,True,True,0.0206,0.0,False,,,0.569
+EPMD - Da Joint.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8964143991470337,Hip-Hop / Rock / Pop,True,True,0.0006,0.0,False,,,0.569
+EPMD - Da Joint.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.8759918212890625,Hip-Hop / Rock / Experimental,True,True,0.0002,0.0,False,,,0.569
+EPMD - Da Joint.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5563553160114098,Hip-Hop / International / Experimental,True,True,0.053,0.0,False,,,0.569
+EPMD - Da Joint.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5892314558656112,Hip-Hop / International / Experimental,True,True,0.0175,0.0,False,,,0.569
+Eve & Miss Kitty - Eve.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.6706082820892334,pop / blues / reggae,False,False,0.0005,0.0,False,,,0.56
+Eve & Miss Kitty - Eve.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.492083582329988,pop / hiphop / classical,False,True,0.0052,0.0,False,,,0.56
+Eve & Miss Kitty - Eve.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6013512204715451,hiphop / blues / pop,True,True,0.0253,0.0,False,,,0.56
+Eve & Miss Kitty - Eve.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.600152850151062,Hip-Hop / International / Experimental,True,True,0.0006,0.0,False,,,0.56
+Eve & Miss Kitty - Eve.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4953194558620453,Hip-Hop / International / Rock,True,True,0.0002,0.0,False,,,0.56
+Eve & Miss Kitty - Eve.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3878574615404332,Hip-Hop / Experimental / Pop,True,True,0.053,0.0,False,,,0.56
+Eve & Miss Kitty - Eve.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4766114298926737,Hip-Hop / Pop / Electronic,True,True,0.0175,0.0,False,,,0.56
+Everlast - Tired.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.9971736669540404,hiphop / pop / disco,True,True,0.0005,0.0,False,,,0.564
+Everlast - Tired.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6847791465269525,hiphop / reggae / blues,True,True,0.0051,0.0,False,,,0.564
+Everlast - Tired.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9797600710243368,hiphop / blues / reggae,True,True,0.0244,0.0,False,,,0.564
+Everlast - Tired.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.88837069272995,Hip-Hop / Electronic / Experimental,True,True,0.0005,0.0,False,,,0.564
+Everlast - Tired.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.9778121709823608,Hip-Hop / Electronic / Rock,True,True,0.0002,0.0,False,,,0.564
+Everlast - Tired.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6581870860518364,Hip-Hop / Electronic / Pop,True,True,0.0534,0.0,False,,,0.564
+Everlast - Tired.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.7354772199043359,Hip-Hop / Electronic / Pop,True,True,0.0171,0.0,False,,,0.564
+French Montana & Juicy J & Logic & A$AP Rocky - Twisted.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.9696084856987,hiphop / pop / disco,True,True,0.0005,0.0,False,,,0.567
+French Montana & Juicy J & Logic & A$AP Rocky - Twisted.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6542590261100658,hiphop / reggae / pop,True,True,0.0053,0.0,False,,,0.567
+French Montana & Juicy J & Logic & A$AP Rocky - Twisted.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9988633987318832,hiphop / reggae / pop,True,True,0.021,0.0,False,,,0.567
+French Montana & Juicy J & Logic & A$AP Rocky - Twisted.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.9999176859855652,Hip-Hop / Pop / Electronic,True,True,0.0005,0.0,False,,,0.567
+French Montana & Juicy J & Logic & A$AP Rocky - Twisted.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.8223148584365845,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.567
+French Montana & Juicy J & Logic & A$AP Rocky - Twisted.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6473146712946491,Hip-Hop / Electronic / International,True,True,0.0544,0.0,False,,,0.567
+French Montana & Juicy J & Logic & A$AP Rocky - Twisted.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.7210134197987712,Hip-Hop / Electronic / International,True,True,0.0193,0.0,False,,,0.567
+Gramatik & Gibbz - Get a Grip.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5216839909553528,pop / hiphop / reggae,False,True,0.0005,0.0,False,,,0.559
+Gramatik & Gibbz - Get a Grip.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.4845293516469803,pop / hiphop / reggae,False,True,0.0052,0.0,False,,,0.559
+Gramatik & Gibbz - Get a Grip.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.7001156775453261,hiphop / pop / blues,True,True,0.0211,0.0,False,,,0.559
+Gramatik & Gibbz - Get a Grip.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Electronic,其他,0.3947356045246124,Electronic / Hip-Hop / Pop,False,True,0.0005,0.0,False,,,0.559
+Gramatik & Gibbz - Get a Grip.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.5686902403831482,Electronic / Hip-Hop / Experimental,False,True,0.0002,0.0,False,,,0.559
+Gramatik & Gibbz - Get a Grip.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.3054317644428287,Electronic / Hip-Hop / International,False,True,0.053,0.0,False,,,0.559
+Gramatik & Gibbz - Get a Grip.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4518675274699995,Hip-Hop / Electronic / International,True,True,0.019,0.0,False,,,0.559
+Hamza - Life.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.3294486105442047,pop / disco / classical,False,False,0.0005,0.0,False,,,0.57
+Hamza - Life.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.400848126578054,classical / pop / jazz,False,False,0.0056,0.0,False,,,0.57
+Hamza - Life.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.319158759411843,classical / blues / hiphop,False,True,0.0226,0.0,False,,,0.57
+Hamza - Life.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.3812811970710754,Hip-Hop / Classical / Experimental,True,True,0.0006,0.0,False,,,0.57
+Hamza - Life.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3896364271640777,Hip-Hop / Classical / Pop,True,True,0.0002,0.0,False,,,0.57
+Hamza - Life.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2796535968190536,Hip-Hop / Experimental / International,True,True,0.0534,0.0,False,,,0.57
+Hamza - Life.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2974827666667236,Hip-Hop / Folk / International,True,True,0.0179,0.0,False,,,0.57
+Honey Cocaine - Cant Sit With Us.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5545686483383179,pop / classical / hiphop,False,True,0.0005,0.0,False,,,0.571
+Honey Cocaine - Cant Sit With Us.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.2845815285587029,pop / jazz / hiphop,False,True,0.0052,0.0,False,,,0.571
+Honey Cocaine - Cant Sit With Us.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.491748134513012,reggae / hiphop / jazz,False,True,0.0236,0.0,False,,,0.571
+Honey Cocaine - Cant Sit With Us.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.5718219876289368,Hip-Hop / Pop / Experimental,True,True,0.0006,0.0,False,,,0.571
+Honey Cocaine - Cant Sit With Us.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5205246210098267,Hip-Hop / Experimental / Electronic,True,True,0.0002,0.0,False,,,0.571
+Honey Cocaine - Cant Sit With Us.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.3828457973435022,Experimental / Pop / International,False,False,0.0545,0.0,False,,,0.571
+Honey Cocaine - Cant Sit With Us.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Experimental,其他,0.2952934052743132,Experimental / International / Hip-Hop,False,True,0.0234,0.0,False,,,0.571
+Ice Cube - $100 Dollar Bill Y'All.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.8396364450454712,hiphop / reggae / rock,True,True,0.0005,0.0,False,,,0.57
+Ice Cube - $100 Dollar Bill Y'All.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4586708463936156,hiphop / reggae / pop,True,True,0.0052,0.0,False,,,0.57
+Ice Cube - $100 Dollar Bill Y'All.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.63579302862691,hiphop / blues / reggae,True,True,0.0204,0.0,False,,,0.57
+Ice Cube - $100 Dollar Bill Y'All.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8751217722892761,Hip-Hop / Classical / Folk,True,True,0.0005,0.0,False,,,0.57
+Ice Cube - $100 Dollar Bill Y'All.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.8746337890625,Hip-Hop / Soul-RnB / Rock,True,True,0.0002,0.0,False,,,0.57
+Ice Cube - $100 Dollar Bill Y'All.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6329222247961349,Hip-Hop / International / Pop,True,True,0.0546,0.0,False,,,0.57
+Ice Cube - $100 Dollar Bill Y'All.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.7217301231576359,Hip-Hop / International / Experimental,True,True,0.019,0.0,False,,,0.57
+Iggy Azalea - Sally Walker.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4210187494754791,rock / hiphop / disco,False,True,0.0005,0.0,False,,,0.582
+Iggy Azalea - Sally Walker.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4642660388455235,reggae / hiphop / pop,False,True,0.0054,0.0,False,,,0.582
+Iggy Azalea - Sally Walker.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6292663667451792,hiphop / reggae / disco,True,True,0.0218,0.0,False,,,0.582
+Iggy Azalea - Sally Walker.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7843302488327026,Hip-Hop / Instrumental / Folk,True,True,0.0005,0.0,False,,,0.582
+Iggy Azalea - Sally Walker.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6813041567802429,Hip-Hop / Electronic / Folk,True,True,0.0002,0.0,False,,,0.582
+Iggy Azalea - Sally Walker.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6171062556864895,Hip-Hop / International / Pop,True,True,0.0532,0.0,False,,,0.582
+Iggy Azalea - Sally Walker.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6701559939650361,Hip-Hop / Electronic / International,True,True,0.0214,0.0,False,,,0.582
+Iggy Azalea - Team.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4653396010398865,pop / hiphop / rock,False,True,0.0005,0.0,False,,,0.587
+Iggy Azalea - Team.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3490576466850491,hiphop / reggae / blues,True,True,0.0052,0.0,False,,,0.587
+Iggy Azalea - Team.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6550209068839619,hiphop / blues / classical,True,True,0.0213,0.0,False,,,0.587
+Iggy Azalea - Team.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.502496063709259,Hip-Hop / Experimental / Classical,True,True,0.0005,0.0,False,,,0.587
+Iggy Azalea - Team.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5847130417823792,Hip-Hop / Rock / Classical,True,True,0.0002,0.0,False,,,0.587
+Iggy Azalea - Team.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4031564572327613,Hip-Hop / Pop / Experimental,True,True,0.0531,0.0,False,,,0.587
+Iggy Azalea - Team.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5356460549433809,Hip-Hop / International / Experimental,True,True,0.0215,0.0,False,,,0.587
+Immortal Technique - Dance With The Devil.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,classical,classical,0.4986009001731872,classical / hiphop / jazz,False,True,0.0005,0.0,False,,,0.578
+Immortal Technique - Dance With The Devil.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.3508415705346131,classical / jazz / hiphop,False,True,0.0051,0.0,False,,,0.578
+Immortal Technique - Dance With The Devil.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5857833315777887,blues / hiphop / classical,False,True,0.0201,0.0,False,,,0.578
+Immortal Technique - Dance With The Devil.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.3779550790786743,Hip-Hop / Jazz / Instrumental,True,True,0.0005,0.0,False,,,0.578
+Immortal Technique - Dance With The Devil.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3621341288089752,Hip-Hop / Classical / Rock,True,True,0.0002,0.0,False,,,0.578
+Immortal Technique - Dance With The Devil.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.3397896144388398,Experimental / Instrumental / Hip-Hop,False,True,0.0529,0.0,False,,,0.578
+Immortal Technique - Dance With The Devil.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3184302949044691,Hip-Hop / Instrumental / Experimental,True,True,0.0162,0.0,False,,,0.578
+inimicvs & Anka & Otxhello & Dilip - Bee Hive.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6702114939689636,hiphop / reggae / pop,True,True,0.0005,0.0,False,,,0.574
+inimicvs & Anka & Otxhello & Dilip - Bee Hive.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3803377450279865,hiphop / disco / blues,True,True,0.0052,0.0,False,,,0.574
+inimicvs & Anka & Otxhello & Dilip - Bee Hive.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6260348772386597,hiphop / blues / disco,True,True,0.0215,0.0,False,,,0.574
+inimicvs & Anka & Otxhello & Dilip - Bee Hive.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4127817153930664,Hip-Hop / International / Electronic,True,True,0.0005,0.0,False,,,0.574
+inimicvs & Anka & Otxhello & Dilip - Bee Hive.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.2307486087083816,Electronic / Hip-Hop / Experimental,False,True,0.0002,0.0,False,,,0.574
+inimicvs & Anka & Otxhello & Dilip - Bee Hive.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2707132862461502,Hip-Hop / Experimental / Electronic,True,True,0.0541,0.0,False,,,0.574
+inimicvs & Anka & Otxhello & Dilip - Bee Hive.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2729673954704782,Hip-Hop / Electronic / Pop,True,True,0.0219,0.0,False,,,0.574
+J Blaze - Was Dat.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.4085422158241272,hiphop / pop / reggae,True,True,0.0005,0.0,False,,,0.571
+J Blaze - Was Dat.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3216320826830169,hiphop / classical / reggae,True,True,0.0052,0.0,False,,,0.571
+J Blaze - Was Dat.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5001594014977189,hiphop / blues / jazz,True,True,0.0268,0.0,False,,,0.571
+J Blaze - Was Dat.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.6011415719985962,Hip-Hop / Experimental / Electronic,True,True,0.0005,0.0,False,,,0.571
+J Blaze - Was Dat.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4723274111747741,Hip-Hop / Electronic / Experimental,True,True,0.0002,0.0,False,,,0.571
+J Blaze - Was Dat.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3296261973423385,Hip-Hop / Experimental / Instrumental,True,True,0.0559,0.0,False,,,0.571
+J Blaze - Was Dat.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4523196549228526,Hip-Hop / Instrumental / Experimental,True,True,0.0208,0.0,False,,,0.571
+J. Cole - 1985 (Intro to “The Fall Off”).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.5486476421356201,disco / hiphop / pop,False,True,0.0005,0.0,False,,,0.571
+J. Cole - 1985 (Intro to “The Fall Off”).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4383460208911954,reggae / pop / hiphop,False,True,0.0052,0.0,False,,,0.571
+J. Cole - 1985 (Intro to “The Fall Off”).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,pop,pop,0.4184627463339487,pop / hiphop / blues,False,True,0.0247,0.0,False,,,0.571
+J. Cole - 1985 (Intro to “The Fall Off”).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8224488496780396,Hip-Hop / Spoken / Experimental,True,True,0.0005,0.0,False,,,0.571
+J. Cole - 1985 (Intro to “The Fall Off”).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6388675570487976,Hip-Hop / Spoken / Folk,True,True,0.0002,0.0,False,,,0.571
+J. Cole - 1985 (Intro to “The Fall Off”).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3660721459931985,Pop / Hip-Hop / International,False,True,0.0527,0.0,False,,,0.571
+J. Cole - 1985 (Intro to “The Fall Off”).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3203852460723058,Hip-Hop / International / Pop,True,True,0.0174,0.0,False,,,0.571
+Jabbar Hakeem - Special Delivery.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4203051626682281,rock / hiphop / pop,False,True,0.0005,0.0,False,,,0.689
+Jabbar Hakeem - Special Delivery.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4644227906623501,hiphop / rock / pop,True,True,0.0053,0.0,False,,,0.689
+Jabbar Hakeem - Special Delivery.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6577625270786093,hiphop / rock / reggae,True,True,0.0258,0.0,False,,,0.689
+Jabbar Hakeem - Special Delivery.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7869364023208618,Hip-Hop / Pop / Experimental,True,True,0.0006,0.0,False,,,0.689
+Jabbar Hakeem - Special Delivery.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6236251592636108,Hip-Hop / Experimental / Rock,True,True,0.0002,0.0,False,,,0.689
+Jabbar Hakeem - Special Delivery.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5651818010340024,Hip-Hop / International / Experimental,True,True,0.0553,0.0,False,,,0.689
+Jabbar Hakeem - Special Delivery.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5666864151915343,Hip-Hop / Experimental / Pop,True,True,0.0206,0.0,False,,,0.689
+Jeff Bernat - Cool Girls.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4259842038154602,pop / disco / hiphop,False,True,0.0005,0.0,False,,,0.583
+Jeff Bernat - Cool Girls.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.4496329897813605,classical / jazz / hiphop,False,True,0.0053,0.0,False,,,0.583
+Jeff Bernat - Cool Girls.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.6937585429712212,blues / hiphop / jazz,False,True,0.0276,0.0,False,,,0.583
+Jeff Bernat - Cool Girls.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Classical,classical,0.3344816267490387,Classical / Hip-Hop / Instrumental,False,True,0.0005,0.0,False,,,0.583
+Jeff Bernat - Cool Girls.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3359104096889496,Hip-Hop / Instrumental / Classical,True,True,0.0002,0.0,False,,,0.583
+Jeff Bernat - Cool Girls.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.3319808371223133,Experimental / Instrumental / Hip-Hop,False,True,0.0544,0.0,False,,,0.583
+Jeff Bernat - Cool Girls.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3378163872472061,Hip-Hop / Instrumental / Experimental,True,True,0.0193,0.0,False,,,0.583
+KAEF & Tricky Nicki - Party.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.82599937915802,hiphop / reggae / classical,True,True,0.0005,0.0,False,,,0.57
+KAEF & Tricky Nicki - Party.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.2668909199447727,hiphop / pop / classical,True,True,0.0053,0.0,False,,,0.57
+KAEF & Tricky Nicki - Party.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4632997986661105,blues / hiphop / classical,False,True,0.0236,0.0,False,,,0.57
+KAEF & Tricky Nicki - Party.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4423904418945312,Hip-Hop / International / Electronic,True,True,0.0005,0.0,False,,,0.57
+KAEF & Tricky Nicki - Party.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4121389985084533,Hip-Hop / Experimental / International,True,True,0.0002,0.0,False,,,0.57
+KAEF & Tricky Nicki - Party.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4707764472695902,Hip-Hop / Electronic / Experimental,True,True,0.0533,0.0,False,,,0.57
+KAEF & Tricky Nicki - Party.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4333576270676101,Hip-Hop / International / Experimental,True,True,0.0198,0.0,False,,,0.57
+KnowKnow & Higher Brothers - Mr. Bentley.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4499695897102356,pop / hiphop / reggae,False,True,0.0005,0.0,False,,,0.559
+KnowKnow & Higher Brothers - Mr. Bentley.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.3872159630990824,classical / hiphop / jazz,False,True,0.0052,0.0,False,,,0.559
+KnowKnow & Higher Brothers - Mr. Bentley.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3314146158105479,hiphop / classical / blues,True,True,0.0252,0.0,False,,,0.559
+KnowKnow & Higher Brothers - Mr. Bentley.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.3699691295623779,Hip-Hop / Pop / Experimental,True,True,0.0005,0.0,False,,,0.559
+KnowKnow & Higher Brothers - Mr. Bentley.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4207674860954284,Hip-Hop / Classical / Rock,True,True,0.0002,0.0,False,,,0.559
+KnowKnow & Higher Brothers - Mr. Bentley.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.3100433224820597,Experimental / International / Hip-Hop,False,True,0.0535,0.0,False,,,0.559
+KnowKnow & Higher Brothers - Mr. Bentley.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.4328233575294716,International / Experimental / Hip-Hop,False,True,0.0183,0.0,False,,,0.559
+KnowKnow & Higher Brothers - R&B All Night.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5099923014640808,pop / reggae / disco,False,False,0.0004,0.0,False,,,0.556
+KnowKnow & Higher Brothers - R&B All Night.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.5764971344955108,reggae / disco / pop,False,False,0.0052,0.0,False,,,0.556
+KnowKnow & Higher Brothers - R&B All Night.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.627841646497733,reggae / disco / hiphop,False,True,0.0279,0.0,False,,,0.556
+KnowKnow & Higher Brothers - R&B All Night.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4610238075256347,Pop / Hip-Hop / Electronic,False,True,0.0005,0.0,False,,,0.556
+KnowKnow & Higher Brothers - R&B All Night.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.3666749596595764,Electronic / Hip-Hop / Pop,False,True,0.0002,0.0,False,,,0.556
+KnowKnow & Higher Brothers - R&B All Night.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3609776100773406,International / Hip-Hop / Electronic,False,True,0.0535,0.0,False,,,0.556
+KnowKnow & Higher Brothers - R&B All Night.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3465061259116135,International / Hip-Hop / Pop,False,True,0.0192,0.0,False,,,0.556
+Kool G Rap - The Streets.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.5487073659896851,hiphop / classical / rock,True,True,0.0005,0.0,False,,,0.553
+Kool G Rap - The Streets.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3836710139206332,hiphop / classical / reggae,True,True,0.0052,0.0,False,,,0.553
+Kool G Rap - The Streets.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6002934588360721,hiphop / classical / jazz,True,True,0.0207,0.0,False,,,0.553
+Kool G Rap - The Streets.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.6964429616928101,Hip-Hop / Experimental / Instrumental,True,True,0.0005,0.0,False,,,0.553
+Kool G Rap - The Streets.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6067638397216797,Hip-Hop / Instrumental / International,True,True,0.0002,0.0,False,,,0.553
+Kool G Rap - The Streets.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3471966564178888,Hip-Hop / International / Electronic,True,True,0.0529,0.0,False,,,0.553
+Kool G Rap - The Streets.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.431064063584205,Hip-Hop / Instrumental / International,True,True,0.0172,0.0,False,,,0.553
+Lacrim - Corleone.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.4625142216682434,hiphop / pop / rock,True,True,0.0005,0.0,False,,,0.592
+Lacrim - Corleone.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3031003583403625,reggae / classical / pop,False,False,0.0052,0.0,False,,,0.592
+Lacrim - Corleone.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.4093401910261967,reggae / classical / hiphop,False,True,0.0246,0.0,False,,,0.592
+Lacrim - Corleone.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.2255217134952545,Hip-Hop / Pop / Experimental,True,True,0.0005,0.0,False,,,0.592
+Lacrim - Corleone.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.1987395286560058,Hip-Hop / Electronic / Instrumental,True,True,0.0002,0.0,False,,,0.592
+Lacrim - Corleone.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.463822961326333,Hip-Hop / Electronic / Instrumental,True,True,0.0532,0.0,False,,,0.592
+Lacrim - Corleone.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2881583197105556,Hip-Hop / International / Electronic,True,True,0.0199,0.0,False,,,0.592
+Logic & Ghostface Killah & Raekwon & RZA & Method Man & Inspectah Deck & Cappadonna & Jackpot Scotty Wotty & U-God & Masta Killa & GZA - Wu Tang Forever.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.8337739706039429,hiphop / classical / rock,True,True,0.0005,0.0,False,,,0.557
+Logic & Ghostface Killah & Raekwon & RZA & Method Man & Inspectah Deck & Cappadonna & Jackpot Scotty Wotty & U-God & Masta Killa & GZA - Wu Tang Forever.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5698074432554618,hiphop / blues / reggae,True,True,0.0052,0.0,False,,,0.557
+Logic & Ghostface Killah & Raekwon & RZA & Method Man & Inspectah Deck & Cappadonna & Jackpot Scotty Wotty & U-God & Masta Killa & GZA - Wu Tang Forever.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9472890586522886,hiphop / blues / reggae,True,True,0.0215,0.0,False,,,0.557
+Logic & Ghostface Killah & Raekwon & RZA & Method Man & Inspectah Deck & Cappadonna & Jackpot Scotty Wotty & U-God & Masta Killa & GZA - Wu Tang Forever.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7108893394470215,Hip-Hop / Experimental / Pop,True,True,0.0005,0.0,False,,,0.557
+Logic & Ghostface Killah & Raekwon & RZA & Method Man & Inspectah Deck & Cappadonna & Jackpot Scotty Wotty & U-God & Masta Killa & GZA - Wu Tang Forever.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6767717599868774,Hip-Hop / Experimental / Electronic,True,True,0.0002,0.0,False,,,0.557
+Logic & Ghostface Killah & Raekwon & RZA & Method Man & Inspectah Deck & Cappadonna & Jackpot Scotty Wotty & U-God & Masta Killa & GZA - Wu Tang Forever.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4113575739506375,Hip-Hop / Experimental / Pop,True,True,0.0533,0.0,False,,,0.557
+Logic & Ghostface Killah & Raekwon & RZA & Method Man & Inspectah Deck & Cappadonna & Jackpot Scotty Wotty & U-God & Masta Killa & GZA - Wu Tang Forever.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5512607543594584,Hip-Hop / Experimental / Pop,True,True,0.0164,0.0,False,,,0.557
+M City JR - Addicted to My Ex (Challenge Version).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.2816548943519592,pop / hiphop / rock,False,True,0.0005,0.0,False,,,0.553
+M City JR - Addicted to My Ex (Challenge Version).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.2765069092639954,pop / classical / reggae,False,False,0.0051,0.0,False,,,0.553
+M City JR - Addicted to My Ex (Challenge Version).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.602941951924825,reggae / classical / blues,False,False,0.0202,0.0,False,,,0.553
+M City JR - Addicted to My Ex (Challenge Version).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.5928803086280823,Hip-Hop / Experimental / Electronic,True,True,0.0005,0.0,False,,,0.553
+M City JR - Addicted to My Ex (Challenge Version).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4835277199745178,Hip-Hop / Electronic / Instrumental,True,True,0.0002,0.0,False,,,0.553
+M City JR - Addicted to My Ex (Challenge Version).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3872592677508865,Hip-Hop / Electronic / Instrumental,True,True,0.0537,0.0,False,,,0.553
+M City JR - Addicted to My Ex (Challenge Version).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3945098152080127,Hip-Hop / Instrumental / Electronic,True,True,0.0164,0.0,False,,,0.553
+Mahogany Lox - QUEEN.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6477323770523071,hiphop / pop / reggae,True,True,0.0004,0.0,False,,,0.556
+Mahogany Lox - QUEEN.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3854570539980552,reggae / pop / hiphop,False,True,0.0051,0.0,False,,,0.556
+Mahogany Lox - QUEEN.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.8239155438087413,hiphop / reggae / blues,True,True,0.0209,0.0,False,,,0.556
+Mahogany Lox - QUEEN.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8852469325065613,Hip-Hop / Spoken / Pop,True,True,0.0005,0.0,False,,,0.556
+Mahogany Lox - QUEEN.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.7928160429000854,Hip-Hop / Pop / Electronic,True,True,0.0002,0.0,False,,,0.556
+Mahogany Lox - QUEEN.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4771852626174258,Hip-Hop / Electronic / International,True,True,0.0533,0.0,False,,,0.556
+Mahogany Lox - QUEEN.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4975864011839161,Hip-Hop / International / Electronic,True,True,0.0208,0.0,False,,,0.556
+Manafest - Bounce.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.5069956183433533,hiphop / reggae / disco,True,True,0.0005,0.0,False,,,0.577
+Manafest - Bounce.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6461722156261712,hiphop / disco / reggae,True,True,0.0052,0.0,False,,,0.577
+Manafest - Bounce.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9777422128705372,hiphop / disco / reggae,True,True,0.0268,0.0,False,,,0.577
+Manafest - Bounce.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7998480796813965,Hip-Hop / Pop / International,True,True,0.0005,0.0,False,,,0.577
+Manafest - Bounce.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.840846061706543,Hip-Hop / Pop / Electronic,True,True,0.0002,0.0,False,,,0.577
+Manafest - Bounce.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6448276499399763,Hip-Hop / Electronic / International,True,True,0.0535,0.0,False,,,0.577
+Manafest - Bounce.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6467154020113808,Hip-Hop / Electronic / International,True,True,0.0205,0.0,False,,,0.577
+Maxo Kream - Drizzy Draco - A COLORS SHOW.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.8681250810623169,hiphop / reggae / disco,True,True,0.0005,0.0,False,,,0.572
+Maxo Kream - Drizzy Draco - A COLORS SHOW.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.54969535069533,hiphop / reggae / blues,True,True,0.0051,0.0,False,,,0.572
+Maxo Kream - Drizzy Draco - A COLORS SHOW.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6949826382047879,hiphop / reggae / metal,True,True,0.0251,0.0,False,,,0.572
+Maxo Kream - Drizzy Draco - A COLORS SHOW.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8452385067939758,Hip-Hop / Pop / Electronic,True,True,0.0005,0.0,False,,,0.572
+Maxo Kream - Drizzy Draco - A COLORS SHOW.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5095645189285278,Hip-Hop / International / Electronic,True,True,0.0002,0.0,False,,,0.572
+Maxo Kream - Drizzy Draco - A COLORS SHOW.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6169757965904413,Hip-Hop / Electronic / International,True,True,0.0531,0.0,False,,,0.572
+Maxo Kream - Drizzy Draco - A COLORS SHOW.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.7436197684128307,Hip-Hop / Electronic / International,True,True,0.017,0.0,False,,,0.572
+MC Lyte - Ruffneck.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7084648609161377,pop / reggae / hiphop,False,True,0.0005,0.0,False,,,0.567
+MC Lyte - Ruffneck.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3913849105172131,hiphop / reggae / disco,True,True,0.005,0.0,False,,,0.567
+MC Lyte - Ruffneck.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.7186460456795989,hiphop / reggae / disco,True,True,0.0252,0.0,False,,,0.567
+MC Lyte - Ruffneck.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.9069401621818542,Hip-Hop / Pop / Electronic,True,True,0.0005,0.0,False,,,0.567
+MC Lyte - Ruffneck.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6825293302536011,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.567
+MC Lyte - Ruffneck.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4896343492264574,Hip-Hop / International / Electronic,True,True,0.054,0.0,False,,,0.567
+MC Lyte - Ruffneck.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4604851556786461,Hip-Hop / International / Electronic,True,True,0.0228,0.0,False,,,0.567
+Megan Thee Stallion & DaBaby - Cry Baby (feat. DaBaby).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6873648166656494,hiphop / reggae / pop,True,True,0.0004,0.0,False,,,0.577
+Megan Thee Stallion & DaBaby - Cry Baby (feat. DaBaby).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.430061126163623,hiphop / pop / classical,True,True,0.0051,0.0,False,,,0.577
+Megan Thee Stallion & DaBaby - Cry Baby (feat. DaBaby).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.7127899873680362,hiphop / blues / reggae,True,True,0.0243,0.0,False,,,0.577
+Megan Thee Stallion & DaBaby - Cry Baby (feat. DaBaby).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7853542566299438,Hip-Hop / International / Pop,True,True,0.0005,0.0,False,,,0.577
+Megan Thee Stallion & DaBaby - Cry Baby (feat. DaBaby).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4769649505615234,Hip-Hop / International / Electronic,True,True,0.0002,0.0,False,,,0.577
+Megan Thee Stallion & DaBaby - Cry Baby (feat. DaBaby).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5538930080696967,Hip-Hop / International / Electronic,True,True,0.0541,0.0,False,,,0.577
+Megan Thee Stallion & DaBaby - Cry Baby (feat. DaBaby).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6612629101393351,Hip-Hop / International / Electronic,True,True,0.0214,0.0,False,,,0.577
+Megan Thee Stallion & Kehlani - Hit My Phone (feat. Kehlani).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5483382344245911,pop / hiphop / classical,False,True,0.0005,0.0,False,,,0.586
+Megan Thee Stallion & Kehlani - Hit My Phone (feat. Kehlani).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3920418744584507,hiphop / classical / pop,True,True,0.0053,0.0,False,,,0.586
+Megan Thee Stallion & Kehlani - Hit My Phone (feat. Kehlani).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5806352383477535,hiphop / blues / country,True,True,0.0224,0.0,False,,,0.586
+Megan Thee Stallion & Kehlani - Hit My Phone (feat. Kehlani).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.6012821793556213,Hip-Hop / International / Classical,True,True,0.0006,0.0,False,,,0.586
+Megan Thee Stallion & Kehlani - Hit My Phone (feat. Kehlani).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5946834087371826,Hip-Hop / International / Classical,True,True,0.0002,0.0,False,,,0.586
+Megan Thee Stallion & Kehlani - Hit My Phone (feat. Kehlani).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5032024684964307,Hip-Hop / International / Pop,True,True,0.0538,0.0,False,,,0.586
+Megan Thee Stallion & Kehlani - Hit My Phone (feat. Kehlani).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5876190791617828,Hip-Hop / Instrumental / International,True,True,0.0226,0.0,False,,,0.586
+MIMS - Like This.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.598451554775238,hiphop / rock / country,True,True,0.0005,0.0,False,,,0.561
+MIMS - Like This.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3445469526718716,hiphop / rock / pop,True,True,0.0053,0.0,False,,,0.561
+MIMS - Like This.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5964594794165208,hiphop / country / reggae,True,True,0.0218,0.0,False,,,0.561
+MIMS - Like This.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.5852774381637573,Hip-Hop / Pop / Rock,True,True,0.0005,0.0,False,,,0.561
+MIMS - Like This.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4660606384277344,Hip-Hop / Electronic / Rock,True,True,0.0002,0.0,False,,,0.561
+MIMS - Like This.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4339249634595584,Hip-Hop / Instrumental / Electronic,True,True,0.0548,0.0,False,,,0.561
+MIMS - Like This.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3821590777067782,Hip-Hop / Electronic / Pop,True,True,0.0166,0.0,False,,,0.561
+Mobb Deep - Hell on Earth (Front Lines).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.5925921201705933,hiphop / reggae / pop,True,True,0.0005,0.0,False,,,0.561
+Mobb Deep - Hell on Earth (Front Lines).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3903358882610283,hiphop / reggae / pop,True,True,0.0052,0.0,False,,,0.561
+Mobb Deep - Hell on Earth (Front Lines).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.8048560136792217,hiphop / blues / reggae,True,True,0.0245,0.0,False,,,0.561
+Mobb Deep - Hell on Earth (Front Lines).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8835033178329468,Hip-Hop / Electronic / Pop,True,True,0.0005,0.0,False,,,0.561
+Mobb Deep - Hell on Earth (Front Lines).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.8213381767272949,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.561
+Mobb Deep - Hell on Earth (Front Lines).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6772277283434776,Hip-Hop / International / Pop,True,True,0.0531,0.0,False,,,0.561
+Mobb Deep - Hell on Earth (Front Lines).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.8556096853583339,Hip-Hop / International / Electronic,True,True,0.0193,0.0,False,,,0.561
+Monster.SO！L - hiphop暖场.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.5988349914550781,hiphop / rock / pop,True,True,0.0005,0.0,False,,,0.584
+Monster.SO！L - hiphop暖场.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.5023106265860602,reggae / hiphop / pop,False,True,0.0053,0.0,False,,,0.584
+Monster.SO！L - hiphop暖场.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4659062082354946,hiphop / blues / reggae,True,True,0.0229,0.0,False,,,0.584
+Monster.SO！L - hiphop暖场.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8528923988342285,Hip-Hop / Spoken / International,True,True,0.0005,0.0,False,,,0.584
+Monster.SO！L - hiphop暖场.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.653408408164978,Hip-Hop / Electronic / Experimental,True,True,0.0002,0.0,False,,,0.584
+Monster.SO！L - hiphop暖场.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4046123256475654,Hip-Hop / Electronic / Pop,True,True,0.0543,0.0,False,,,0.584
+Monster.SO！L - hiphop暖场.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4229374066823263,Hip-Hop / International / Pop,True,True,0.0168,0.0,False,,,0.584
+Pop Smoke - Get Back.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.3246326446533203,disco / hiphop / rock,False,True,0.0005,0.0,False,,,0.581
+Pop Smoke - Get Back.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4337003366258754,hiphop / reggae / rock,True,True,0.0052,0.0,False,,,0.581
+Pop Smoke - Get Back.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4607032136520826,hiphop / reggae / rock,True,True,0.0217,0.0,False,,,0.581
+Pop Smoke - Get Back.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.3792794048786163,International / Hip-Hop / Electronic,False,True,0.0005,0.0,False,,,0.581
+Pop Smoke - Get Back.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.2732453048229217,Electronic / Experimental / Hip-Hop,False,True,0.0002,0.0,False,,,0.581
+Pop Smoke - Get Back.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Electronic,其他,0.5632105815346675,Electronic / Hip-Hop / International,False,True,0.0551,0.0,False,,,0.581
+Pop Smoke - Get Back.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.4676610837250121,Electronic / Hip-Hop / International,False,True,0.0233,0.0,False,,,0.581
+Raw-Flava Productions - Percussion X (Instrumental in style of BUSTA RHYMES productions).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.9989620447158812,hiphop / pop / disco,True,True,0.0005,0.0,False,,,0.592
+Raw-Flava Productions - Percussion X (Instrumental in style of BUSTA RHYMES productions).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.423967266685209,blues / hiphop / classical,False,True,0.0053,0.0,False,,,0.592
+Raw-Flava Productions - Percussion X (Instrumental in style of BUSTA RHYMES productions).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9551547896821776,hiphop / reggae / metal,True,True,0.0256,0.0,False,,,0.592
+Raw-Flava Productions - Percussion X (Instrumental in style of BUSTA RHYMES productions).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.634179413318634,Hip-Hop / Electronic / Pop,True,True,0.0005,0.0,False,,,0.592
+Raw-Flava Productions - Percussion X (Instrumental in style of BUSTA RHYMES productions).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.6019951701164246,Electronic / Hip-Hop / International,False,True,0.0002,0.0,False,,,0.592
+Raw-Flava Productions - Percussion X (Instrumental in style of BUSTA RHYMES productions).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5597527473188397,Hip-Hop / Electronic / International,True,True,0.0538,0.0,False,,,0.592
+Raw-Flava Productions - Percussion X (Instrumental in style of BUSTA RHYMES productions).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.4857114006073957,Electronic / Hip-Hop / Experimental,False,True,0.0231,0.0,False,,,0.592
+ROY PURDY - Walk It out!.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6774060130119324,hiphop / reggae / pop,True,True,0.0005,0.0,False,,,0.589
+ROY PURDY - Walk It out!.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3623775967607602,pop / hiphop / reggae,False,True,0.0052,0.0,False,,,0.589
+ROY PURDY - Walk It out!.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.8344295691303584,hiphop / blues / pop,True,True,0.0285,0.0,False,,,0.589
+ROY PURDY - Walk It out!.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7375106811523438,Hip-Hop / Electronic / Soul-RnB,True,True,0.0006,0.0,False,,,0.589
+ROY PURDY - Walk It out!.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.7092011570930481,Hip-Hop / Electronic / International,True,True,0.0002,0.0,False,,,0.589
+ROY PURDY - Walk It out!.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6481955852388335,Hip-Hop / International / Electronic,True,True,0.0532,0.0,False,,,0.589
+ROY PURDY - Walk It out!.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.8432200760542878,Hip-Hop / Electronic / International,True,True,0.0163,0.0,False,,,0.589
+Rubi Rose & Yella Beezy & NLE Choppa - Hit Yo Dance.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.4291157722473144,hiphop / pop / rock,True,True,0.0005,0.0,False,,,0.591
+Rubi Rose & Yella Beezy & NLE Choppa - Hit Yo Dance.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.343863031874967,pop / hiphop / classical,False,True,0.0052,0.0,False,,,0.591
+Rubi Rose & Yella Beezy & NLE Choppa - Hit Yo Dance.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6380528201873874,hiphop / blues / reggae,True,True,0.0286,0.0,False,,,0.591
+Rubi Rose & Yella Beezy & NLE Choppa - Hit Yo Dance.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.5141350030899048,Hip-Hop / Electronic / Pop,True,True,0.0006,0.0,False,,,0.591
+Rubi Rose & Yella Beezy & NLE Choppa - Hit Yo Dance.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.4449288845062256,Electronic / Hip-Hop / Rock,False,True,0.0002,0.0,False,,,0.591
+Rubi Rose & Yella Beezy & NLE Choppa - Hit Yo Dance.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.361752866562397,Hip-Hop / Electronic / Experimental,True,True,0.0537,0.0,False,,,0.591
+Rubi Rose & Yella Beezy & NLE Choppa - Hit Yo Dance.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4843244067064398,Hip-Hop / Experimental / Electronic,True,True,0.0172,0.0,False,,,0.591
+Russ - SMALL TALK.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.5968564748764038,hiphop / pop / reggae,True,True,0.0004,0.0,False,,,0.592
+Russ - SMALL TALK.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.393771941254716,hiphop / classical / pop,True,True,0.0076,0.0,False,,,0.592
+Russ - SMALL TALK.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6086619646698688,hiphop / classical / jazz,True,True,0.0397,0.0,False,,,0.592
+Russ - SMALL TALK.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.6297293305397034,Hip-Hop / Jazz / Pop,True,True,0.0005,0.0,False,,,0.592
+Russ - SMALL TALK.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6042744517326355,Hip-Hop / International / Experimental,True,True,0.0002,0.0,False,,,0.592
+Russ - SMALL TALK.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4536672614210016,Hip-Hop / Electronic / International,True,True,0.0547,0.0,False,,,0.592
+Russ - SMALL TALK.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5997917970239458,Hip-Hop / Experimental / International,True,True,0.0178,0.0,False,,,0.592
+Salt-N-Pepa - Break Of Dawn.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6944537162780762,hiphop / pop / country,True,True,0.0005,0.0,False,,,0.599
+Salt-N-Pepa - Break Of Dawn.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4703410087489915,hiphop / reggae / classical,True,True,0.0054,0.0,False,,,0.599
+Salt-N-Pepa - Break Of Dawn.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.7893961022526843,hiphop / reggae / disco,True,True,0.0238,0.0,False,,,0.599
+Salt-N-Pepa - Break Of Dawn.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.9500195384025574,Hip-Hop / International / Pop,True,True,0.0006,0.0,False,,,0.599
+Salt-N-Pepa - Break Of Dawn.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.7846716046333313,Hip-Hop / Rock / Pop,True,True,0.0003,0.0,False,,,0.599
+Salt-N-Pepa - Break Of Dawn.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5853493298636406,Hip-Hop / Pop / Experimental,True,True,0.0545,0.0,False,,,0.599
+Salt-N-Pepa - Break Of Dawn.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.7150863365092257,Hip-Hop / International / Experimental,True,True,0.0234,0.0,False,,,0.599
+SIR ROCKET JUICE - Come Back Kid Freeze.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.2797332406044006,disco / reggae / pop,False,False,0.0005,0.0,False,,,0.59
+SIR ROCKET JUICE - Come Back Kid Freeze.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4564441488436436,hiphop / classical / pop,True,True,0.0054,0.0,False,,,0.59
+SIR ROCKET JUICE - Come Back Kid Freeze.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6362312755523025,hiphop / disco / reggae,True,True,0.0233,0.0,False,,,0.59
+SIR ROCKET JUICE - Come Back Kid Freeze.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Experimental,其他,0.2790727019309997,Experimental / Pop / Hip-Hop,False,True,0.0006,0.0,False,,,0.59
+SIR ROCKET JUICE - Come Back Kid Freeze.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.4224477708339691,Electronic / Experimental / Pop,False,False,0.0002,0.0,False,,,0.59
+SIR ROCKET JUICE - Come Back Kid Freeze.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3459575078400743,Hip-Hop / Electronic / International,True,True,0.0545,0.0,False,,,0.59
+SIR ROCKET JUICE - Come Back Kid Freeze.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4847349178255161,Hip-Hop / Pop / Electronic,True,True,0.02,0.0,False,,,0.59
+Sleiman & Gilli & 6ix9ine - R.E.D.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4015701711177826,pop / hiphop / reggae,False,True,0.0005,0.0,False,,,0.558
+Sleiman & Gilli & 6ix9ine - R.E.D.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3032866506444117,reggae / pop / classical,False,False,0.0053,0.0,False,,,0.558
+Sleiman & Gilli & 6ix9ine - R.E.D.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.4601354731058403,reggae / blues / classical,False,False,0.0241,0.0,False,,,0.558
+Sleiman & Gilli & 6ix9ine - R.E.D.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7109981775283813,Hip-Hop / Electronic / Experimental,True,True,0.0005,0.0,False,,,0.558
+Sleiman & Gilli & 6ix9ine - R.E.D.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4527010023593902,Hip-Hop / Electronic / International,True,True,0.0002,0.0,False,,,0.558
+Sleiman & Gilli & 6ix9ine - R.E.D.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2713246682014211,Hip-Hop / International / Experimental,True,True,0.0538,0.0,False,,,0.558
+Sleiman & Gilli & 6ix9ine - R.E.D.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3913425169860902,Hip-Hop / International / Experimental,True,True,0.0229,0.0,False,,,0.558
+Snow tha Product - Tell You Like This.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,classical,classical,0.4014180600643158,classical / pop / hiphop,False,True,0.0005,0.0,False,,,0.566
+Snow tha Product - Tell You Like This.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.4123770100227023,classical / pop / jazz,False,False,0.0053,0.0,False,,,0.566
+Snow tha Product - Tell You Like This.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,jazz,jazz,0.4998041369342485,jazz / hiphop / blues,False,True,0.0207,0.0,False,,,0.566
+Snow tha Product - Tell You Like This.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4367028772830963,Hip-Hop / Electronic / Classical,True,True,0.0005,0.0,False,,,0.566
+Snow tha Product - Tell You Like This.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.397419273853302,Hip-Hop / Electronic / Classical,True,True,0.0002,0.0,False,,,0.566
+Snow tha Product - Tell You Like This.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.3919853965226686,Instrumental / Pop / Electronic,False,False,0.0538,0.0,False,,,0.566
+Snow tha Product - Tell You Like This.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.5231019906438943,Instrumental / International / Electronic,False,False,0.0235,0.0,False,,,0.566
+Souljo - SOULJO BEATZ 陆.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4764909148216247,pop / disco / hiphop,False,True,0.0004,0.0,False,,,0.575
+Souljo - SOULJO BEATZ 陆.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3293908721705142,pop / hiphop / disco,False,True,0.0053,0.0,False,,,0.575
+Souljo - SOULJO BEATZ 陆.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6187524721891572,hiphop / jazz / blues,True,True,0.0213,0.0,False,,,0.575
+Souljo - SOULJO BEATZ 陆.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7869066596031189,Hip-Hop / International / Pop,True,True,0.0006,0.0,False,,,0.575
+Souljo - SOULJO BEATZ 陆.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4706330299377441,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.575
+Souljo - SOULJO BEATZ 陆.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6086325853052158,Hip-Hop / Electronic / Experimental,True,True,0.0552,0.0,False,,,0.575
+Souljo - SOULJO BEATZ 陆.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.474424594126497,Hip-Hop / Experimental / Electronic,True,True,0.019,0.0,False,,,0.575
+SSIO - Von Mio zu Ssio (Instrumental).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6660619974136353,hiphop / jazz / disco,True,True,0.0005,0.0,False,,,0.56
+SSIO - Von Mio zu Ssio (Instrumental).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3673591615272138,pop / classical / reggae,False,False,0.0051,0.0,False,,,0.56
+SSIO - Von Mio zu Ssio (Instrumental).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.3565676142591159,blues / hiphop / reggae,False,True,0.0201,0.0,False,,,0.56
+SSIO - Von Mio zu Ssio (Instrumental).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Electronic,其他,0.4804816246032715,Electronic / Hip-Hop / Experimental,False,True,0.0005,0.0,False,,,0.56
+SSIO - Von Mio zu Ssio (Instrumental).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4754611849784851,Hip-Hop / Electronic / Pop,True,True,0.0002,0.0,False,,,0.56
+SSIO - Von Mio zu Ssio (Instrumental).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4631262314790995,Hip-Hop / International / Experimental,True,True,0.0531,0.0,False,,,0.56
+SSIO - Von Mio zu Ssio (Instrumental).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4061623686246279,Hip-Hop / Electronic / International,True,True,0.0165,0.0,False,,,0.56
+SWV & Wu-Tang Clan - Anything (Old Skool Radio Version).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4600164890289306,pop / hiphop / disco,False,True,0.0005,0.0,False,,,0.599
+SWV & Wu-Tang Clan - Anything (Old Skool Radio Version).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5595089164940209,hiphop / disco / reggae,True,True,0.0051,0.0,False,,,0.599
+SWV & Wu-Tang Clan - Anything (Old Skool Radio Version).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.955132257016346,hiphop / disco / rock,True,True,0.0242,0.0,False,,,0.599
+SWV & Wu-Tang Clan - Anything (Old Skool Radio Version).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8477060198783875,Hip-Hop / International / Pop,True,True,0.0006,0.0,False,,,0.599
+SWV & Wu-Tang Clan - Anything (Old Skool Radio Version).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.5790244340896606,Hip-Hop / Rock / Electronic,True,True,0.0003,0.0,False,,,0.599
+SWV & Wu-Tang Clan - Anything (Old Skool Radio Version).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.477811993373043,Hip-Hop / International / Experimental,True,True,0.0559,0.0,False,,,0.599
+SWV & Wu-Tang Clan - Anything (Old Skool Radio Version).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5823700259661453,Hip-Hop / International / Experimental,True,True,0.0205,0.0,False,,,0.599
+Tedashii & Lecrae - Dum Dum.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.6022371053695679,reggae / hiphop / country,False,True,0.0005,0.0,False,,,0.604
+Tedashii & Lecrae - Dum Dum.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3044523656531853,hiphop / reggae / rock,True,True,0.0052,0.0,False,,,0.604
+Tedashii & Lecrae - Dum Dum.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6154666965266098,hiphop / disco / rock,True,True,0.0212,0.0,False,,,0.604
+Tedashii & Lecrae - Dum Dum.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.501020610332489,Hip-Hop / Pop / International,True,True,0.0006,0.0,False,,,0.604
+Tedashii & Lecrae - Dum Dum.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3828426301479339,Hip-Hop / Rock / Electronic,True,True,0.0003,0.0,False,,,0.604
+Tedashii & Lecrae - Dum Dum.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2920039815410273,Hip-Hop / Pop / Electronic,True,True,0.0543,0.0,False,,,0.604
+Tedashii & Lecrae - Dum Dum.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3971739240812436,Hip-Hop / International / Pop,True,True,0.0177,0.0,False,,,0.604
+Tha Alkaholiks & Das EFX & DJ Katch - Ends Up (Remix).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7685834765434265,pop / rock / hiphop,False,True,0.0005,0.0,False,,,0.585
+Tha Alkaholiks & Das EFX & DJ Katch - Ends Up (Remix).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4997874827758003,reggae / classical / blues,False,False,0.0052,0.0,False,,,0.585
+Tha Alkaholiks & Das EFX & DJ Katch - Ends Up (Remix).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.8382194746912918,reggae / hiphop / blues,False,True,0.0228,0.0,False,,,0.585
+Tha Alkaholiks & Das EFX & DJ Katch - Ends Up (Remix).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.3375325500965118,Hip-Hop / Pop / Rock,True,True,0.0007,0.0,False,,,0.585
+Tha Alkaholiks & Das EFX & DJ Katch - Ends Up (Remix).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Pop,pop,0.2512279748916626,Pop / Rock / Hip-Hop,False,True,0.0003,0.0,False,,,0.585
+Tha Alkaholiks & Das EFX & DJ Katch - Ends Up (Remix).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3693763634223744,Pop / International / Hip-Hop,False,True,0.056,0.0,False,,,0.585
+Tha Alkaholiks & Das EFX & DJ Katch - Ends Up (Remix).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3633870531006949,Pop / Hip-Hop / International,False,True,0.0242,0.0,False,,,0.585
+the 49ers - Endless Rhymes (Feat. Nieve).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.7249466776847839,hiphop / rock / pop,True,True,0.0005,0.0,False,,,0.619
+the 49ers - Endless Rhymes (Feat. Nieve).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3998014532656908,hiphop / pop / reggae,True,True,0.0053,0.0,False,,,0.619
+the 49ers - Endless Rhymes (Feat. Nieve).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.8171531603450918,hiphop / rock / blues,True,True,0.03,0.0,False,,,0.619
+the 49ers - Endless Rhymes (Feat. Nieve).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8639047741889954,Hip-Hop / International / Experimental,True,True,0.0006,0.0,False,,,0.619
+the 49ers - Endless Rhymes (Feat. Nieve).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.8668736219406128,Hip-Hop / Pop / Electronic,True,True,0.0002,0.0,False,,,0.619
+the 49ers - Endless Rhymes (Feat. Nieve).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5884940437539058,Hip-Hop / International / Pop,True,True,0.0548,0.0,False,,,0.619
+the 49ers - Endless Rhymes (Feat. Nieve).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.7922926264206511,Hip-Hop / Experimental / Pop,True,True,0.0195,0.0,False,,,0.619
+The Fat Boys - Wipeout.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.3557564616203308,pop / metal / hiphop,False,True,0.0005,0.0,False,,,0.598
+The Fat Boys - Wipeout.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3412671442461754,hiphop / reggae / rock,True,True,0.0053,0.0,False,,,0.598
+The Fat Boys - Wipeout.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6576500351780761,hiphop / disco / rock,True,True,0.0295,0.0,False,,,0.598
+The Fat Boys - Wipeout.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Instrumental,其他,0.2216792106628418,Instrumental / Experimental / Electronic,False,False,0.0005,0.0,False,,,0.598
+The Fat Boys - Wipeout.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Electronic,其他,0.3874001502990722,Electronic / Rock / International,False,False,0.0002,0.0,False,,,0.598
+The Fat Boys - Wipeout.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.2719120956397134,Experimental / Electronic / Hip-Hop,False,True,0.0535,0.0,False,,,0.598
+The Fat Boys - Wipeout.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2525254397776423,Pop / Experimental / Hip-Hop,False,True,0.0197,0.0,False,,,0.598
+The Game & Skrillex - The Game & Skrillex_ El Chapo.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.4032940864562988,reggae / hiphop / classical,False,True,0.0005,0.0,False,,,0.621
+The Game & Skrillex - The Game & Skrillex_ El Chapo.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4785838714015192,hiphop / jazz / reggae,True,True,0.0052,0.0,False,,,0.621
+The Game & Skrillex - The Game & Skrillex_ El Chapo.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6058889663128277,hiphop / rock / jazz,True,True,0.0216,0.0,False,,,0.621
+The Game & Skrillex - The Game & Skrillex_ El Chapo.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.6138051748275757,Hip-Hop / Electronic / Rock,True,True,0.0005,0.0,False,,,0.621
+The Game & Skrillex - The Game & Skrillex_ El Chapo.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4967647194862366,Hip-Hop / Electronic / Experimental,True,True,0.0002,0.0,False,,,0.621
+The Game & Skrillex - The Game & Skrillex_ El Chapo.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4497915925533983,Hip-Hop / Electronic / Experimental,True,True,0.0551,0.0,False,,,0.621
+The Game & Skrillex - The Game & Skrillex_ El Chapo.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5218896613268901,Hip-Hop / International / Electronic,True,True,0.0176,0.0,False,,,0.621
+The Roots & Dice Raw & M.A.R.S. - Clones.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.5772918462753296,hiphop / reggae / blues,True,True,0.0005,0.0,False,,,0.609
+The Roots & Dice Raw & M.A.R.S. - Clones.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.2916226603667945,blues / reggae / hiphop,False,True,0.0052,0.0,False,,,0.609
+The Roots & Dice Raw & M.A.R.S. - Clones.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4358661273726343,blues / hiphop / reggae,False,True,0.0202,0.0,False,,,0.609
+The Roots & Dice Raw & M.A.R.S. - Clones.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.6404303908348083,Hip-Hop / Spoken / Folk,True,True,0.0006,0.0,False,,,0.609
+The Roots & Dice Raw & M.A.R.S. - Clones.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3934772610664367,Hip-Hop / Experimental / Rock,True,True,0.0002,0.0,False,,,0.609
+The Roots & Dice Raw & M.A.R.S. - Clones.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2267419839774486,Hip-Hop / International / Pop,True,True,0.0542,0.0,False,,,0.609
+The Roots & Dice Raw & M.A.R.S. - Clones.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.298410951665125,International / Hip-Hop / Experimental,False,True,0.0234,0.0,False,,,0.609
+TrippyThaKid - yes yes yes (Prod. beats by distro).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.8502300977706909,hiphop / rock / pop,True,True,0.0005,0.0,False,,,0.78
+TrippyThaKid - yes yes yes (Prod. beats by distro).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6453836569287495,hiphop / reggae / pop,True,True,0.0056,0.0,False,,,0.78
+TrippyThaKid - yes yes yes (Prod. beats by distro).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9606629929000804,hiphop / reggae / disco,True,True,0.0292,0.0,False,,,0.78
+TrippyThaKid - yes yes yes (Prod. beats by distro).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8028467297554016,Hip-Hop / International / Soul-RnB,True,True,0.0006,0.0,False,,,0.78
+TrippyThaKid - yes yes yes (Prod. beats by distro).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.8423959016799927,Hip-Hop / Electronic / Experimental,True,True,0.0003,0.0,False,,,0.78
+TrippyThaKid - yes yes yes (Prod. beats by distro).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6171220644843384,Hip-Hop / International / Experimental,True,True,0.0561,0.0,False,,,0.78
+TrippyThaKid - yes yes yes (Prod. beats by distro).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.9125913199996976,Hip-Hop / Electronic / International,True,True,0.0207,0.0,False,,,0.78
+Tyga & Lil Wayne - On Me.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.3069684505462646,hiphop / classical / pop,True,True,0.0005,0.0,False,,,0.628
+Tyga & Lil Wayne - On Me.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3098303448588899,hiphop / classical / pop,True,True,0.0057,0.0,False,,,0.628
+Tyga & Lil Wayne - On Me.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5496822496263599,hiphop / classical / reggae,True,True,0.0244,0.0,False,,,0.628
+Tyga & Lil Wayne - On Me.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7323305606842041,Hip-Hop / Electronic / Instrumental,True,True,0.0006,0.0,False,,,0.628
+Tyga & Lil Wayne - On Me.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6912354826927185,Hip-Hop / Electronic / Instrumental,True,True,0.0002,0.0,False,,,0.628
+Tyga & Lil Wayne - On Me.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3770717589463951,Hip-Hop / Electronic / Experimental,True,True,0.059,0.0,False,,,0.628
+Tyga & Lil Wayne - On Me.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5622363281579574,Hip-Hop / Electronic / Experimental,True,True,0.0197,0.0,False,,,0.628
+Tyga & Offset - Taste.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.6494056582450867,hiphop / pop / rock,True,True,0.0006,0.0,False,,,0.626
+Tyga & Offset - Taste.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4203544664682436,hiphop / reggae / pop,True,True,0.0054,0.0,False,,,0.626
+Tyga & Offset - Taste.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.7265053017206744,hiphop / reggae / blues,True,True,0.0271,0.0,False,,,0.626
+Tyga & Offset - Taste.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.9979674220085144,Hip-Hop / Pop / Electronic,True,True,0.0006,0.0,False,,,0.626
+Tyga & Offset - Taste.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.8401850461959839,Hip-Hop / Electronic / Pop,True,True,0.0003,0.0,False,,,0.626
+Tyga & Offset - Taste.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6225894420356319,Hip-Hop / Pop / Electronic,True,True,0.0567,0.0,False,,,0.626
+Tyga & Offset - Taste.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.767183761929201,Hip-Hop / Electronic / International,True,True,0.0209,0.0,False,,,0.626
+Tyga & Ozuna - Ayy Macarena (Remix).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.7276232838630676,hiphop / reggae / disco,True,True,0.0005,0.0,False,,,0.664
+Tyga & Ozuna - Ayy Macarena (Remix).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4564049221205539,hiphop / reggae / pop,True,True,0.0055,0.0,False,,,0.664
+Tyga & Ozuna - Ayy Macarena (Remix).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5697784758304071,hiphop / reggae / blues,True,True,0.0284,0.0,False,,,0.664
+Tyga & Ozuna - Ayy Macarena (Remix).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7904394865036011,Hip-Hop / International / Pop,True,True,0.0006,0.0,False,,,0.664
+Tyga & Ozuna - Ayy Macarena (Remix).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.763597309589386,Hip-Hop / International / Pop,True,True,0.0002,0.0,False,,,0.664
+Tyga & Ozuna - Ayy Macarena (Remix).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6072911689300455,Hip-Hop / International / Pop,True,True,0.0579,0.0,False,,,0.664
+Tyga & Ozuna - Ayy Macarena (Remix).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5349489126302508,Hip-Hop / International / Pop,True,True,0.0206,0.0,False,,,0.664
+Usher & Tyga - California (from Songland).mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7269169688224792,pop / hiphop / rock,False,True,0.0005,0.0,False,,,0.674
+Usher & Tyga - California (from Songland).mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.5903221292436305,hiphop / reggae / pop,True,True,0.0054,0.0,False,,,0.674
+Usher & Tyga - California (from Songland).mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6313121648399603,hiphop / reggae / blues,True,True,0.0245,0.0,False,,,0.674
+Usher & Tyga - California (from Songland).mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7767311334609985,Hip-Hop / Electronic / International,True,True,0.0006,0.0,False,,,0.674
+Usher & Tyga - California (from Songland).mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.4750018119812011,Hip-Hop / Electronic / Pop,True,True,0.0003,0.0,False,,,0.674
+Usher & Tyga - California (from Songland).mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5498534198410026,Hip-Hop / International / Experimental,True,True,0.0569,0.0,False,,,0.674
+Usher & Tyga - California (from Songland).mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.8160903690925512,Hip-Hop / International / Electronic,True,True,0.0237,0.0,False,,,0.674
+Vince Staples - BagBak.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.4562240540981293,hiphop / reggae / rock,True,True,0.0005,0.0,False,,,0.678
+Vince Staples - BagBak.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4569905622430992,reggae / hiphop / disco,False,True,0.0054,0.0,False,,,0.678
+Vince Staples - BagBak.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.9664958733440748,hiphop / reggae / metal,True,True,0.0306,0.0,False,,,0.678
+Vince Staples - BagBak.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.8215910792350769,Hip-Hop / Electronic / International,True,True,0.0006,0.0,False,,,0.678
+Vince Staples - BagBak.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.614366352558136,Hip-Hop / Electronic / Experimental,True,True,0.0003,0.0,False,,,0.678
+Vince Staples - BagBak.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4870151816867836,Hip-Hop / Electronic / International,True,True,0.0586,0.0,False,,,0.678
+Vince Staples - BagBak.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6131162674803508,Hip-Hop / Electronic / International,True,True,0.0246,0.0,False,,,0.678
+Yo Gotti & T.I. - KING Bitch.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.5449446439743042,hiphop / pop / reggae,True,True,0.0005,0.0,False,,,0.675
+Yo Gotti & T.I. - KING Bitch.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4889274851942122,hiphop / reggae / blues,True,True,0.0055,0.0,False,,,0.675
+Yo Gotti & T.I. - KING Bitch.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.7474690557713061,hiphop / blues / reggae,True,True,0.031,0.0,False,,,0.675
+Yo Gotti & T.I. - KING Bitch.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.7193846702575684,Hip-Hop / Pop / Electronic,True,True,0.0006,0.0,False,,,0.675
+Yo Gotti & T.I. - KING Bitch.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.6432696580886841,Hip-Hop / Rock / Pop,True,True,0.0002,0.0,False,,,0.675
+Yo Gotti & T.I. - KING Bitch.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5950491823243916,Hip-Hop / International / Experimental,True,True,0.0609,0.0,False,,,0.675
+Yo Gotti & T.I. - KING Bitch.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.6490632819097997,Hip-Hop / International / Pop,True,True,0.0311,0.0,False,,,0.675
+¥UNG GRAVE - Grave Yard Boyz.mp3,hiphop,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.6820483207702637,pop / reggae / jazz,False,False,0.0006,0.0,False,,,0.672
+¥UNG GRAVE - Grave Yard Boyz.mp3,hiphop,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3155012982494099,blues / reggae / classical,False,False,0.0055,0.0,False,,,0.672
+¥UNG GRAVE - Grave Yard Boyz.mp3,hiphop,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.4318042169723098,reggae / blues / hiphop,False,True,0.0679,0.0,False,,,0.672
+¥UNG GRAVE - Grave Yard Boyz.mp3,hiphop,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.3739984035491943,Hip-Hop / International / Soul-RnB,True,True,0.0006,0.0,False,,,0.672
+¥UNG GRAVE - Grave Yard Boyz.mp3,hiphop,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.2508368492126465,Hip-Hop / International / Pop,True,True,0.0002,0.0,False,,,0.672
+¥UNG GRAVE - Grave Yard Boyz.mp3,hiphop,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3348450546248316,Pop / Instrumental / Hip-Hop,False,True,0.0578,0.0,False,,,0.672
+¥UNG GRAVE - Grave Yard Boyz.mp3,hiphop,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3645841525369312,Pop / Hip-Hop / International,False,True,0.0213,0.0,False,,,0.672

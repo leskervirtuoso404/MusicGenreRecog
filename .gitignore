@@ -18,8 +18,8 @@ toBRecog/music/
 # 音频工具的输出目录
 audio_toolkit/_out/
 
-# v2.1a / v2.1b 为参数调整测试，逐曲原始输出不入库（报告与汇总表入库）
-selfmade_testset_eval/rock_testset_eval/v2_1*/raw/
+# v1 / v2 / v2.1a / v2.1b 的逐曲原始输出不入库（报告与汇总表入库）
+selfmade_testset_eval/rock_testset_eval/v*/raw/
 
 # 实验中间产物（特征缓存、日志、清单）；reports 下的结果保留
 runs/*
@@ -29,3 +29,6 @@ runs/*
 *.rar
 *.zip
 *.tmp
+
+# Electron 桌面应用（本地构建，不作为改动入库）
+desktop_app/

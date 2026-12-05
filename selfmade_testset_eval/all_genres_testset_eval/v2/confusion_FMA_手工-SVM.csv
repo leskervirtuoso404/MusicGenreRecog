@@ -1,0 +1,8 @@
+﻿genre,blues,classical,country,hiphop,jazz,pop,rock,其他
+blues,0,0,0,0,0,31,16,53
+classical,0,0,0,0,0,1,0,99
+country,0,0,0,2,0,47,19,32
+hiphop,0,0,0,78,0,4,0,18
+jazz,0,0,0,4,0,51,3,42
+pop,0,0,0,11,0,51,8,30
+rock,0,0,0,2,0,26,56,16

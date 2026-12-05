@@ -1,0 +1,701 @@
+﻿file,genre,model,family,kind,n_classes,n_slices,top1,pred_canon,p_top1,top3,hit_top1,hit_top3,sec_score,sec_struct,fallback,n_segments,agreement,sec_song
+Albert Collins - Too Many Dirty Dishes.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4548736214637756,rock / reggae / country,False,False,0.0389,0.0,False,,,0.604
+Albert Collins - Too Many Dirty Dishes.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.2757061834154836,reggae / blues / country,False,True,0.0082,0.0,False,,,0.604
+Albert Collins - Too Many Dirty Dishes.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.3593148381040577,reggae / blues / country,False,True,0.0297,0.0,False,,,0.604
+Albert Collins - Too Many Dirty Dishes.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Jazz,jazz,0.3028503954410553,Jazz / Folk / Hip-Hop,False,False,0.0005,0.0,False,,,0.604
+Albert Collins - Too Many Dirty Dishes.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3419686257839203,Rock / Pop / Soul-RnB,False,False,0.0002,0.0,False,,,0.604
+Albert Collins - Too Many Dirty Dishes.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4406915284127061,Folk / Pop / Experimental,False,False,0.052,0.0,False,,,0.604
+Albert Collins - Too Many Dirty Dishes.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4164765041083528,Folk / Pop / International,False,False,0.0214,0.0,False,,,0.604
+Albert King - Gonna Make It Somehow.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.4748618006706238,reggae / disco / rock,False,False,0.0004,0.0,False,,,0.525
+Albert King - Gonna Make It Somehow.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.4807786378689254,rock / disco / blues,False,True,0.0049,0.0,False,,,0.525
+Albert King - Gonna Make It Somehow.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.3222389787412124,disco / blues / rock,False,True,0.0239,0.0,False,,,0.525
+Albert King - Gonna Make It Somehow.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Soul-RnB,其他,0.2680255174636841,Soul-RnB / Pop / Folk,False,False,0.0005,0.0,False,,,0.525
+Albert King - Gonna Make It Somehow.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3014754354953766,Rock / Pop / International,False,False,0.0002,0.0,False,,,0.525
+Albert King - Gonna Make It Somehow.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3805538273906649,Pop / Rock / Experimental,False,False,0.0509,0.0,False,,,0.525
+Albert King - Gonna Make It Somehow.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3523491203147625,Pop / Experimental / Instrumental,False,False,0.0165,0.0,False,,,0.525
+Alexis Korner - Gotta Move.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.3578504621982574,rock / blues / country,False,True,0.0005,0.0,False,,,0.532
+Alexis Korner - Gotta Move.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.3856409234066228,jazz / blues / classical,False,True,0.005,0.0,False,,,0.532
+Alexis Korner - Gotta Move.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.6465129392518315,blues / classical / jazz,True,True,0.0216,0.0,False,,,0.532
+Alexis Korner - Gotta Move.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.3844618201255798,International / Experimental / Pop,False,False,0.0005,0.0,False,,,0.532
+Alexis Korner - Gotta Move.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2048711776733398,Rock / Experimental / Jazz,False,False,0.0002,0.0,False,,,0.532
+Alexis Korner - Gotta Move.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.2776139144933248,Experimental / Pop / Rock,False,False,0.0512,0.0,False,,,0.532
+Alexis Korner - Gotta Move.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2986537061391133,Pop / Experimental / International,False,False,0.021,0.0,False,,,0.532
+Amos Milburn - In The Middle Of The Night.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.800986111164093,jazz / country / blues,False,True,0.0004,0.0,False,,,0.519
+Amos Milburn - In The Middle Of The Night.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.5493043033798807,jazz / classical / blues,False,True,0.005,0.0,False,,,0.519
+Amos Milburn - In The Middle Of The Night.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5087923903562473,blues / jazz / classical,True,True,0.02,0.0,False,,,0.519
+Amos Milburn - In The Middle Of The Night.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.2611145377159118,Folk / Country / International,False,False,0.0007,0.0,False,,,0.519
+Amos Milburn - In The Middle Of The Night.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Jazz,jazz,0.2148309051990509,Jazz / Rock / Folk,False,False,0.0003,0.0,False,,,0.519
+Amos Milburn - In The Middle Of The Night.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.3436349258684398,Instrumental / Experimental / Folk,False,False,0.054,0.0,False,,,0.519
+Amos Milburn - In The Middle Of The Night.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.295115209997275,Instrumental / Experimental / Pop,False,False,0.0237,0.0,False,,,0.519
+Artie White - The More You Lie To Me.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.6270057559013367,rock / country / disco,False,False,0.0004,0.0,False,,,0.542
+Artie White - The More You Lie To Me.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4810552974375694,country / disco / reggae,False,False,0.0051,0.0,False,,,0.542
+Artie White - The More You Lie To Me.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5825668291317105,country / disco / hiphop,False,False,0.0203,0.0,False,,,0.542
+Artie White - The More You Lie To Me.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.5680839419364929,Rock / Pop / Blues,False,True,0.0005,0.0,False,,,0.542
+Artie White - The More You Lie To Me.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.485329806804657,Rock / Pop / Folk,False,False,0.0002,0.0,False,,,0.542
+Artie White - The More You Lie To Me.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3452961304222138,Folk / Pop / Rock,False,False,0.051,0.0,False,,,0.542
+Artie White - The More You Lie To Me.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2847197628052304,International / Pop / Folk,False,False,0.0161,0.0,False,,,0.542
+B.B. King - Don't Answer The Door.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.5718072652816772,jazz / rock / blues,False,True,0.0004,0.0,False,,,0.533
+B.B. King - Don't Answer The Door.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.5903836492391663,jazz / blues / rock,False,True,0.005,0.0,False,,,0.533
+B.B. King - Don't Answer The Door.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,jazz,jazz,0.7411262992329959,jazz / blues / reggae,False,True,0.0229,0.0,False,,,0.533
+B.B. King - Don't Answer The Door.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Experimental,其他,0.2520132064819336,Experimental / Folk / Instrumental,False,False,0.0005,0.0,False,,,0.533
+B.B. King - Don't Answer The Door.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Experimental,其他,0.1844848841428756,Experimental / Jazz / Folk,False,False,0.0002,0.0,False,,,0.533
+B.B. King - Don't Answer The Door.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.5489461991226623,International / Experimental / Pop,False,False,0.0505,0.0,False,,,0.533
+B.B. King - Don't Answer The Door.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.5416615369107683,International / Experimental / Pop,False,False,0.0159,0.0,False,,,0.533
+B.B. King - The Thrill Is Gone.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5534648895263672,rock / blues / country,False,True,0.0004,0.0,False,,,0.54
+B.B. King - The Thrill Is Gone.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.5565760389138013,blues / country / rock,True,True,0.005,0.0,False,,,0.54
+B.B. King - The Thrill Is Gone.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8731472709055377,blues / country / hiphop,True,True,0.02,0.0,False,,,0.54
+B.B. King - The Thrill Is Gone.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.1933757960796356,Hip-Hop / Rock / Instrumental,False,False,0.0005,0.0,False,,,0.54
+B.B. King - The Thrill Is Gone.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4193572402000427,Rock / Pop / Instrumental,False,False,0.0002,0.0,False,,,0.54
+B.B. King - The Thrill Is Gone.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.5565318418992728,Folk / Experimental / Instrumental,False,False,0.051,0.0,False,,,0.54
+B.B. King - The Thrill Is Gone.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5162920845618841,Folk / Pop / Instrumental,False,False,0.0194,0.0,False,,,0.54
+Ben Levin - Forgot Mrs. Claus.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5121065378189087,rock / blues / country,False,True,0.0005,0.0,False,,,0.532
+Ben Levin - Forgot Mrs. Claus.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.361640181762065,country / reggae / blues,False,True,0.0051,0.0,False,,,0.532
+Ben Levin - Forgot Mrs. Claus.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4823253343412883,country / reggae / hiphop,False,False,0.02,0.0,False,,,0.532
+Ben Levin - Forgot Mrs. Claus.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Country,country,0.5952249765396118,Country / Folk / International,False,False,0.0005,0.0,False,,,0.532
+Ben Levin - Forgot Mrs. Claus.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3733934760093689,Rock / Country / Folk,False,False,0.0002,0.0,False,,,0.532
+Ben Levin - Forgot Mrs. Claus.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4850791970069211,Pop / Folk / Rock,False,False,0.0513,0.0,False,,,0.532
+Ben Levin - Forgot Mrs. Claus.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3477234257254108,Pop / International / Folk,False,False,0.0225,0.0,False,,,0.532
+"Big Joe Turner - Shake, Rattle and Roll.mp3",blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.3011460900306701,reggae / hiphop / jazz,False,False,0.0005,0.0,False,,,0.544
+"Big Joe Turner - Shake, Rattle and Roll.mp3",blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.5917428679457879,reggae / blues / hiphop,False,True,0.005,0.0,False,,,0.544
+"Big Joe Turner - Shake, Rattle and Roll.mp3",blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3374741680638892,hiphop / reggae / disco,False,False,0.0225,0.0,False,,,0.544
+"Big Joe Turner - Shake, Rattle and Roll.mp3",blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.3791177272796631,International / Country / Rock,False,False,0.0005,0.0,False,,,0.544
+"Big Joe Turner - Shake, Rattle and Roll.mp3",blues,FMA · MERT-L12,FMA,embed_mert95,16,10,International,其他,0.3866674304008484,International / Rock / Jazz,False,False,0.0002,0.0,False,,,0.544
+"Big Joe Turner - Shake, Rattle and Roll.mp3",blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.5041824917636232,Hip-Hop / Pop / International,False,False,0.0511,0.0,False,,,0.544
+"Big Joe Turner - Shake, Rattle and Roll.mp3",blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3269106583113614,Hip-Hop / International / Experimental,False,False,0.0162,0.0,False,,,0.544
+Big Walter Horton - Have a Good Time.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.6917269825935364,disco / blues / hiphop,False,True,0.0005,0.0,False,,,0.542
+Big Walter Horton - Have a Good Time.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,disco,其他,0.4050181954520614,disco / blues / reggae,False,True,0.005,0.0,False,,,0.542
+Big Walter Horton - Have a Good Time.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.5013860765669577,disco / reggae / hiphop,False,False,0.0211,0.0,False,,,0.542
+Big Walter Horton - Have a Good Time.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Country,country,0.4003274440765381,Country / International / Classical,False,False,0.0005,0.0,False,,,0.542
+Big Walter Horton - Have a Good Time.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,International,其他,0.3592605292797088,International / Rock / Pop,False,False,0.0002,0.0,False,,,0.542
+Big Walter Horton - Have a Good Time.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3756680659508385,International / Pop / Experimental,False,False,0.0505,0.0,False,,,0.542
+Big Walter Horton - Have a Good Time.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.4010708168731,International / Hip-Hop / Pop,False,False,0.0166,0.0,False,,,0.542
+Blind Blake - Blind Arthur's Breakdown.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,classical,classical,0.525154709815979,classical / jazz / blues,False,True,0.0005,0.0,False,,,0.541
+Blind Blake - Blind Arthur's Breakdown.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.5272840589220427,jazz / classical / blues,False,True,0.005,0.0,False,,,0.541
+Blind Blake - Blind Arthur's Breakdown.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.3720484588064358,classical / jazz / rock,False,False,0.0271,0.0,False,,,0.541
+Blind Blake - Blind Arthur's Breakdown.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Old-Time / Historic,其他,0.2816310822963714,Old-Time / Historic / Rock / Pop,False,False,0.0005,0.0,False,,,0.541
+Blind Blake - Blind Arthur's Breakdown.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Old-Time / Historic,其他,0.3069649934768677,Old-Time / Historic / Rock / Experimental,False,False,0.0002,0.0,False,,,0.541
+Blind Blake - Blind Arthur's Breakdown.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.2681007309804931,Rock / Experimental / Pop,False,False,0.0502,0.0,False,,,0.541
+Blind Blake - Blind Arthur's Breakdown.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Experimental,其他,0.3296695303963673,Experimental / International / Rock,False,False,0.0202,0.0,False,,,0.541
+Blind Boy Fuller - When You Are Gone.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.921281635761261,blues / reggae / hiphop,True,True,0.0005,0.0,False,,,0.543
+Blind Boy Fuller - When You Are Gone.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.5368945808244433,blues / country / classical,True,True,0.005,0.0,False,,,0.543
+Blind Boy Fuller - When You Are Gone.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.9300362287194446,blues / country / disco,True,True,0.0223,0.0,False,,,0.543
+Blind Boy Fuller - When You Are Gone.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3670705556869507,Folk / Experimental / Rock,False,False,0.0005,0.0,False,,,0.543
+Blind Boy Fuller - When You Are Gone.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2577148079872131,Folk / Experimental / Rock,False,False,0.0002,0.0,False,,,0.543
+Blind Boy Fuller - When You Are Gone.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.550644610941426,Folk / Instrumental / Experimental,False,False,0.0516,0.0,False,,,0.543
+Blind Boy Fuller - When You Are Gone.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5174919620649963,Folk / Instrumental / Experimental,False,False,0.0179,0.0,False,,,0.543
+Blind Lemon Jefferson - Easy Rider Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,classical,classical,0.7804668545722961,classical / blues / pop,False,True,0.0004,0.0,False,,,0.531
+Blind Lemon Jefferson - Easy Rider Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.5547056338626244,classical / jazz / blues,False,True,0.005,0.0,False,,,0.531
+Blind Lemon Jefferson - Easy Rider Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4450678645847164,blues / classical / jazz,True,True,0.0226,0.0,False,,,0.531
+Blind Lemon Jefferson - Easy Rider Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Old-Time / Historic,其他,0.7785248160362244,Old-Time / Historic / Rock / Instrumental,False,False,0.0005,0.0,False,,,0.531
+Blind Lemon Jefferson - Easy Rider Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Old-Time / Historic,其他,0.5730187296867371,Old-Time / Historic / Rock / Experimental,False,False,0.0002,0.0,False,,,0.531
+Blind Lemon Jefferson - Easy Rider Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.2277470524619765,Folk / International / Rock,False,False,0.0513,0.0,False,,,0.531
+Blind Lemon Jefferson - Easy Rider Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.2502061861135242,Folk / Experimental / Instrumental,False,False,0.0185,0.0,False,,,0.531
+Blind Willie Johnson - Dark Was the Night.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,classical,classical,0.7133648991584778,classical / jazz / pop,False,False,0.0005,0.0,False,,,0.552
+Blind Willie Johnson - Dark Was the Night.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.5710661275076687,classical / blues / jazz,False,True,0.0051,0.0,False,,,0.552
+Blind Willie Johnson - Dark Was the Night.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.5359998419496442,classical / blues / rock,False,True,0.0267,0.0,False,,,0.552
+Blind Willie Johnson - Dark Was the Night.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4161364138126373,Folk / Experimental / Classical,False,False,0.0005,0.0,False,,,0.552
+Blind Willie Johnson - Dark Was the Night.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Experimental,其他,0.3029806315898895,Experimental / Classical / Folk,False,False,0.0002,0.0,False,,,0.552
+Blind Willie Johnson - Dark Was the Night.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.5769281058326856,Folk / Experimental / Instrumental,False,False,0.0519,0.0,False,,,0.552
+Blind Willie Johnson - Dark Was the Night.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.7976989255658666,Folk / Experimental / Instrumental,False,False,0.0156,0.0,False,,,0.552
+Blind Willie McTell - Statesboro Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.3904871940612793,jazz / country / blues,False,True,0.0005,0.0,False,,,0.524
+Blind Willie McTell - Statesboro Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.2942980571006414,jazz / blues / country,False,True,0.0051,0.0,False,,,0.524
+Blind Willie McTell - Statesboro Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8660566082418905,blues / jazz / country,True,True,0.0238,0.0,False,,,0.524
+Blind Willie McTell - Statesboro Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6318296194076538,Folk / International / Rock,False,False,0.0005,0.0,False,,,0.524
+Blind Willie McTell - Statesboro Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4032244086265564,Folk / Classical / International,False,False,0.0002,0.0,False,,,0.524
+Blind Willie McTell - Statesboro Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4695561775105862,Folk / International / Experimental,False,False,0.0503,0.0,False,,,0.524
+Blind Willie McTell - Statesboro Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.6639051408588406,Folk / Pop / Experimental,False,False,0.0182,0.0,False,,,0.524
+Blues Company - Silent Nite.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.4712438583374023,country / rock / blues,False,True,0.0005,0.0,False,,,0.536
+Blues Company - Silent Nite.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.3365293835181064,rock / blues / reggae,False,True,0.005,0.0,False,,,0.536
+Blues Company - Silent Nite.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.658124011359896,blues / rock / country,True,True,0.0219,0.0,False,,,0.536
+Blues Company - Silent Nite.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.4848457872867584,Rock / Pop / Folk,False,False,0.0005,0.0,False,,,0.536
+Blues Company - Silent Nite.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.5599012970924377,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.536
+Blues Company - Silent Nite.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.4255758416531128,Rock / Pop / Experimental,False,False,0.0516,0.0,False,,,0.536
+Blues Company - Silent Nite.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2575924286129652,Pop / Instrumental / Folk,False,False,0.0158,0.0,False,,,0.536
+Blues Delight - Slightly Hung Over.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.6015200614929199,country / pop / jazz,False,False,0.0004,0.0,False,,,0.524
+Blues Delight - Slightly Hung Over.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.3311485075749526,jazz / blues / country,False,True,0.0052,0.0,False,,,0.524
+Blues Delight - Slightly Hung Over.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5569166544751614,blues / country / reggae,True,True,0.0251,0.0,False,,,0.524
+Blues Delight - Slightly Hung Over.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3067178130149841,Pop / Folk / Instrumental,False,False,0.0005,0.0,False,,,0.524
+Blues Delight - Slightly Hung Over.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2546848654747009,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.524
+Blues Delight - Slightly Hung Over.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.2920313069241452,Folk / Instrumental / International,False,False,0.0512,0.0,False,,,0.524
+Blues Delight - Slightly Hung Over.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3346897449866805,Folk / Instrumental / Electronic,False,False,0.0165,0.0,False,,,0.524
+Bo Diddley - Bring it to Jerome.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.4328567087650299,reggae / country / classical,False,False,0.0005,0.0,False,,,0.546
+Bo Diddley - Bring it to Jerome.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3590969451231781,blues / reggae / disco,True,True,0.005,0.0,False,,,0.546
+Bo Diddley - Bring it to Jerome.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4464187748652234,country / blues / disco,False,True,0.0252,0.0,False,,,0.546
+Bo Diddley - Bring it to Jerome.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Country,country,0.4775659143924713,Country / International / Jazz,False,False,0.0005,0.0,False,,,0.546
+Bo Diddley - Bring it to Jerome.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,International,其他,0.3960576355457306,International / Country / Pop,False,False,0.0002,0.0,False,,,0.546
+Bo Diddley - Bring it to Jerome.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.5735218966146267,Pop / Rock / International,False,False,0.0522,0.0,False,,,0.546
+Bo Diddley - Bring it to Jerome.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.5281568088791732,Pop / International / Rock,False,False,0.0163,0.0,False,,,0.546
+Boo Boo Davis & ElectroBluesSociety - Back Door Man.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.3110215961933136,blues / reggae / rock,True,True,0.0004,0.0,False,,,0.532
+Boo Boo Davis & ElectroBluesSociety - Back Door Man.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.6167256618040852,blues / jazz / reggae,True,True,0.005,0.0,False,,,0.532
+Boo Boo Davis & ElectroBluesSociety - Back Door Man.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.9864729227675412,blues / reggae / hiphop,True,True,0.0207,0.0,False,,,0.532
+Boo Boo Davis & ElectroBluesSociety - Back Door Man.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3124701976776123,Folk / Instrumental / Experimental,False,False,0.0005,0.0,False,,,0.532
+Boo Boo Davis & ElectroBluesSociety - Back Door Man.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Instrumental,其他,0.2639908492565155,Instrumental / Electronic / Rock,False,False,0.0002,0.0,False,,,0.532
+Boo Boo Davis & ElectroBluesSociety - Back Door Man.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.3341891721590737,Instrumental / Experimental / Folk,False,False,0.0521,0.0,False,,,0.532
+Boo Boo Davis & ElectroBluesSociety - Back Door Man.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.3701605082007019,Instrumental / Pop / Folk,False,False,0.0189,0.0,False,,,0.532
+Boo Boo Davis - Chocolate.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5872055292129517,rock / blues / reggae,False,True,0.0005,0.0,False,,,0.548
+Boo Boo Davis - Chocolate.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.45997434760295,reggae / blues / rock,False,True,0.0049,0.0,False,,,0.548
+Boo Boo Davis - Chocolate.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.4487929087972239,reggae / blues / rock,False,True,0.022,0.0,False,,,0.548
+Boo Boo Davis - Chocolate.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.3526585698127746,Rock / Instrumental / Pop,False,False,0.0005,0.0,False,,,0.548
+Boo Boo Davis - Chocolate.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.5590559840202332,Rock / Pop / Folk,False,False,0.0002,0.0,False,,,0.548
+Boo Boo Davis - Chocolate.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.2800617227148091,Instrumental / Rock / Hip-Hop,False,False,0.052,0.0,False,,,0.548
+Boo Boo Davis - Chocolate.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.284520787276888,Rock / Pop / Folk,False,False,0.0198,0.0,False,,,0.548
+Buddy Guy & Eric Clapton - Everytime I Sing the Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.3319006264209747,rock / country / jazz,False,False,0.0005,0.0,False,,,0.54
+Buddy Guy & Eric Clapton - Everytime I Sing the Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.329686090695844,reggae / blues / jazz,False,True,0.005,0.0,False,,,0.54
+Buddy Guy & Eric Clapton - Everytime I Sing the Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4864297587130299,blues / reggae / country,True,True,0.0211,0.0,False,,,0.54
+Buddy Guy & Eric Clapton - Everytime I Sing the Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.2642107903957367,Folk / Rock / Pop,False,False,0.0005,0.0,False,,,0.54
+Buddy Guy & Eric Clapton - Everytime I Sing the Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4306885600090027,Rock / Hip-Hop / Pop,False,False,0.0002,0.0,False,,,0.54
+Buddy Guy & Eric Clapton - Everytime I Sing the Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3245311041695548,Pop / International / Electronic,False,False,0.0518,0.0,False,,,0.54
+Buddy Guy & Eric Clapton - Everytime I Sing the Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.336265341936207,Pop / International / Rock,False,False,0.016,0.0,False,,,0.54
+Buddy Guy - What Kind Of Woman Is This_.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.6158450245857239,rock / pop / blues,False,True,0.0005,0.0,False,,,0.531
+Buddy Guy - What Kind Of Woman Is This_.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.5234503113248065,blues / reggae / hiphop,True,True,0.005,0.0,False,,,0.531
+Buddy Guy - What Kind Of Woman Is This_.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5718550581637429,blues / hiphop / reggae,True,True,0.0199,0.0,False,,,0.531
+Buddy Guy - What Kind Of Woman Is This_.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.5083398818969727,Hip-Hop / Pop / Folk,False,False,0.0005,0.0,False,,,0.531
+Buddy Guy - What Kind Of Woman Is This_.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3306555151939392,Hip-Hop / Rock / Electronic,False,False,0.0002,0.0,False,,,0.531
+Buddy Guy - What Kind Of Woman Is This_.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.2909715348848251,Hip-Hop / Folk / International,False,False,0.0507,0.0,False,,,0.531
+Buddy Guy - What Kind Of Woman Is This_.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.3165321182037287,Hip-Hop / Pop / Folk,False,False,0.02,0.0,False,,,0.531
+Bukka White - Parchman Farm Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.4599470198154449,country / rock / disco,False,False,0.0004,0.0,False,,,0.547
+Bukka White - Parchman Farm Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.5366230822359125,blues / country / jazz,True,True,0.005,0.0,False,,,0.547
+Bukka White - Parchman Farm Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6663991445091719,country / blues / rock,False,True,0.0208,0.0,False,,,0.547
+Bukka White - Parchman Farm Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.6464501619338989,Folk / International / Pop,False,False,0.0005,0.0,False,,,0.547
+Bukka White - Parchman Farm Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4789413511753082,Folk / Rock / Pop,False,False,0.0002,0.0,False,,,0.547
+Bukka White - Parchman Farm Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4674997479979501,Folk / Pop / International,False,False,0.0523,0.0,False,,,0.547
+Bukka White - Parchman Farm Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3272540909518607,International / Folk / Experimental,False,False,0.0184,0.0,False,,,0.547
+Byther Smith - The Man Wants Me Dead.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.4600839614868164,blues / rock / country,True,True,0.0005,0.0,False,,,0.594
+Byther Smith - The Man Wants Me Dead.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.6542468603255744,blues / jazz / country,True,True,0.0051,0.0,False,,,0.594
+Byther Smith - The Man Wants Me Dead.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.997221923263961,blues / country / reggae,True,True,0.0245,0.0,False,,,0.594
+Byther Smith - The Man Wants Me Dead.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Instrumental,其他,0.2528466284275055,Instrumental / Blues / Hip-Hop,False,True,0.0005,0.0,False,,,0.594
+Byther Smith - The Man Wants Me Dead.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3456375896930694,Rock / Blues / Instrumental,False,True,0.0002,0.0,False,,,0.594
+Byther Smith - The Man Wants Me Dead.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.4225691861243403,Experimental / Instrumental / Pop,False,False,0.0664,0.0,False,,,0.594
+Byther Smith - The Man Wants Me Dead.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.3622691393014817,Instrumental / Experimental / International,False,False,0.0261,0.0,False,,,0.594
+Canned Heat - Same Old Games.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.6124016046524048,reggae / rock / pop,False,False,0.0005,0.0,False,,,0.65
+Canned Heat - Same Old Games.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3660843823859868,reggae / rock / disco,False,False,0.0052,0.0,False,,,0.65
+Canned Heat - Same Old Games.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.3025542485703545,blues / disco / reggae,True,True,0.0262,0.0,False,,,0.65
+Canned Heat - Same Old Games.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2828405499458313,Pop / Folk / International,False,False,0.0005,0.0,False,,,0.65
+Canned Heat - Same Old Games.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2185626327991485,Folk / International / Rock,False,False,0.0002,0.0,False,,,0.65
+Canned Heat - Same Old Games.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3011207003268455,International / Pop / Experimental,False,False,0.0518,0.0,False,,,0.65
+Canned Heat - Same Old Games.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4115338268750223,Pop / International / Experimental,False,False,0.0207,0.0,False,,,0.65
+Champion Jack Dupree - Give Me Flowers While I'm Living.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.335276186466217,rock / reggae / pop,False,False,0.0005,0.0,False,,,0.559
+Champion Jack Dupree - Give Me Flowers While I'm Living.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3558676576806044,blues / country / reggae,True,True,0.0052,0.0,False,,,0.559
+Champion Jack Dupree - Give Me Flowers While I'm Living.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4968321697688782,blues / country / reggae,True,True,0.0274,0.0,False,,,0.559
+Champion Jack Dupree - Give Me Flowers While I'm Living.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.1572459042072296,Folk / Experimental / Jazz,False,False,0.0005,0.0,False,,,0.559
+Champion Jack Dupree - Give Me Flowers While I'm Living.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Jazz,jazz,0.1747884452342987,Jazz / Electronic / Folk,False,False,0.0002,0.0,False,,,0.559
+Champion Jack Dupree - Give Me Flowers While I'm Living.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.2868293254801301,Folk / Pop / International,False,False,0.0516,0.0,False,,,0.559
+Champion Jack Dupree - Give Me Flowers While I'm Living.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.2478155977025412,Folk / International / Pop,False,False,0.0162,0.0,False,,,0.559
+Charles Brown - Santa's Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.8638051152229309,jazz / classical / blues,False,True,0.0005,0.0,False,,,0.546
+Charles Brown - Santa's Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.4575840047554672,jazz / classical / country,False,False,0.005,0.0,False,,,0.546
+Charles Brown - Santa's Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,jazz,jazz,0.5393992839880805,jazz / classical / reggae,False,False,0.0211,0.0,False,,,0.546
+Charles Brown - Santa's Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Jazz,jazz,0.7687815427780151,Jazz / Folk / Blues,False,True,0.0005,0.0,False,,,0.546
+Charles Brown - Santa's Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Jazz,jazz,0.6200221180915833,Jazz / Classical / Country,False,False,0.0002,0.0,False,,,0.546
+Charles Brown - Santa's Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3640222106682856,International / Experimental / Pop,False,False,0.0517,0.0,False,,,0.546
+Charles Brown - Santa's Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3563956604859782,International / Pop / Instrumental,False,False,0.0166,0.0,False,,,0.546
+Chris Thomas King - Why Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7842961549758911,pop / rock / disco,False,False,0.0004,0.0,False,,,0.544
+Chris Thomas King - Why Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3625109698651111,pop / hiphop / country,False,False,0.005,0.0,False,,,0.544
+Chris Thomas King - Why Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4277711320676636,blues / hiphop / country,True,True,0.0202,0.0,False,,,0.544
+Chris Thomas King - Why Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.255036860704422,Hip-Hop / Instrumental / Pop,False,False,0.0006,0.0,False,,,0.544
+Chris Thomas King - Why Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.3623291552066803,Hip-Hop / Electronic / Instrumental,False,False,0.0002,0.0,False,,,0.544
+Chris Thomas King - Why Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2250289328018705,Pop / Experimental / Instrumental,False,False,0.0525,0.0,False,,,0.544
+Chris Thomas King - Why Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Electronic,其他,0.2862165678423755,Electronic / Pop / Folk,False,False,0.021,0.0,False,,,0.544
+Chuck Berry - Johnny B. Goode.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.4844341278076172,jazz / rock / reggae,False,False,0.0005,0.0,False,,,0.564
+Chuck Berry - Johnny B. Goode.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.3305579911414908,jazz / disco / classical,False,False,0.0051,0.0,False,,,0.564
+Chuck Berry - Johnny B. Goode.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4665888258183566,blues / disco / jazz,True,True,0.0275,0.0,False,,,0.564
+Chuck Berry - Johnny B. Goode.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Country,country,0.3198707997798919,Country / Rock / International,False,False,0.0005,0.0,False,,,0.564
+Chuck Berry - Johnny B. Goode.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2517509758472442,Rock / International / Old-Time / Historic,False,False,0.0002,0.0,False,,,0.564
+Chuck Berry - Johnny B. Goode.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.2825720352537503,International / Experimental / Rock,False,False,0.052,0.0,False,,,0.564
+Chuck Berry - Johnny B. Goode.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2605484380273636,International / Rock / Pop,False,False,0.0175,0.0,False,,,0.564
+D Man & Manuel Grimaldi - Ain't Enough Whiskey (feat. Manuel Grimaldi).mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5722912549972534,pop / reggae / disco,False,False,0.0004,0.0,False,,,0.55
+D Man & Manuel Grimaldi - Ain't Enough Whiskey (feat. Manuel Grimaldi).mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3994920039532151,country / pop / blues,False,True,0.005,0.0,False,,,0.55
+D Man & Manuel Grimaldi - Ain't Enough Whiskey (feat. Manuel Grimaldi).mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4735285522830866,country / blues / reggae,False,True,0.0247,0.0,False,,,0.55
+D Man & Manuel Grimaldi - Ain't Enough Whiskey (feat. Manuel Grimaldi).mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.6200990676879883,Rock / Pop / Soul-RnB,False,False,0.0005,0.0,False,,,0.55
+D Man & Manuel Grimaldi - Ain't Enough Whiskey (feat. Manuel Grimaldi).mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3932792544364929,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.55
+D Man & Manuel Grimaldi - Ain't Enough Whiskey (feat. Manuel Grimaldi).mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3894376717054764,Pop / Folk / International,False,False,0.0513,0.0,False,,,0.55
+D Man & Manuel Grimaldi - Ain't Enough Whiskey (feat. Manuel Grimaldi).mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3064524364085125,Pop / International / Folk,False,False,0.0185,0.0,False,,,0.55
+Danny Bryant's RedEyeBand & Walter Trout - Days Like This.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.2777867615222931,reggae / pop / rock,False,False,0.0005,0.0,False,,,0.553
+Danny Bryant's RedEyeBand & Walter Trout - Days Like This.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.4475688851683856,blues / jazz / reggae,True,True,0.0056,0.0,False,,,0.553
+Danny Bryant's RedEyeBand & Walter Trout - Days Like This.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.7779169424940579,blues / jazz / rock,True,True,0.0259,0.0,False,,,0.553
+Danny Bryant's RedEyeBand & Walter Trout - Days Like This.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3199206888675689,Pop / Rock / Hip-Hop,False,False,0.0005,0.0,False,,,0.553
+Danny Bryant's RedEyeBand & Walter Trout - Days Like This.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4909737706184387,Rock / Hip-Hop / Pop,False,False,0.0002,0.0,False,,,0.553
+Danny Bryant's RedEyeBand & Walter Trout - Days Like This.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2575892224325131,Pop / Rock / International,False,False,0.051,0.0,False,,,0.553
+Danny Bryant's RedEyeBand & Walter Trout - Days Like This.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2987645735854226,Pop / International / Folk,False,False,0.0165,0.0,False,,,0.553
+Dave Van Ronk - Bad Dream Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.4332297444343567,jazz / country / rock,False,False,0.0005,0.0,False,,,0.558
+Dave Van Ronk - Bad Dream Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.5111180687437032,classical / blues / jazz,False,True,0.0051,0.0,False,,,0.558
+Dave Van Ronk - Bad Dream Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8947148992151119,blues / jazz / country,True,True,0.0232,0.0,False,,,0.558
+Dave Van Ronk - Bad Dream Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.9060481786727904,Folk / Instrumental / International,False,False,0.0005,0.0,False,,,0.558
+Dave Van Ronk - Bad Dream Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.767109215259552,Folk / Instrumental / Rock,False,False,0.0002,0.0,False,,,0.558
+Dave Van Ronk - Bad Dream Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.506084856624754,Folk / Instrumental / Experimental,False,False,0.0542,0.0,False,,,0.558
+Dave Van Ronk - Bad Dream Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.7214024598594091,Folk / Instrumental / Pop,False,False,0.0181,0.0,False,,,0.558
+David Paul Shaw - Can't Let Go.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5021324157714844,country / jazz / rock,False,False,0.0005,0.0,False,,,0.554
+David Paul Shaw - Can't Let Go.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3242407819799583,reggae / jazz / blues,False,True,0.005,0.0,False,,,0.554
+David Paul Shaw - Can't Let Go.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8023007480229374,blues / hiphop / jazz,True,True,0.0239,0.0,False,,,0.554
+David Paul Shaw - Can't Let Go.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.3510316610336303,International / Pop / Rock,False,False,0.0005,0.0,False,,,0.554
+David Paul Shaw - Can't Let Go.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4237416386604309,Rock / Soul-RnB / Jazz,False,False,0.0002,0.0,False,,,0.554
+David Paul Shaw - Can't Let Go.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3718305173387596,Pop / International / Hip-Hop,False,False,0.0524,0.0,False,,,0.554
+David Paul Shaw - Can't Let Go.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3193858863203735,Pop / International / Electronic,False,False,0.0184,0.0,False,,,0.554
+DEREK DAVIS - Back in My Arms.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.6643767952919006,pop / rock / jazz,False,False,0.0005,0.0,False,,,0.549
+DEREK DAVIS - Back in My Arms.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3141698223432781,reggae / disco / rock,False,False,0.0051,0.0,False,,,0.549
+DEREK DAVIS - Back in My Arms.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.6305040735534531,disco / blues / metal,False,True,0.0207,0.0,False,,,0.549
+DEREK DAVIS - Back in My Arms.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4663854241371155,Pop / Rock / Folk,False,False,0.0005,0.0,False,,,0.549
+DEREK DAVIS - Back in My Arms.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.5578716993331909,Rock / Pop / Folk,False,False,0.0002,0.0,False,,,0.549
+DEREK DAVIS - Back in My Arms.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3699474838306539,Pop / International / Electronic,False,False,0.0506,0.0,False,,,0.549
+DEREK DAVIS - Back in My Arms.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2755141846898193,International / Pop / Electronic,False,False,0.0162,0.0,False,,,0.549
+Detroit Blues Band - Tears From My Eyes.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.5424940586090088,jazz / pop / rock,False,False,0.0004,0.0,False,,,0.547
+Detroit Blues Band - Tears From My Eyes.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.4517074576822866,jazz / classical / country,False,False,0.0051,0.0,False,,,0.547
+Detroit Blues Band - Tears From My Eyes.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.7096673568515957,country / jazz / blues,False,True,0.0232,0.0,False,,,0.547
+Detroit Blues Band - Tears From My Eyes.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Jazz,jazz,0.2839690446853637,Jazz / Folk / Rock,False,False,0.0005,0.0,False,,,0.547
+Detroit Blues Band - Tears From My Eyes.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Jazz,jazz,0.1863319873809814,Jazz / Rock / International,False,False,0.0002,0.0,False,,,0.547
+Detroit Blues Band - Tears From My Eyes.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3784240882854884,Folk / International / Pop,False,False,0.0521,0.0,False,,,0.547
+Detroit Blues Band - Tears From My Eyes.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2840777106163976,International / Pop / Folk,False,False,0.0187,0.0,False,,,0.547
+Dr. Wu' - Storm Watch Warning.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.5033794641494751,pop / country / rock,False,False,0.0005,0.0,False,,,0.553
+Dr. Wu' - Storm Watch Warning.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,pop,pop,0.3077446544889577,pop / reggae / country,False,False,0.0051,0.0,False,,,0.553
+Dr. Wu' - Storm Watch Warning.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.3908153093139448,blues / pop / country,True,True,0.0274,0.0,False,,,0.553
+Dr. Wu' - Storm Watch Warning.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.4807471334934234,Pop / Rock / Folk,False,False,0.0005,0.0,False,,,0.553
+Dr. Wu' - Storm Watch Warning.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3543362617492676,Rock / Pop / Electronic,False,False,0.0002,0.0,False,,,0.553
+Dr. Wu' - Storm Watch Warning.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4950704980686959,Pop / International / Rock,False,False,0.0515,0.0,False,,,0.553
+Dr. Wu' - Storm Watch Warning.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4443404403999096,Pop / International / Folk,False,False,0.0166,0.0,False,,,0.553
+Eb Davis Blues Band - What You Gonna Do.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.4112202227115631,jazz / blues / classical,False,True,0.0005,0.0,False,,,0.542
+Eb Davis Blues Band - What You Gonna Do.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.5253177782132212,jazz / classical / blues,False,True,0.0052,0.0,False,,,0.542
+Eb Davis Blues Band - What You Gonna Do.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.8503333209624625,classical / jazz / reggae,False,False,0.0226,0.0,False,,,0.542
+Eb Davis Blues Band - What You Gonna Do.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3726600110530853,Folk / Experimental / Rock,False,False,0.0005,0.0,False,,,0.542
+Eb Davis Blues Band - What You Gonna Do.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Experimental,其他,0.3149927258491516,Experimental / Folk / Rock,False,False,0.0002,0.0,False,,,0.542
+Eb Davis Blues Band - What You Gonna Do.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3678055700023255,International / Experimental / Folk,False,False,0.0512,0.0,False,,,0.542
+Eb Davis Blues Band - What You Gonna Do.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3282952463696281,Folk / International / Experimental,False,False,0.0166,0.0,False,,,0.542
+Elmore James - Dust My Broom.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.3910868167877197,rock / disco / classical,False,False,0.0004,0.0,False,,,0.545
+Elmore James - Dust My Broom.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.3164297878868269,metal / rock / blues,False,True,0.005,0.0,False,,,0.545
+Elmore James - Dust My Broom.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.527983824368073,blues / rock / metal,True,True,0.0209,0.0,False,,,0.545
+Elmore James - Dust My Broom.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.6228315830230713,Rock / International / Pop,False,False,0.0005,0.0,False,,,0.545
+Elmore James - Dust My Broom.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.7176604866981506,Rock / International / Experimental,False,False,0.0002,0.0,False,,,0.545
+Elmore James - Dust My Broom.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.6205660877494875,Rock / Pop / Instrumental,False,False,0.0522,0.0,False,,,0.545
+Elmore James - Dust My Broom.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.6856977644939082,Rock / Pop / Instrumental,False,False,0.0194,0.0,False,,,0.545
+Eric Clapton & B.B. King - Riding With the King.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.7834991812705994,rock / country / disco,False,False,0.0005,0.0,False,,,0.526
+Eric Clapton & B.B. King - Riding With the King.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.2978090356709966,rock / classical / reggae,False,False,0.005,0.0,False,,,0.526
+Eric Clapton & B.B. King - Riding With the King.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,rock,rock,0.3338220530367287,rock / blues / disco,False,True,0.0203,0.0,False,,,0.526
+Eric Clapton & B.B. King - Riding With the King.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.3975938558578491,Rock / Pop / Folk,False,False,0.0005,0.0,False,,,0.526
+Eric Clapton & B.B. King - Riding With the King.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.5951229333877563,Rock / Pop / Country,False,False,0.0002,0.0,False,,,0.526
+Eric Clapton & B.B. King - Riding With the King.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2674726522044255,Pop / Rock / International,False,False,0.0522,0.0,False,,,0.526
+Eric Clapton & B.B. King - Riding With the King.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2836965426149392,Pop / International / Rock,False,False,0.0165,0.0,False,,,0.526
+Eric Clapton - One Track Mind.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4314447045326233,pop / jazz / reggae,False,False,0.0005,0.0,False,,,0.53
+Eric Clapton - One Track Mind.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4336328011122952,reggae / pop / hiphop,False,False,0.0051,0.0,False,,,0.53
+Eric Clapton - One Track Mind.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.6208779657317693,hiphop / blues / pop,False,True,0.0232,0.0,False,,,0.53
+Eric Clapton - One Track Mind.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Soul-RnB,其他,0.2927678525447845,Soul-RnB / Pop / Folk,False,False,0.0005,0.0,False,,,0.53
+Eric Clapton - One Track Mind.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4214336276054382,Rock / Soul-RnB / Pop,False,False,0.0002,0.0,False,,,0.53
+Eric Clapton - One Track Mind.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.516683852926711,Pop / Electronic / International,False,False,0.0518,0.0,False,,,0.53
+Eric Clapton - One Track Mind.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3700833469909466,Pop / Electronic / Hip-Hop,False,False,0.0167,0.0,False,,,0.53
+Floyd Dixon - Oh Baby.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.5707130432128906,reggae / country / jazz,False,False,0.0005,0.0,False,,,0.545
+Floyd Dixon - Oh Baby.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.532916059774675,blues / country / jazz,True,True,0.0051,0.0,False,,,0.545
+Floyd Dixon - Oh Baby.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4710422797099768,country / blues / hiphop,False,True,0.0221,0.0,False,,,0.545
+Floyd Dixon - Oh Baby.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4572806358337402,Folk / Pop / Country,False,False,0.0005,0.0,False,,,0.545
+Floyd Dixon - Oh Baby.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3285867571830749,Folk / Rock / Jazz,False,False,0.0002,0.0,False,,,0.545
+Floyd Dixon - Oh Baby.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.2987515130993025,Rock / International / Experimental,False,False,0.0527,0.0,False,,,0.545
+Floyd Dixon - Oh Baby.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2730055124899813,International / Pop / Rock,False,False,0.0172,0.0,False,,,0.545
+Frankie Rose Duffy Group - Can't Run Anymore.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.7112655639648438,pop / disco / rock,False,False,0.0005,0.0,False,,,0.539
+Frankie Rose Duffy Group - Can't Run Anymore.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.2939298420634634,country / rock / pop,False,False,0.0052,0.0,False,,,0.539
+Frankie Rose Duffy Group - Can't Run Anymore.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5309605672061828,blues / country / pop,True,True,0.0226,0.0,False,,,0.539
+Frankie Rose Duffy Group - Can't Run Anymore.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.3490996658802032,Rock / Pop / Folk,False,False,0.0005,0.0,False,,,0.539
+Frankie Rose Duffy Group - Can't Run Anymore.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4434561729431152,Rock / Pop / Folk,False,False,0.0002,0.0,False,,,0.539
+Frankie Rose Duffy Group - Can't Run Anymore.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.2957471180727113,Rock / International / Pop,False,False,0.0532,0.0,False,,,0.539
+Frankie Rose Duffy Group - Can't Run Anymore.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3083738735587519,Pop / International / Folk,False,False,0.0165,0.0,False,,,0.539
+Freddie King - Ain't No Big Deal On You.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.3357636630535126,reggae / country / disco,False,False,0.0005,0.0,False,,,0.571
+Freddie King - Ain't No Big Deal On You.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,disco,其他,0.4527461786369511,disco / reggae / country,False,False,0.0051,0.0,False,,,0.571
+Freddie King - Ain't No Big Deal On You.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4015987916101812,blues / disco / country,True,True,0.0232,0.0,False,,,0.571
+Freddie King - Ain't No Big Deal On You.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Soul-RnB,其他,0.3750742971897125,Soul-RnB / Country / Pop,False,False,0.0006,0.0,False,,,0.571
+Freddie King - Ain't No Big Deal On You.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3152118325233459,Rock / Country / International,False,False,0.0002,0.0,False,,,0.571
+Freddie King - Ain't No Big Deal On You.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.4296138235380257,International / Pop / Folk,False,False,0.0538,0.0,False,,,0.571
+Freddie King - Ain't No Big Deal On You.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.4019284328889481,International / Pop / Hip-Hop,False,False,0.0224,0.0,False,,,0.571
+Fruteland Jackson - Two Steps to Hell.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.3953957855701446,reggae / blues / jazz,False,True,0.0005,0.0,False,,,0.541
+Fruteland Jackson - Two Steps to Hell.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.287240266931637,country / rock / reggae,False,False,0.0057,0.0,False,,,0.541
+Fruteland Jackson - Two Steps to Hell.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4940981678181305,blues / country / hiphop,True,True,0.0233,0.0,False,,,0.541
+Fruteland Jackson - Two Steps to Hell.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3859041929244995,Folk / Blues / Jazz,False,True,0.0005,0.0,False,,,0.541
+Fruteland Jackson - Two Steps to Hell.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2392124384641647,Folk / Country / International,False,False,0.0002,0.0,False,,,0.541
+Fruteland Jackson - Two Steps to Hell.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4767193050142849,Folk / Pop / International,False,False,0.0523,0.0,False,,,0.541
+Fruteland Jackson - Two Steps to Hell.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5473072868533275,Folk / Pop / International,False,False,0.0164,0.0,False,,,0.541
+Gary Moore - Enough of the Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.3301363885402679,rock / classical / reggae,False,False,0.0005,0.0,False,,,0.547
+Gary Moore - Enough of the Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3907229058425091,reggae / classical / country,False,False,0.0051,0.0,False,,,0.547
+Gary Moore - Enough of the Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.4995472096867114,classical / reggae / rock,False,False,0.0213,0.0,False,,,0.547
+Gary Moore - Enough of the Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Experimental,其他,0.626270055770874,Experimental / Folk / International,False,False,0.0006,0.0,False,,,0.547
+Gary Moore - Enough of the Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Experimental,其他,0.2247084826231002,Experimental / Folk / International,False,False,0.0002,0.0,False,,,0.547
+Gary Moore - Enough of the Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.4205881035044806,International / Pop / Experimental,False,False,0.0527,0.0,False,,,0.547
+Gary Moore - Enough of the Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3328076093665041,Pop / International / Experimental,False,False,0.0166,0.0,False,,,0.547
+Guitar Slim - The Things That I Used to Do.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.7460418939590454,jazz / country / rock,False,False,0.0004,0.0,False,,,0.533
+Guitar Slim - The Things That I Used to Do.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,disco,其他,0.3689855687782119,disco / jazz / rock,False,False,0.005,0.0,False,,,0.533
+Guitar Slim - The Things That I Used to Do.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.3905685039754337,disco / jazz / country,False,False,0.0277,0.0,False,,,0.533
+Guitar Slim - The Things That I Used to Do.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.250869870185852,Pop / Rock / Experimental,False,False,0.0005,0.0,False,,,0.533
+Guitar Slim - The Things That I Used to Do.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2722108960151672,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.533
+Guitar Slim - The Things That I Used to Do.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.486517174481608,International / Experimental / Pop,False,False,0.052,0.0,False,,,0.533
+Guitar Slim - The Things That I Used to Do.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.4815211576344964,International / Pop / Instrumental,False,False,0.0164,0.0,False,,,0.533
+"Hound Dog Taylor,The Houserockers - Give Me Back My Wig.mp3",blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.8244088888168335,rock / blues / country,False,True,0.0004,0.0,False,,,0.551
+"Hound Dog Taylor,The Houserockers - Give Me Back My Wig.mp3",blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.4408803569170075,rock / metal / disco,False,False,0.005,0.0,False,,,0.551
+"Hound Dog Taylor,The Houserockers - Give Me Back My Wig.mp3",blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.4211535468806135,metal / rock / disco,False,False,0.0219,0.0,False,,,0.551
+"Hound Dog Taylor,The Houserockers - Give Me Back My Wig.mp3",blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.6672111749649048,Rock / Pop / Folk,False,False,0.0005,0.0,False,,,0.551
+"Hound Dog Taylor,The Houserockers - Give Me Back My Wig.mp3",blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.8821427226066589,Rock / Experimental / Pop,False,False,0.0002,0.0,False,,,0.551
+"Hound Dog Taylor,The Houserockers - Give Me Back My Wig.mp3",blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.6790759628991393,Rock / International / Pop,False,False,0.0528,0.0,False,,,0.551
+"Hound Dog Taylor,The Houserockers - Give Me Back My Wig.mp3",blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.6245867429303935,Rock / International / Experimental,False,False,0.0197,0.0,False,,,0.551
+Hubert Sumlin - A Soul That's Been Abused.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.3307388722896576,pop / reggae / jazz,False,False,0.0005,0.0,False,,,0.546
+Hubert Sumlin - A Soul That's Been Abused.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.2828754895932994,reggae / jazz / classical,False,False,0.0051,0.0,False,,,0.546
+Hubert Sumlin - A Soul That's Been Abused.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5025161322387214,blues / reggae / country,True,True,0.0209,0.0,False,,,0.546
+Hubert Sumlin - A Soul That's Been Abused.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3229311108589172,Pop / International / Hip-Hop,False,False,0.0005,0.0,False,,,0.546
+Hubert Sumlin - A Soul That's Been Abused.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.2743380963802337,Hip-Hop / Electronic / Pop,False,False,0.0002,0.0,False,,,0.546
+Hubert Sumlin - A Soul That's Been Abused.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.1769380462611854,Experimental / Instrumental / Rock,False,False,0.0513,0.0,False,,,0.546
+Hubert Sumlin - A Soul That's Been Abused.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.2370045263490154,Instrumental / Experimental / Pop,False,False,0.0166,0.0,False,,,0.546
+Hughes Taylor - Shook My World.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.4503742158412933,pop / country / rock,False,False,0.0004,0.0,False,,,0.538
+Hughes Taylor - Shook My World.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.636366855081022,blues / reggae / pop,True,True,0.005,0.0,False,,,0.538
+Hughes Taylor - Shook My World.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8995825275000027,blues / reggae / disco,True,True,0.0202,0.0,False,,,0.538
+Hughes Taylor - Shook My World.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.3976306617259979,Rock / Pop / Folk,False,False,0.0005,0.0,False,,,0.538
+Hughes Taylor - Shook My World.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4273653924465179,Rock / Soul-RnB / Instrumental,False,False,0.0002,0.0,False,,,0.538
+Hughes Taylor - Shook My World.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4455707982762842,Folk / Instrumental / International,False,False,0.0525,0.0,False,,,0.538
+Hughes Taylor - Shook My World.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3147152296617881,Folk / Instrumental / Hip-Hop,False,False,0.0166,0.0,False,,,0.538
+Ike And Tina Turner - 3 O'Clock In The Morning Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.4506689012050628,blues / country / jazz,True,True,0.0005,0.0,False,,,0.548
+Ike And Tina Turner - 3 O'Clock In The Morning Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.3963284188547246,jazz / blues / rock,False,True,0.005,0.0,False,,,0.548
+Ike And Tina Turner - 3 O'Clock In The Morning Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.318395670156354,blues / jazz / reggae,True,True,0.0212,0.0,False,,,0.548
+Ike And Tina Turner - 3 O'Clock In The Morning Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Hip-Hop,hiphop,0.4273112714290619,Hip-Hop / Blues / Folk,False,True,0.0005,0.0,False,,,0.548
+Ike And Tina Turner - 3 O'Clock In The Morning Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Blues,blues,0.1360339373350143,Blues / Folk / Hip-Hop,True,True,0.0002,0.0,False,,,0.548
+Ike And Tina Turner - 3 O'Clock In The Morning Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3170910051384771,Folk / Rock / International,False,False,0.0517,0.0,False,,,0.548
+Ike And Tina Turner - 3 O'Clock In The Morning Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4551364702287777,Folk / Experimental / Pop,False,False,0.0202,0.0,False,,,0.548
+James Cotton - Everything Gonna Be Alright.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.2746279239654541,blues / rock / country,True,True,0.0005,0.0,False,,,0.542
+James Cotton - Everything Gonna Be Alright.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,disco,其他,0.2798172072984938,disco / blues / country,False,True,0.005,0.0,False,,,0.542
+James Cotton - Everything Gonna Be Alright.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.3411737481881959,country / blues / reggae,False,True,0.0254,0.0,False,,,0.542
+James Cotton - Everything Gonna Be Alright.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2927666902542114,Pop / Jazz / Rock,False,False,0.0005,0.0,False,,,0.542
+James Cotton - Everything Gonna Be Alright.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.6034401655197144,Rock / Pop / Jazz,False,False,0.0002,0.0,False,,,0.542
+James Cotton - Everything Gonna Be Alright.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.2421308932342378,Folk / Pop / Rock,False,False,0.052,0.0,False,,,0.542
+James Cotton - Everything Gonna Be Alright.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3696825590164276,Pop / Rock / International,False,False,0.0159,0.0,False,,,0.542
+Jimmy Liggins - Saturday Night Boogie Woogie.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.4283166825771332,blues / jazz / country,True,True,0.0004,0.0,False,,,0.537
+Jimmy Liggins - Saturday Night Boogie Woogie.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.6081564960921912,blues / rock / reggae,True,True,0.005,0.0,False,,,0.537
+Jimmy Liggins - Saturday Night Boogie Woogie.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8896068599853088,blues / reggae / country,True,True,0.0202,0.0,False,,,0.537
+Jimmy Liggins - Saturday Night Boogie Woogie.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.5449599623680115,International / Country / Experimental,False,False,0.0005,0.0,False,,,0.537
+Jimmy Liggins - Saturday Night Boogie Woogie.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Country,country,0.5079918503761292,Country / International / Rock,False,False,0.0002,0.0,False,,,0.537
+Jimmy Liggins - Saturday Night Boogie Woogie.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.5763113820857166,Experimental / International / Pop,False,False,0.0519,0.0,False,,,0.537
+Jimmy Liggins - Saturday Night Boogie Woogie.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3930232866923996,International / Experimental / Pop,False,False,0.0169,0.0,False,,,0.537
+Jimmy Reed - Baby What You Want Me to Do.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.7802408933639526,rock / country / reggae,False,False,0.0005,0.0,False,,,0.531
+Jimmy Reed - Baby What You Want Me to Do.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4452012021309774,country / blues / rock,False,True,0.005,0.0,False,,,0.531
+Jimmy Reed - Baby What You Want Me to Do.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.559809910900716,country / blues / rock,False,True,0.02,0.0,False,,,0.531
+Jimmy Reed - Baby What You Want Me to Do.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.7557069659233093,Folk / International / Rock,False,False,0.0005,0.0,False,,,0.531
+Jimmy Reed - Baby What You Want Me to Do.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4400442540645599,Rock / Folk / International,False,False,0.0002,0.0,False,,,0.531
+Jimmy Reed - Baby What You Want Me to Do.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.5622329783119119,Folk / Rock / International,False,False,0.0525,0.0,False,,,0.531
+Jimmy Reed - Baby What You Want Me to Do.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5025399737301844,Folk / Rock / Pop,False,False,0.0164,0.0,False,,,0.531
+Jimmy Reiter - I Shouldn't but I Do.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.862841010093689,rock / country / reggae,False,False,0.0005,0.0,False,,,0.549
+Jimmy Reiter - I Shouldn't but I Do.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3962101015639164,blues / reggae / rock,True,True,0.0051,0.0,False,,,0.549
+Jimmy Reiter - I Shouldn't but I Do.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8641050231869247,blues / hiphop / reggae,True,True,0.0199,0.0,False,,,0.549
+Jimmy Reiter - I Shouldn't but I Do.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Country,country,0.3017166256904602,Country / Rock / Pop,False,False,0.0005,0.0,False,,,0.549
+Jimmy Reiter - I Shouldn't but I Do.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4311978220939636,Rock / Country / Folk,False,False,0.0002,0.0,False,,,0.549
+Jimmy Reiter - I Shouldn't but I Do.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.4783710410539778,International / Pop / Rock,False,False,0.0536,0.0,False,,,0.549
+Jimmy Reiter - I Shouldn't but I Do.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3417306692846528,International / Pop / Rock,False,False,0.0165,0.0,False,,,0.549
+Jimmy Yancey - How Long Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,classical,classical,0.8287741541862488,classical / jazz / reggae,False,False,0.0004,0.0,False,,,0.543
+Jimmy Yancey - How Long Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.644516015441002,classical / jazz / blues,False,True,0.005,0.0,False,,,0.543
+Jimmy Yancey - How Long Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.5939243480325359,classical / blues / jazz,False,True,0.02,0.0,False,,,0.543
+Jimmy Yancey - How Long Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Classical,classical,0.5195174217224121,Classical / Old-Time / Historic / Jazz,False,False,0.0005,0.0,False,,,0.543
+Jimmy Yancey - How Long Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Classical,classical,0.357470691204071,Classical / Old-Time / Historic / Experimental,False,False,0.0002,0.0,False,,,0.543
+Jimmy Yancey - How Long Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.5984366279120318,Instrumental / Folk / Experimental,False,False,0.0524,0.0,False,,,0.543
+Jimmy Yancey - How Long Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.6799469596027871,Instrumental / Experimental / Folk,False,False,0.0164,0.0,False,,,0.543
+Joe Liggins - Pink Champagne.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.3946513533592224,country / jazz / rock,False,False,0.0004,0.0,False,,,0.538
+Joe Liggins - Pink Champagne.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3287218141115918,country / blues / rock,False,True,0.0051,0.0,False,,,0.538
+Joe Liggins - Pink Champagne.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4257466295004996,blues / rock / country,True,True,0.02,0.0,False,,,0.538
+Joe Liggins - Pink Champagne.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.2076998502016067,International / Pop / Jazz,False,False,0.0005,0.0,False,,,0.538
+Joe Liggins - Pink Champagne.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,International,其他,0.2365204840898513,International / Pop / Rock,False,False,0.0002,0.0,False,,,0.538
+Joe Liggins - Pink Champagne.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.5260754620809489,Pop / Experimental / International,False,False,0.0532,0.0,False,,,0.538
+Joe Liggins - Pink Champagne.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3241032418369717,Pop / International / Experimental,False,False,0.0162,0.0,False,,,0.538
+John Lee Hooker - Annie Mae.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.326290488243103,blues / jazz / rock,True,True,0.0005,0.0,False,,,0.53
+John Lee Hooker - Annie Mae.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.5205639194530616,blues / reggae / jazz,True,True,0.005,0.0,False,,,0.53
+John Lee Hooker - Annie Mae.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.613634975707465,blues / reggae / rock,True,True,0.0242,0.0,False,,,0.53
+John Lee Hooker - Annie Mae.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3206676542758941,Folk / International / Jazz,False,False,0.0005,0.0,False,,,0.53
+John Lee Hooker - Annie Mae.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2980414032936096,Folk / Hip-Hop / Jazz,False,False,0.0002,0.0,False,,,0.53
+John Lee Hooker - Annie Mae.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.2540108259099597,Folk / International / Instrumental,False,False,0.0525,0.0,False,,,0.53
+John Lee Hooker - Annie Mae.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.2882611126245104,Folk / Instrumental / Pop,False,False,0.017,0.0,False,,,0.53
+John Mayall's Bluesbreakers - All Your Love (Stereo).mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.6024242639541626,rock / country / classical,False,False,0.0005,0.0,False,,,0.548
+John Mayall's Bluesbreakers - All Your Love (Stereo).mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.4126832289894223,jazz / country / rock,False,False,0.0051,0.0,False,,,0.548
+John Mayall's Bluesbreakers - All Your Love (Stereo).mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4798205136739487,country / rock / blues,False,True,0.0197,0.0,False,,,0.548
+John Mayall's Bluesbreakers - All Your Love (Stereo).mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Country,country,0.2791056036949157,Country / Rock / Blues,False,True,0.0005,0.0,False,,,0.548
+John Mayall's Bluesbreakers - All Your Love (Stereo).mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.5103395581245422,Rock / Country / Folk,False,False,0.0002,0.0,False,,,0.548
+John Mayall's Bluesbreakers - All Your Love (Stereo).mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.4203763446690762,Rock / Pop / International,False,False,0.0515,0.0,False,,,0.548
+John Mayall's Bluesbreakers - All Your Love (Stereo).mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3156120003534981,International / Pop / Rock,False,False,0.016,0.0,False,,,0.548
+Johnny Otis - Voodoo Woman.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.3236721158027649,rock / jazz / reggae,False,False,0.0005,0.0,False,,,0.551
+Johnny Otis - Voodoo Woman.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.400304518583676,jazz / country / rock,False,False,0.005,0.0,False,,,0.551
+Johnny Otis - Voodoo Woman.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5098110821818208,country / blues / jazz,False,True,0.0198,0.0,False,,,0.551
+Johnny Otis - Voodoo Woman.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2592862844467163,Pop / Classical / International,False,False,0.0005,0.0,False,,,0.551
+Johnny Otis - Voodoo Woman.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.1863351762294769,Rock / Experimental / Folk,False,False,0.0002,0.0,False,,,0.551
+Johnny Otis - Voodoo Woman.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.4950568167138359,International / Experimental / Pop,False,False,0.0522,0.0,False,,,0.551
+Johnny Otis - Voodoo Woman.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.5307914711069602,International / Pop / Experimental,False,False,0.0226,0.0,False,,,0.551
+Johnny Winter - Can't Hold Out (Talk To Me Baby) (With Ben Harper).mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.3590331673622131,rock / reggae / pop,False,False,0.0005,0.0,False,,,0.547
+Johnny Winter - Can't Hold Out (Talk To Me Baby) (With Ben Harper).mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.3068915151757908,rock / reggae / blues,False,True,0.0051,0.0,False,,,0.547
+Johnny Winter - Can't Hold Out (Talk To Me Baby) (With Ben Harper).mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.4668477514659857,hiphop / rock / blues,False,True,0.0234,0.0,False,,,0.547
+Johnny Winter - Can't Hold Out (Talk To Me Baby) (With Ben Harper).mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.4561917185783386,Rock / Blues / Pop,False,True,0.0005,0.0,False,,,0.547
+Johnny Winter - Can't Hold Out (Talk To Me Baby) (With Ben Harper).mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.7326043248176575,Rock / Hip-Hop / Folk,False,False,0.0002,0.0,False,,,0.547
+Johnny Winter - Can't Hold Out (Talk To Me Baby) (With Ben Harper).mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3496489081097026,Pop / Rock / Experimental,False,False,0.0525,0.0,False,,,0.547
+Johnny Winter - Can't Hold Out (Talk To Me Baby) (With Ben Harper).mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2725643222463844,Pop / Rock / Hip-Hop,False,False,0.0193,0.0,False,,,0.547
+JT Coldfire - She's Crazy.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.3395949900150299,reggae / jazz / pop,False,False,0.0005,0.0,False,,,0.549
+JT Coldfire - She's Crazy.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.5505935095008545,jazz / blues / classical,False,True,0.005,0.0,False,,,0.549
+JT Coldfire - She's Crazy.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.7979188795416877,blues / hiphop / country,True,True,0.0278,0.0,False,,,0.549
+JT Coldfire - She's Crazy.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.289490282535553,Folk / Pop / Experimental,False,False,0.0005,0.0,False,,,0.549
+JT Coldfire - She's Crazy.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Instrumental,其他,0.2607514858245849,Instrumental / Rock / Folk,False,False,0.0002,0.0,False,,,0.549
+JT Coldfire - She's Crazy.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.5589978790588728,Instrumental / Folk / Experimental,False,False,0.0523,0.0,False,,,0.549
+JT Coldfire - She's Crazy.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.5841365570928432,Instrumental / Folk / Experimental,False,False,0.017,0.0,False,,,0.549
+Junior Wells - Why Are People Like That.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5816777944564819,country / rock / hiphop,False,False,0.0005,0.0,False,,,0.584
+Junior Wells - Why Are People Like That.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4408583533391382,country / reggae / blues,False,True,0.005,0.0,False,,,0.584
+Junior Wells - Why Are People Like That.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.5434969880572403,country / reggae / blues,False,True,0.0252,0.0,False,,,0.584
+Junior Wells - Why Are People Like That.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3837009370326996,Folk / Pop / Rock,False,False,0.0005,0.0,False,,,0.584
+Junior Wells - Why Are People Like That.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3723932206630707,Rock / Folk / Hip-Hop,False,False,0.0002,0.0,False,,,0.584
+Junior Wells - Why Are People Like That.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3950539707128594,Pop / Folk / International,False,False,0.0521,0.0,False,,,0.584
+Junior Wells - Why Are People Like That.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.4243886560119957,Pop / International / Folk,False,False,0.0165,0.0,False,,,0.584
+Keb' Mo' - Somebody Hurt You.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.3573651313781738,reggae / rock / disco,False,False,0.0005,0.0,False,,,0.55
+Keb' Mo' - Somebody Hurt You.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3977762839579049,blues / disco / country,True,True,0.005,0.0,False,,,0.55
+Keb' Mo' - Somebody Hurt You.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.707206542542085,blues / hiphop / country,True,True,0.0244,0.0,False,,,0.55
+Keb' Mo' - Somebody Hurt You.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Instrumental,其他,0.2667835354804992,Instrumental / International / Country,False,False,0.0005,0.0,False,,,0.55
+Keb' Mo' - Somebody Hurt You.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Pop,pop,0.1972907334566116,Pop / Rock / International,False,False,0.0002,0.0,False,,,0.55
+Keb' Mo' - Somebody Hurt You.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.5650071984681755,Pop / Hip-Hop / International,False,False,0.0516,0.0,False,,,0.55
+Keb' Mo' - Somebody Hurt You.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.269359530011625,Pop / Folk / Hip-Hop,False,False,0.0181,0.0,False,,,0.55
+Lightnin' Hopkins - I Like To Boogie.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.7073243856430054,blues / jazz / reggae,True,True,0.0004,0.0,False,,,0.542
+Lightnin' Hopkins - I Like To Boogie.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.6165867048701772,blues / rock / jazz,True,True,0.005,0.0,False,,,0.542
+Lightnin' Hopkins - I Like To Boogie.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.9669662732593458,blues / rock / reggae,True,True,0.0253,0.0,False,,,0.542
+Lightnin' Hopkins - I Like To Boogie.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5465872287750244,Folk / Jazz / Rock,False,False,0.0005,0.0,False,,,0.542
+Lightnin' Hopkins - I Like To Boogie.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4644769728183746,Rock / Experimental / Folk,False,False,0.0002,0.0,False,,,0.542
+Lightnin' Hopkins - I Like To Boogie.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.5448830680679746,Rock / Folk / Pop,False,False,0.0522,0.0,False,,,0.542
+Lightnin' Hopkins - I Like To Boogie.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.3699515542511132,Rock / Instrumental / Experimental,False,False,0.0189,0.0,False,,,0.542
+Long John Hunter - Still Blue.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.2987623810768127,pop / country / jazz,False,False,0.0005,0.0,False,,,0.544
+Long John Hunter - Still Blue.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3890158432187659,country / reggae / jazz,False,False,0.005,0.0,False,,,0.544
+Long John Hunter - Still Blue.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.8843278707075288,country / reggae / rock,False,False,0.0197,0.0,False,,,0.544
+Long John Hunter - Still Blue.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.3666863739490509,International / Jazz / Pop,False,False,0.0005,0.0,False,,,0.544
+Long John Hunter - Still Blue.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3115139603614807,Rock / International / Pop,False,False,0.0002,0.0,False,,,0.544
+Long John Hunter - Still Blue.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.443076472570147,Pop / International / Folk,False,False,0.0529,0.0,False,,,0.544
+Long John Hunter - Still Blue.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3889685979849713,Pop / International / Rock,False,False,0.0228,0.0,False,,,0.544
+Louis Jordan - Choo Choo Ch' Boogie.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,hiphop,hiphop,0.2917143106460571,hiphop / rock / jazz,False,False,0.0004,0.0,False,,,0.541
+Louis Jordan - Choo Choo Ch' Boogie.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3137436394135116,blues / rock / jazz,True,True,0.0051,0.0,False,,,0.541
+Louis Jordan - Choo Choo Ch' Boogie.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,jazz,jazz,0.2165728165514861,jazz / disco / rock,False,False,0.022,0.0,False,,,0.541
+Louis Jordan - Choo Choo Ch' Boogie.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Jazz,jazz,0.1639192551374435,Jazz / Experimental / Pop,False,False,0.0005,0.0,False,,,0.541
+Louis Jordan - Choo Choo Ch' Boogie.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Hip-Hop,hiphop,0.2401475459337234,Hip-Hop / Rock / International,False,False,0.0002,0.0,False,,,0.541
+Louis Jordan - Choo Choo Ch' Boogie.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.2757059897004809,Experimental / Pop / Hip-Hop,False,False,0.0525,0.0,False,,,0.541
+Louis Jordan - Choo Choo Ch' Boogie.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Experimental,其他,0.2464171913275793,Experimental / Pop / International,False,False,0.0167,0.0,False,,,0.541
+Luther Allison - Part Time Love.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.4720412194728851,rock / disco / country,False,False,0.0004,0.0,False,,,0.544
+Luther Allison - Part Time Love.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3648271270981977,reggae / disco / country,False,False,0.005,0.0,False,,,0.544
+Luther Allison - Part Time Love.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.2798518286755853,disco / country / reggae,False,False,0.0227,0.0,False,,,0.544
+Luther Allison - Part Time Love.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.2295252382755279,Folk / Country / International,False,False,0.0005,0.0,False,,,0.544
+Luther Allison - Part Time Love.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.245417833328247,Rock / International / Pop,False,False,0.0002,0.0,False,,,0.544
+Luther Allison - Part Time Love.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.5030913340379148,Pop / International / Experimental,False,False,0.0518,0.0,False,,,0.544
+Luther Allison - Part Time Love.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3548457646702851,Pop / International / Electronic,False,False,0.0161,0.0,False,,,0.544
+Mance Lipscomb - You Gonna Miss Me (Live).mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.6063574552536011,rock / blues / metal,False,True,0.0004,0.0,False,,,0.543
+Mance Lipscomb - You Gonna Miss Me (Live).mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3246971938773725,blues / reggae / rock,True,True,0.0053,0.0,False,,,0.543
+Mance Lipscomb - You Gonna Miss Me (Live).mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8370983504818993,blues / country / reggae,True,True,0.025,0.0,False,,,0.543
+Mance Lipscomb - You Gonna Miss Me (Live).mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.4396828114986419,Folk / International / Country,False,False,0.0005,0.0,False,,,0.543
+Mance Lipscomb - You Gonna Miss Me (Live).mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.6438871622085571,Folk / International / Country,False,False,0.0002,0.0,False,,,0.543
+Mance Lipscomb - You Gonna Miss Me (Live).mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.605960306565259,Folk / Experimental / Pop,False,False,0.0523,0.0,False,,,0.543
+Mance Lipscomb - You Gonna Miss Me (Live).mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.6062272233295553,Folk / Pop / International,False,False,0.0164,0.0,False,,,0.543
+Maria Daines - The Thing I Haven't Got.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.5773345828056335,jazz / pop / classical,False,False,0.0004,0.0,False,,,0.543
+Maria Daines - The Thing I Haven't Got.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.3774106182178617,jazz / blues / classical,False,True,0.0051,0.0,False,,,0.543
+Maria Daines - The Thing I Haven't Got.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4938871561364996,blues / jazz / classical,True,True,0.0271,0.0,False,,,0.543
+Maria Daines - The Thing I Haven't Got.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3876847624778747,Folk / International / Blues,False,True,0.0005,0.0,False,,,0.543
+Maria Daines - The Thing I Haven't Got.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3488752841949463,Folk / Rock / Blues,False,True,0.0002,0.0,False,,,0.543
+Maria Daines - The Thing I Haven't Got.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.4208058709390485,Experimental / International / Folk,False,False,0.0523,0.0,False,,,0.543
+Maria Daines - The Thing I Haven't Got.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Experimental,其他,0.2800791248103065,Experimental / Pop / International,False,False,0.0182,0.0,False,,,0.543
+Memphis Minnie - Me and My Chauffeur Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.3711744546890259,reggae / blues / classical,False,True,0.0004,0.0,False,,,0.537
+Memphis Minnie - Me and My Chauffeur Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.583289802234507,blues / jazz / classical,True,True,0.005,0.0,False,,,0.537
+Memphis Minnie - Me and My Chauffeur Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.9847931987565642,blues / jazz / classical,True,True,0.026,0.0,False,,,0.537
+Memphis Minnie - Me and My Chauffeur Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3662320971488952,Folk / International / Instrumental,False,False,0.0005,0.0,False,,,0.537
+Memphis Minnie - Me and My Chauffeur Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Classical,classical,0.2360555380582809,Classical / Jazz / Folk,False,False,0.0002,0.0,False,,,0.537
+Memphis Minnie - Me and My Chauffeur Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4881059894598445,Folk / Experimental / International,False,False,0.0518,0.0,False,,,0.537
+Memphis Minnie - Me and My Chauffeur Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4043312541839065,Folk / Instrumental / Pop,False,False,0.0165,0.0,False,,,0.537
+Memphis Slim - Mother Earth.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.8285700678825378,jazz / country / classical,False,False,0.0004,0.0,False,,,0.543
+Memphis Slim - Mother Earth.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.4481532483123026,jazz / classical / country,False,False,0.0051,0.0,False,,,0.543
+Memphis Slim - Mother Earth.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5015577811271844,blues / jazz / classical,True,True,0.0283,0.0,False,,,0.543
+Memphis Slim - Mother Earth.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2411534786224365,Pop / Jazz / Instrumental,False,False,0.0005,0.0,False,,,0.543
+Memphis Slim - Mother Earth.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2040238082408905,Rock / Folk / Jazz,False,False,0.0002,0.0,False,,,0.543
+Memphis Slim - Mother Earth.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3153045000952387,Folk / Experimental / Instrumental,False,False,0.0523,0.0,False,,,0.543
+Memphis Slim - Mother Earth.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.3908105618346546,Instrumental / Folk / Pop,False,False,0.0164,0.0,False,,,0.543
+Mississippi Fred McDowell - Waiting for My Baby.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5082499980926514,rock / blues / reggae,False,True,0.0005,0.0,False,,,0.544
+Mississippi Fred McDowell - Waiting for My Baby.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.424823190427036,classical / jazz / blues,False,True,0.0051,0.0,False,,,0.544
+Mississippi Fred McDowell - Waiting for My Baby.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.3529234303660344,blues / jazz / country,True,True,0.0236,0.0,False,,,0.544
+Mississippi Fred McDowell - Waiting for My Baby.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Country,country,0.2833850979804992,Country / Folk / International,False,False,0.0005,0.0,False,,,0.544
+Mississippi Fred McDowell - Waiting for My Baby.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4317334294319153,Folk / Experimental / Rock,False,False,0.0002,0.0,False,,,0.544
+Mississippi Fred McDowell - Waiting for My Baby.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3152370649122532,Pop / Experimental / Folk,False,False,0.0525,0.0,False,,,0.544
+Mississippi Fred McDowell - Waiting for My Baby.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Experimental,其他,0.2866751001391112,Experimental / Pop / International,False,False,0.0185,0.0,False,,,0.544
+Mississippi John Hurt - Frankie.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,classical,classical,0.5172702074050903,classical / blues / country,False,True,0.0005,0.0,False,,,0.579
+Mississippi John Hurt - Frankie.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.3250416642365819,classical / blues / jazz,False,True,0.005,0.0,False,,,0.579
+Mississippi John Hurt - Frankie.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.6397959094708803,country / blues / classical,False,True,0.0264,0.0,False,,,0.579
+Mississippi John Hurt - Frankie.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3430417776107788,Folk / Pop / Experimental,False,False,0.0005,0.0,False,,,0.579
+Mississippi John Hurt - Frankie.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3367408812046051,Folk / Rock / Experimental,False,False,0.0002,0.0,False,,,0.579
+Mississippi John Hurt - Frankie.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4488756332454497,Folk / Experimental / Pop,False,False,0.0526,0.0,False,,,0.579
+Mississippi John Hurt - Frankie.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.5132849160640676,Folk / Experimental / Instrumental,False,False,0.0209,0.0,False,,,0.579
+Muddy Waters - Rollin' Stone.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.8821236491203308,jazz / rock / hiphop,False,False,0.0005,0.0,False,,,0.562
+Muddy Waters - Rollin' Stone.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.522626831695152,blues / reggae / jazz,True,True,0.005,0.0,False,,,0.562
+Muddy Waters - Rollin' Stone.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8711674357068873,blues / jazz / reggae,True,True,0.0272,0.0,False,,,0.562
+Muddy Waters - Rollin' Stone.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3510984778404236,Folk / Rock / Country,False,False,0.0005,0.0,False,,,0.562
+Muddy Waters - Rollin' Stone.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3607081770896911,Folk / Rock / Experimental,False,False,0.0002,0.0,False,,,0.562
+Muddy Waters - Rollin' Stone.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.3317265536943025,Rock / Folk / Experimental,False,False,0.0529,0.0,False,,,0.562
+Muddy Waters - Rollin' Stone.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2391008632382644,International / Folk / Experimental,False,False,0.0161,0.0,False,,,0.562
+Odetta - Santy Anno.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.6774691939353943,country / blues / jazz,False,True,0.0004,0.0,False,,,0.54
+Odetta - Santy Anno.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3684140013357541,country / jazz / blues,False,True,0.005,0.0,False,,,0.54
+Odetta - Santy Anno.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.245142043417178,blues / classical / rock,True,True,0.024,0.0,False,,,0.54
+Odetta - Santy Anno.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.2604849934577942,Folk / Country / International,False,False,0.0005,0.0,False,,,0.54
+Odetta - Santy Anno.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.2422893792390823,Folk / Country / International,False,False,0.0002,0.0,False,,,0.54
+Odetta - Santy Anno.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.4526661968624525,Folk / Experimental / International,False,False,0.0521,0.0,False,,,0.54
+Odetta - Santy Anno.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.36617486054159,Folk / Experimental / Pop,False,False,0.0166,0.0,False,,,0.54
+Otis Rush - Double Trouble.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.3638865351676941,rock / jazz / country,False,False,0.0005,0.0,False,,,0.542
+Otis Rush - Double Trouble.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.5882460186697519,jazz / rock / country,False,False,0.005,0.0,False,,,0.542
+Otis Rush - Double Trouble.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,jazz,jazz,0.5379279089462398,jazz / blues / country,False,True,0.0196,0.0,False,,,0.542
+Otis Rush - Double Trouble.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Jazz,jazz,0.2315013855695724,Jazz / Pop / Rock,False,False,0.0005,0.0,False,,,0.542
+Otis Rush - Double Trouble.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3038336336612701,Rock / Jazz / Folk,False,False,0.0002,0.0,False,,,0.542
+Otis Rush - Double Trouble.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.4475100239323167,International / Pop / Instrumental,False,False,0.0551,0.0,False,,,0.542
+Otis Rush - Double Trouble.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.4941323564713837,International / Pop / Rock,False,False,0.0184,0.0,False,,,0.542
+Pat O'Bryan - (Somebody) Loan Me a Dime.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.2743692696094513,rock / country / disco,False,False,0.0004,0.0,False,,,0.539
+Pat O'Bryan - (Somebody) Loan Me a Dime.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,classical,classical,0.450513979410012,classical / jazz / country,False,False,0.0051,0.0,False,,,0.539
+Pat O'Bryan - (Somebody) Loan Me a Dime.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,classical,classical,0.4350396723167608,classical / country / disco,False,False,0.0196,0.0,False,,,0.539
+Pat O'Bryan - (Somebody) Loan Me a Dime.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Instrumental,其他,0.5024482607841492,Instrumental / Rock / Folk,False,False,0.0005,0.0,False,,,0.539
+Pat O'Bryan - (Somebody) Loan Me a Dime.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2528418600559234,Rock / Instrumental / Electronic,False,False,0.0002,0.0,False,,,0.539
+Pat O'Bryan - (Somebody) Loan Me a Dime.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.2371720703064859,Folk / Pop / Instrumental,False,False,0.0523,0.0,False,,,0.539
+Pat O'Bryan - (Somebody) Loan Me a Dime.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Instrumental,其他,0.3081970502046022,Instrumental / Folk / Pop,False,False,0.0168,0.0,False,,,0.539
+Pee Wee Crayton - Every Dog Has His Day.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.4405976235866546,jazz / reggae / blues,False,True,0.0004,0.0,False,,,0.552
+Pee Wee Crayton - Every Dog Has His Day.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.5104502872007038,blues / country / jazz,True,True,0.005,0.0,False,,,0.552
+Pee Wee Crayton - Every Dog Has His Day.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8337483195150158,blues / jazz / country,True,True,0.0206,0.0,False,,,0.552
+Pee Wee Crayton - Every Dog Has His Day.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5714160203933716,Folk / Country / International,False,False,0.0005,0.0,False,,,0.552
+Pee Wee Crayton - Every Dog Has His Day.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3652794957160949,Folk / Rock / Classical,False,False,0.0002,0.0,False,,,0.552
+Pee Wee Crayton - Every Dog Has His Day.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3241659286345124,Folk / Experimental / Pop,False,False,0.0523,0.0,False,,,0.552
+Pee Wee Crayton - Every Dog Has His Day.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3230201587401365,Folk / International / Pop,False,False,0.0165,0.0,False,,,0.552
+Peter Green - Heart Of Stone.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.2310576736927032,blues / rock / pop,True,True,0.0004,0.0,False,,,0.543
+Peter Green - Heart Of Stone.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.3608160480831799,reggae / blues / hiphop,False,True,0.0051,0.0,False,,,0.543
+Peter Green - Heart Of Stone.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.66688001945451,blues / reggae / hiphop,True,True,0.0279,0.0,False,,,0.543
+Peter Green - Heart Of Stone.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2082663774490356,Pop / International / Rock,False,False,0.0005,0.0,False,,,0.543
+Peter Green - Heart Of Stone.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3077440559864044,Rock / Soul-RnB / Pop,False,False,0.0002,0.0,False,,,0.543
+Peter Green - Heart Of Stone.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.2946022307334374,International / Hip-Hop / Experimental,False,False,0.0524,0.0,False,,,0.543
+Peter Green - Heart Of Stone.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Hip-Hop,hiphop,0.4566315365793543,Hip-Hop / Instrumental / Folk,False,False,0.0229,0.0,False,,,0.543
+Pine Top Smith - Pine Top's Boogie Woogie.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,classical,classical,0.7545611262321472,classical / jazz / pop,False,False,0.0004,0.0,False,,,0.55
+Pine Top Smith - Pine Top's Boogie Woogie.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.4916663119860942,jazz / classical / blues,False,True,0.0051,0.0,False,,,0.55
+Pine Top Smith - Pine Top's Boogie Woogie.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.7942945028458926,blues / classical / jazz,True,True,0.0279,0.0,False,,,0.55
+Pine Top Smith - Pine Top's Boogie Woogie.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Classical,classical,0.8514345288276672,Classical / Experimental / Pop,False,False,0.0005,0.0,False,,,0.55
+Pine Top Smith - Pine Top's Boogie Woogie.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Classical,classical,0.6368608474731445,Classical / Experimental / Jazz,False,False,0.0002,0.0,False,,,0.55
+Pine Top Smith - Pine Top's Boogie Woogie.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.369192977904747,Experimental / Folk / Rock,False,False,0.0525,0.0,False,,,0.55
+Pine Top Smith - Pine Top's Boogie Woogie.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Experimental,其他,0.4882773416850743,Experimental / Pop / Instrumental,False,False,0.0208,0.0,False,,,0.55
+Ray Cashman - Full Moon over Orlean.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.6068586707115173,country / rock / jazz,False,False,0.0004,0.0,False,,,0.549
+Ray Cashman - Full Moon over Orlean.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.4250297060215546,country / jazz / rock,False,False,0.0051,0.0,False,,,0.549
+Ray Cashman - Full Moon over Orlean.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4926974567705966,country / blues / jazz,False,True,0.0212,0.0,False,,,0.549
+Ray Cashman - Full Moon over Orlean.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.3712052702903747,Pop / Rock / Folk,False,False,0.0005,0.0,False,,,0.549
+Ray Cashman - Full Moon over Orlean.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.3509686589241028,Rock / Folk / Pop,False,False,0.0002,0.0,False,,,0.549
+Ray Cashman - Full Moon over Orlean.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3242398851586328,Pop / Folk / Rock,False,False,0.0522,0.0,False,,,0.549
+Ray Cashman - Full Moon over Orlean.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.2716094689525349,Folk / Pop / Electronic,False,False,0.0164,0.0,False,,,0.549
+Robert Cray - Smoking Gun.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.3316443860530853,rock / country / disco,False,False,0.0004,0.0,False,,,0.566
+Robert Cray - Smoking Gun.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3796790515069211,country / reggae / rock,False,False,0.0051,0.0,False,,,0.566
+Robert Cray - Smoking Gun.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.506821751240744,disco / reggae / country,False,False,0.0247,0.0,False,,,0.566
+Robert Cray - Smoking Gun.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.6198612451553345,Rock / Country / Pop,False,False,0.0005,0.0,False,,,0.566
+Robert Cray - Smoking Gun.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.8519932627677917,Rock / Pop / Country,False,False,0.0002,0.0,False,,,0.566
+Robert Cray - Smoking Gun.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.2957571336102088,Rock / Pop / International,False,False,0.0522,0.0,False,,,0.566
+Robert Cray - Smoking Gun.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2757691626144606,Pop / International / Hip-Hop,False,False,0.0175,0.0,False,,,0.566
+Robert Johnson - Me And The Devil Blues (Alternate Take).mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.7944849729537964,blues / jazz / reggae,True,True,0.0005,0.0,False,,,0.552
+Robert Johnson - Me And The Devil Blues (Alternate Take).mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.4394662074564617,blues / classical / jazz,True,True,0.005,0.0,False,,,0.552
+Robert Johnson - Me And The Devil Blues (Alternate Take).mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8615386765644717,blues / disco / rock,True,True,0.0211,0.0,False,,,0.552
+Robert Johnson - Me And The Devil Blues (Alternate Take).mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3667196631431579,Folk / Experimental / Old-Time / Historic,False,False,0.0005,0.0,False,,,0.552
+Robert Johnson - Me And The Devil Blues (Alternate Take).mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Experimental,其他,0.3110904991626739,Experimental / Folk / Jazz,False,False,0.0002,0.0,False,,,0.552
+Robert Johnson - Me And The Devil Blues (Alternate Take).mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.28480537972996,Experimental / International / Pop,False,False,0.0518,0.0,False,,,0.552
+Robert Johnson - Me And The Devil Blues (Alternate Take).mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.355267149136457,International / Folk / Experimental,False,False,0.0156,0.0,False,,,0.552
+"Roland Tchakounte,Roland Tchakounte - Chubata Africa.mp3",blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.4165123105049133,blues / rock / reggae,True,True,0.0005,0.0,False,,,0.548
+"Roland Tchakounte,Roland Tchakounte - Chubata Africa.mp3",blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.4503871791404229,blues / jazz / classical,True,True,0.005,0.0,False,,,0.548
+"Roland Tchakounte,Roland Tchakounte - Chubata Africa.mp3",blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5810550011911866,blues / jazz / classical,True,True,0.0241,0.0,False,,,0.548
+"Roland Tchakounte,Roland Tchakounte - Chubata Africa.mp3",blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.5473476648330688,Folk / Instrumental / Experimental,False,False,0.0005,0.0,False,,,0.548
+"Roland Tchakounte,Roland Tchakounte - Chubata Africa.mp3",blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.4398224949836731,Folk / Experimental / Jazz,False,False,0.0002,0.0,False,,,0.548
+"Roland Tchakounte,Roland Tchakounte - Chubata Africa.mp3",blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Instrumental,其他,0.4285088490718353,Instrumental / Folk / Experimental,False,False,0.0522,0.0,False,,,0.548
+"Roland Tchakounte,Roland Tchakounte - Chubata Africa.mp3",blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.4067698392995396,Folk / Instrumental / International,False,False,0.0166,0.0,False,,,0.548
+Rory Gallagher - Bullfrog Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.3554065227508545,rock / reggae / classical,False,False,0.0005,0.0,False,,,0.548
+Rory Gallagher - Bullfrog Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.2751143006875272,blues / classical / metal,True,True,0.0051,0.0,False,,,0.548
+Rory Gallagher - Bullfrog Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.3703936453012444,reggae / classical / metal,False,False,0.0209,0.0,False,,,0.548
+Rory Gallagher - Bullfrog Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Experimental,其他,0.3316212296485901,Experimental / International / Pop,False,False,0.0005,0.0,False,,,0.548
+Rory Gallagher - Bullfrog Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Experimental,其他,0.3072135746479034,Experimental / Hip-Hop / Electronic,False,False,0.0002,0.0,False,,,0.548
+Rory Gallagher - Bullfrog Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4834902847701155,Pop / Experimental / International,False,False,0.0529,0.0,False,,,0.548
+Rory Gallagher - Bullfrog Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Experimental,其他,0.4965496798341063,Experimental / Pop / International,False,False,0.0185,0.0,False,,,0.548
+Roy Brown - Good rockin' tonight.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.8825268745422363,jazz / blues / classical,False,True,0.0005,0.0,False,,,0.549
+Roy Brown - Good rockin' tonight.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.5897842431625483,blues / jazz / country,True,True,0.0051,0.0,False,,,0.549
+Roy Brown - Good rockin' tonight.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.7684934352298162,blues / jazz / disco,True,True,0.0217,0.0,False,,,0.549
+Roy Brown - Good rockin' tonight.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.6108669638633728,International / Old-Time / Historic / Country,False,False,0.0005,0.0,False,,,0.549
+Roy Brown - Good rockin' tonight.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,International,其他,0.4221095442771911,International / Old-Time / Historic / Jazz,False,False,0.0002,0.0,False,,,0.549
+Roy Brown - Good rockin' tonight.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.509488565528321,International / Experimental / Pop,False,False,0.0525,0.0,False,,,0.549
+Roy Brown - Good rockin' tonight.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.5870557616350675,International / Experimental / Pop,False,False,0.0218,0.0,False,,,0.549
+Roy Buchanan - Chicago Smokeshop.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,disco,其他,0.3160617351531982,disco / rock / metal,False,False,0.0005,0.0,False,,,0.545
+Roy Buchanan - Chicago Smokeshop.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4412805704029791,reggae / disco / hiphop,False,False,0.005,0.0,False,,,0.545
+Roy Buchanan - Chicago Smokeshop.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,disco,其他,0.6087392158324655,disco / reggae / blues,False,True,0.0198,0.0,False,,,0.545
+Roy Buchanan - Chicago Smokeshop.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.3623436391353607,Rock / Soul-RnB / Pop,False,False,0.0005,0.0,False,,,0.545
+Roy Buchanan - Chicago Smokeshop.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.721021831035614,Rock / Soul-RnB / International,False,False,0.0002,0.0,False,,,0.545
+Roy Buchanan - Chicago Smokeshop.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.3430807036522584,Rock / International / Pop,False,False,0.0539,0.0,False,,,0.545
+Roy Buchanan - Chicago Smokeshop.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2831062189768874,International / Rock / Hip-Hop,False,False,0.0158,0.0,False,,,0.545
+Roy Milton - Information Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.8642226457595825,jazz / blues / classical,False,True,0.0005,0.0,False,,,0.524
+Roy Milton - Information Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.6215303559484986,blues / country / jazz,True,True,0.0051,0.0,False,,,0.524
+Roy Milton - Information Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.750758736408183,blues / jazz / country,True,True,0.0206,0.0,False,,,0.524
+Roy Milton - Information Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Jazz,jazz,0.3939391374588012,Jazz / International / Country,False,False,0.0005,0.0,False,,,0.524
+Roy Milton - Information Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Jazz,jazz,0.2453989088535308,Jazz / Rock / Folk,False,False,0.0002,0.0,False,,,0.524
+Roy Milton - Information Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Experimental,其他,0.4394488755981899,Experimental / Pop / Hip-Hop,False,False,0.0521,0.0,False,,,0.524
+Roy Milton - Information Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.2443490941222947,Pop / Experimental / International,False,False,0.0167,0.0,False,,,0.524
+Ruth Brown - Good Day for the Blues.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.4101016521453857,jazz / reggae / hiphop,False,False,0.0004,0.0,False,,,0.558
+Ruth Brown - Good Day for the Blues.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.318547358000369,reggae / jazz / blues,False,True,0.005,0.0,False,,,0.558
+Ruth Brown - Good Day for the Blues.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.2805248967371817,reggae / jazz / blues,False,True,0.0196,0.0,False,,,0.558
+Ruth Brown - Good Day for the Blues.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,International,其他,0.2199885547161102,International / Jazz / Pop,False,False,0.0005,0.0,False,,,0.558
+Ruth Brown - Good Day for the Blues.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2991248071193695,Rock / Hip-Hop / International,False,False,0.0002,0.0,False,,,0.558
+Ruth Brown - Good Day for the Blues.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.4457394279673543,International / Hip-Hop / Pop,False,False,0.0524,0.0,False,,,0.558
+Ruth Brown - Good Day for the Blues.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.3646473680293101,International / Pop / Folk,False,False,0.0168,0.0,False,,,0.558
+Skip James - Crow Jane.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.582846462726593,rock / blues / reggae,False,True,0.0005,0.0,False,,,0.566
+Skip James - Crow Jane.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.3018830993773794,blues / jazz / country,True,True,0.0052,0.0,False,,,0.566
+Skip James - Crow Jane.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.3372169467104169,blues / classical / jazz,True,True,0.0281,0.0,False,,,0.566
+Skip James - Crow Jane.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.7272610068321228,Folk / Instrumental / International,False,False,0.0005,0.0,False,,,0.566
+Skip James - Crow Jane.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.5350952744483948,Folk / Experimental / Pop,False,False,0.0002,0.0,False,,,0.566
+Skip James - Crow Jane.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.4293478940486498,International / Pop / Experimental,False,False,0.0526,0.0,False,,,0.566
+Skip James - Crow Jane.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2924495299920996,International / Folk / Pop,False,False,0.0198,0.0,False,,,0.566
+Snowy White - The Time Has Come.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.6074589490890503,pop / rock / country,False,False,0.0004,0.0,False,,,0.552
+Snowy White - The Time Has Come.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3073682548785483,country / reggae / rock,False,False,0.0052,0.0,False,,,0.552
+Snowy White - The Time Has Come.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.4738942197021045,country / reggae / rock,False,False,0.0238,0.0,False,,,0.552
+Snowy White - The Time Has Come.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Pop,pop,0.2692530751228332,Pop / Soul-RnB / Instrumental,False,False,0.0005,0.0,False,,,0.552
+Snowy White - The Time Has Come.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Soul-RnB,其他,0.2988002896308899,Soul-RnB / Rock / Instrumental,False,False,0.0002,0.0,False,,,0.552
+Snowy White - The Time Has Come.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.3716621009874492,Pop / Folk / International,False,False,0.0521,0.0,False,,,0.552
+Snowy White - The Time Has Come.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3465033793054027,Pop / Instrumental / Folk,False,False,0.0167,0.0,False,,,0.552
+Son House - Grinnin' in Your Face.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.6581763029098511,reggae / blues / rock,False,True,0.0005,0.0,False,,,0.549
+Son House - Grinnin' in Your Face.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,hiphop,hiphop,0.3274765397224686,hiphop / reggae / classical,False,False,0.0051,0.0,False,,,0.549
+Son House - Grinnin' in Your Face.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,hiphop,hiphop,0.8086261706252442,hiphop / reggae / disco,False,False,0.0211,0.0,False,,,0.549
+Son House - Grinnin' in Your Face.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Spoken,其他,0.4525521397590637,Spoken / Folk / Classical,False,False,0.0005,0.0,False,,,0.549
+Son House - Grinnin' in Your Face.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Spoken,其他,0.678104817867279,Spoken / Folk / Hip-Hop,False,False,0.0002,0.0,False,,,0.549
+Son House - Grinnin' in Your Face.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.2980687152995811,Pop / Hip-Hop / International,False,False,0.0522,0.0,False,,,0.549
+Son House - Grinnin' in Your Face.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.4757268136438171,International / Hip-Hop / Pop,False,False,0.0166,0.0,False,,,0.549
+Sonny Terry - One Monkey Don't Stop The Show.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,blues,blues,0.6858373880386353,blues / jazz / classical,True,True,0.0004,0.0,False,,,0.547
+Sonny Terry - One Monkey Don't Stop The Show.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,blues,blues,0.4148478310497201,blues / jazz / rock,True,True,0.0051,0.0,False,,,0.547
+Sonny Terry - One Monkey Don't Stop The Show.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,jazz,jazz,0.508476835280349,jazz / blues / rock,False,True,0.0221,0.0,False,,,0.547
+Sonny Terry - One Monkey Don't Stop The Show.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Jazz,jazz,0.255316287279129,Jazz / International / Blues,False,True,0.0005,0.0,False,,,0.547
+Sonny Terry - One Monkey Don't Stop The Show.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,International,其他,0.267238050699234,International / Folk / Country,False,False,0.0002,0.0,False,,,0.547
+Sonny Terry - One Monkey Don't Stop The Show.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3846943763862435,International / Folk / Experimental,False,False,0.0518,0.0,False,,,0.547
+Sonny Terry - One Monkey Don't Stop The Show.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.2964461111242346,Folk / International / Experimental,False,False,0.0164,0.0,False,,,0.547
+Steve Big Man Clayton - Love You Night and Day.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.4490019381046295,jazz / rock / hiphop,False,False,0.0004,0.0,False,,,0.557
+Steve Big Man Clayton - Love You Night and Day.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.3682653053276066,jazz / reggae / blues,False,True,0.0051,0.0,False,,,0.557
+Steve Big Man Clayton - Love You Night and Day.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.4454593602878576,blues / jazz / reggae,True,True,0.0201,0.0,False,,,0.557
+Steve Big Man Clayton - Love You Night and Day.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Jazz,jazz,0.2255324572324752,Jazz / Folk / Classical,False,False,0.0005,0.0,False,,,0.557
+Steve Big Man Clayton - Love You Night and Day.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2021211087703704,Rock / Hip-Hop / Pop,False,False,0.0002,0.0,False,,,0.557
+Steve Big Man Clayton - Love You Night and Day.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.3505189649858778,International / Pop / Folk,False,False,0.0526,0.0,False,,,0.557
+Steve Big Man Clayton - Love You Night and Day.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.2900384219141625,International / Pop / Experimental,False,False,0.0212,0.0,False,,,0.557
+Stevie Ray Vaughan & Double Trouble - Mary Had a Little Lamb.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,pop,pop,0.653064489364624,pop / country / rock,False,False,0.0005,0.0,False,,,0.541
+Stevie Ray Vaughan & Double Trouble - Mary Had a Little Lamb.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,jazz,jazz,0.4676144533330894,jazz / pop / blues,False,True,0.0051,0.0,False,,,0.541
+Stevie Ray Vaughan & Double Trouble - Mary Had a Little Lamb.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.8774936406249078,blues / reggae / hiphop,True,True,0.0203,0.0,False,,,0.541
+Stevie Ray Vaughan & Double Trouble - Mary Had a Little Lamb.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.4129166603088379,Rock / Folk / Soul-RnB,False,False,0.0005,0.0,False,,,0.541
+Stevie Ray Vaughan & Double Trouble - Mary Had a Little Lamb.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.7602285146713257,Rock / Folk / Soul-RnB,False,False,0.0002,0.0,False,,,0.541
+Stevie Ray Vaughan & Double Trouble - Mary Had a Little Lamb.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.5476659763922317,Rock / Pop / Instrumental,False,False,0.0522,0.0,False,,,0.541
+Stevie Ray Vaughan & Double Trouble - Mary Had a Little Lamb.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.2208603386724183,Rock / Pop / Hip-Hop,False,False,0.0163,0.0,False,,,0.541
+T-Bone Walker - Call It Stormy Monday.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,reggae,其他,0.2371131181716919,reggae / country / pop,False,False,0.0005,0.0,False,,,0.548
+T-Bone Walker - Call It Stormy Monday.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,reggae,其他,0.4165846388672785,reggae / blues / rock,False,True,0.0051,0.0,False,,,0.548
+T-Bone Walker - Call It Stormy Monday.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,reggae,其他,0.5605712959545609,reggae / jazz / blues,False,True,0.0207,0.0,False,,,0.548
+T-Bone Walker - Call It Stormy Monday.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.3699699342250824,Folk / Country / Pop,False,False,0.0005,0.0,False,,,0.548
+T-Bone Walker - Call It Stormy Monday.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Folk,其他,0.3972853422164917,Folk / International / Pop,False,False,0.0002,0.0,False,,,0.548
+T-Bone Walker - Call It Stormy Monday.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4108831715660768,Pop / Hip-Hop / International,False,False,0.0538,0.0,False,,,0.548
+T-Bone Walker - Call It Stormy Monday.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.3785244204637984,Pop / International / Experimental,False,False,0.0164,0.0,False,,,0.548
+The Blues Mystery - Back to the Dirty Town.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5006445050239563,country / rock / pop,False,False,0.0004,0.0,False,,,0.539
+The Blues Mystery - Back to the Dirty Town.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.2417879114318878,country / blues / rock,False,True,0.005,0.0,False,,,0.539
+The Blues Mystery - Back to the Dirty Town.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,country,country,0.3857126100034568,country / blues / metal,False,True,0.028,0.0,False,,,0.539
+The Blues Mystery - Back to the Dirty Town.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.4820083081722259,Rock / Instrumental / Jazz,False,False,0.0005,0.0,False,,,0.539
+The Blues Mystery - Back to the Dirty Town.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.6339119672775269,Rock / Pop / Instrumental,False,False,0.0002,0.0,False,,,0.539
+The Blues Mystery - Back to the Dirty Town.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Rock,rock,0.3377020545233578,Rock / Pop / Instrumental,False,False,0.0526,0.0,False,,,0.539
+The Blues Mystery - Back to the Dirty Town.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Rock,rock,0.3554993763658832,Rock / Pop / Instrumental,False,False,0.0165,0.0,False,,,0.539
+The Burton Stinson Project - Bad Feelin'.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,country,country,0.5071808099746704,country / jazz / pop,False,False,0.0005,0.0,False,,,0.568
+The Burton Stinson Project - Bad Feelin'.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,country,country,0.3691542377096984,country / blues / jazz,False,True,0.0051,0.0,False,,,0.568
+The Burton Stinson Project - Bad Feelin'.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,blues,blues,0.5473773562690957,blues / country / reggae,True,True,0.022,0.0,False,,,0.568
+The Burton Stinson Project - Bad Feelin'.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Folk,其他,0.39364093542099,Folk / Jazz / Pop,False,False,0.0005,0.0,False,,,0.568
+The Burton Stinson Project - Bad Feelin'.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2574447393417358,Rock / Folk / Jazz,False,False,0.0002,0.0,False,,,0.568
+The Burton Stinson Project - Bad Feelin'.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Folk,其他,0.3509628882602827,Folk / International / Hip-Hop,False,False,0.0513,0.0,False,,,0.568
+The Burton Stinson Project - Bad Feelin'.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Folk,其他,0.3034523825756615,Folk / International / Pop,False,False,0.0159,0.0,False,,,0.568
+The Paul Butterfield Blues Band - Born in Chicago.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,rock,rock,0.5054037570953369,rock / jazz / classical,False,False,0.0004,0.0,False,,,0.563
+The Paul Butterfield Blues Band - Born in Chicago.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,rock,rock,0.4559161820873612,rock / jazz / classical,False,False,0.0051,0.0,False,,,0.563
+The Paul Butterfield Blues Band - Born in Chicago.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,rock,rock,0.5380036469473541,rock / jazz / disco,False,False,0.0243,0.0,False,,,0.563
+The Paul Butterfield Blues Band - Born in Chicago.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Rock,rock,0.4072701334953308,Rock / Experimental / International,False,False,0.0005,0.0,False,,,0.563
+The Paul Butterfield Blues Band - Born in Chicago.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.4370796084403991,Rock / International / Jazz,False,False,0.0002,0.0,False,,,0.563
+The Paul Butterfield Blues Band - Born in Chicago.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,International,其他,0.4950526186672386,International / Experimental / Rock,False,False,0.0522,0.0,False,,,0.563
+The Paul Butterfield Blues Band - Born in Chicago.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,International,其他,0.4571939305548227,International / Rock / Experimental,False,False,0.0205,0.0,False,,,0.563
+Twelve Bar Blues Band - Standing on Melting Ice.mp3,blues,GTZAN · MERT-L12,GTZAN,embed_mert95,10,10,jazz,jazz,0.759765625,jazz / pop / rock,False,False,0.0005,0.0,False,,,0.571
+Twelve Bar Blues Band - Standing on Melting Ice.mp3,blues,GTZAN · 手工-SVM,GTZAN,handcrafted,10,10,metal,其他,0.4400206415894013,metal / blues / jazz,False,True,0.005,0.0,False,,,0.571
+Twelve Bar Blues Band - Standing on Melting Ice.mp3,blues,GTZAN · 手工-HGB,GTZAN,handcrafted,10,10,metal,其他,0.6817858554719491,metal / blues / reggae,False,True,0.0232,0.0,False,,,0.571
+Twelve Bar Blues Band - Standing on Melting Ice.mp3,blues,FMA · MERT-L6-12,FMA,embed_mert95_L6-12,16,10,Jazz,jazz,0.4203491806983948,Jazz / Folk / Pop,False,False,0.0005,0.0,False,,,0.571
+Twelve Bar Blues Band - Standing on Melting Ice.mp3,blues,FMA · MERT-L12,FMA,embed_mert95,16,10,Rock,rock,0.2178724557161331,Rock / Folk / Jazz,False,False,0.0002,0.0,False,,,0.571
+Twelve Bar Blues Band - Standing on Melting Ice.mp3,blues,FMA · 手工-SVM,FMA,handcrafted,8,10,Pop,pop,0.4163577793715707,Pop / Electronic / International,False,False,0.052,0.0,False,,,0.571
+Twelve Bar Blues Band - Standing on Melting Ice.mp3,blues,FMA · 手工-HGB,FMA,handcrafted,8,10,Pop,pop,0.26616658148246,Pop / Rock / Electronic,False,False,0.018,0.0,False,,,0.571
